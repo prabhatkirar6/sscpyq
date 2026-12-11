@@ -1,0 +1,79 @@
+{
+  "fileId": "PDF-008",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+  "totalItems": 6,
+  "items": [
+    {
+      "contentId": "RULE-PDF008-P007-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 7,
+      "extractedContent": "करें और % का fag लगाएं। Concept",
+      "ocrConfidence": 50.49,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF008-P008-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 8,
+      "extractedContent": "Concept Concept",
+      "ocrConfidence": 62.77,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF008-P008-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 8,
+      "extractedContent": "Some Rules of percentage ( प्रतिशत के कुछ नियम) है Scaling factor/multiplying factor/arr; गुणक",
+      "ocrConfidence": 62.77,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF008-P008-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 8,
+      "extractedContent": "factor factor /गुणक",
+      "ocrConfidence": 62.77,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF008-P014-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 14,
+      "extractedContent": "Concept: _ _",
+      "ocrConfidence": 73.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF008-P019-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 19,
+      "extractedContent": "यदि कोई छात्र किसी संख्या को = के बजाय é से गुणा करता है, तो प्राप्त Tea % त्रुटि कितनी होगी?",
+      "ocrConfidence": 69.37,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

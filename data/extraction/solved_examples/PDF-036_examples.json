@@ -1,0 +1,115 @@
+{
+  "fileId": "PDF-036",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+  "totalItems": 9,
+  "items": [
+    {
+      "contentId": "EX-PDF036-P001-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 1,
+      "extractedContent": "8९. « AB = 45} हि",
+      "ocrConfidence": 62.97,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P002-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 2,
+      "extractedContent": "6. FR. 599 ९१० pouty > 370९६ = ७6९७० Ci 4s true)",
+      "ocrConfidence": 67.19,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P003-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 3,
+      "extractedContent": "25. In AABC, ADLBC and BELAC. AD and BE intersect each other at F. If BF = AC, then the measure of 482 />",
+      "ocrConfidence": 59.55,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P003-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 3,
+      "extractedContent": "8. दर व00,५५ ication & y. Cos >) RR है",
+      "ocrConfidence": 59.55,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P003-005",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 3,
+      "extractedContent": "४. ॥0फ४४६ ib made by angle bisettors",
+      "ocrConfidence": 59.55,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P006-006",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 6,
+      "extractedContent": "22. (9) Ac Be",
+      "ocrConfidence": 57.59,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P008-007",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 8,
+      "extractedContent": "30. Triangle ABC has side lengths AB = 22, AC = 4.8, The line through in-center of triangle ABC parallel to BC intersec!s",
+      "ocrConfidence": 65.78,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P008-008",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 8,
+      "extractedContent": "07. as 0 - 2 abs,",
+      "ocrConfidence": 65.78,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF036-P011-009",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageNumber": 11,
+      "extractedContent": "22. 0 re = K =",
+      "ocrConfidence": 66.35,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

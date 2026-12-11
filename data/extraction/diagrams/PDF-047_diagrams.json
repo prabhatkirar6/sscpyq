@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-047",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF047-P001",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 1,
+      "extractedContent": "|\na Tea\n| 3D Mensuration Sheet-6 Enh AO\nD oe P tri je न total i\nThe base of a right pyramid is an equilateral triangle of side 2045 cm. If the total surface area of the Puramig ९\n| 270V3 s4.cm its height is: mi\nएक पिरामिड का आधार एक समबाहु त्रिभुज है",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

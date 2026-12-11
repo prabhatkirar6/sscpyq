@@ -1,0 +1,43 @@
+{
+  "sourcePdf": "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+  "fileId": "PDF-059",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "TRICK-PDF059-CH04-001",
+      "contentType": "short_trick",
+      "chapter": "ऊंचाई और दूरी (Height and Distance)",
+      "sourcePdf": "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "repoPath": "pdfs/SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "pageNumber": 498,
+      "extractedContent": "Short Trick :- 1 → 30 m",
+      "extractionMethod": "pdftotext_bbox_3col",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFIED_TEXT"
+    },
+    {
+      "contentId": "TRICK-PDF059-CH04-002",
+      "contentType": "short_trick",
+      "chapter": "ऊंचाई और दूरी (Height and Distance)",
+      "sourcePdf": "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "repoPath": "pdfs/SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "pageNumber": 498,
+      "extractedContent": "S hort Trick :-",
+      "extractionMethod": "pdftotext_bbox_3col",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFIED_TEXT"
+    },
+    {
+      "contentId": "TRICK-PDF059-CH10-003",
+      "contentType": "short_trick",
+      "chapter": "कार्य और समय (Time and Work)",
+      "sourcePdf": "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "repoPath": "pdfs/SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "pageNumber": 543,
+      "extractedContent": "(Shortcut- Recommended)",
+      "extractionMethod": "pdftotext_bbox_3col",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFIED_TEXT"
+    }
+  ]
+}

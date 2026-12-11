@@ -1,0 +1,51 @@
+{
+  "fileId": "PDF-027",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "DIAG-PDF027-P001",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "pageNumber": 1,
+      "extractedContent": "$ na_pdaf\nJ rch on Telegram @apna_\n33, A circular running path is 452 m in circumference. Two men start from the same point and walk in opponits\ndirection at the speed of 7.5 km/h and 9 km/h, respectively. When will they meet for the first time?\nएक व",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF027-P002",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "pageNumber": 2,
+      "extractedContent": ". A,B, and C start running simultaneously, starting from a point, around a circular track of length 900m, with\na respective speeds of 3m/s, 5m/s, and 6m/s. A and B run in the same direction while C runs in the opposite\ndirection of the other two. Aft",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF027-P003",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "pageNumber": 3,
+      "extractedContent": "42 Pand Q started running from a point on a circular track 800 m long at speeds of 6m/sec and 2m/sec simultaneously\nin opposite directions. After meeting for the first time, they exchange their speeds. After how many seconds wilj\nthey meet again?/P औ",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF027-P019",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "pageNumber": 19,
+      "extractedContent": "Boat & Streai\n4. A boat can go 3.6 km upstream and 5.4 km downstream in 54 minutes. While it can go 5.4 km upstrea\n3.6 km downstream in 58.5 minutes. The time taken by the boat in going l0 km downstream is: “Petreant ang\nएक नाव 3.6 किमी धार प्रवाह की",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

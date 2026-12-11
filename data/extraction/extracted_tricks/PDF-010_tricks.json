@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-010",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "TRICK-PDF010-P009-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "pageNumber": 9,
+      "extractedContent": "[204 method | Method | vot ng —> # जी yal",
+      "ocrConfidence": 75.37,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

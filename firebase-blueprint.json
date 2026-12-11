@@ -1,0 +1,446 @@
+{
+  "entities": {
+    "Subject": {
+      "title": "Subject",
+      "description": "Top-level academic subject (strictly Mathematics for SSC exams).",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "nameEn": { "type": "string", "maxLength": 120 },
+        "nameHi": { "type": "string", "maxLength": 120 },
+        "totalChapters": { "type": "integer" },
+        "totalReadyQuestions": { "type": "integer" }
+      },
+      "required": ["subjectId", "nameEn"]
+    },
+    "Chapter": {
+      "title": "Chapter",
+      "description": "Mathematics chapter from the 33-chapter SSC knowledge base.",
+      "type": "object",
+      "properties": {
+        "chapterId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "nameEn": { "type": "string", "maxLength": 200 },
+        "nameHi": { "type": "string", "maxLength": 200 },
+        "domain": { "type": "string", "maxLength": 120 },
+        "topicIds": { "type": "array" },
+        "counts": { "type": "object" }
+      },
+      "required": ["chapterId", "nameEn", "domain"]
+    },
+    "Topic": {
+      "title": "Topic",
+      "description": "Topic belonging to a Mathematics chapter.",
+      "type": "object",
+      "properties": {
+        "topicId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "maxLength": 240 },
+        "subtopicIds": { "type": "array" },
+        "counts": { "type": "object" }
+      },
+      "required": ["topicId", "chapterId", "name"]
+    },
+    "Subtopic": {
+      "title": "Subtopic",
+      "description": "Subtopic belonging to a Mathematics topic.",
+      "type": "object",
+      "properties": {
+        "subtopicId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "topicId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "maxLength": 240 },
+        "conceptIds": { "type": "array" },
+        "counts": { "type": "object" }
+      },
+      "required": ["subtopicId", "topicId", "chapterId", "name"]
+    },
+    "Concept": {
+      "title": "Concept",
+      "description": "Atomic Mathematics concept linked to formulas, rules, tricks, examples, and PYQs.",
+      "type": "object",
+      "properties": {
+        "conceptId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subtopicId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "topicId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "maxLength": 300 },
+        "readyPyqCount": { "type": "integer" }
+      },
+      "required": ["conceptId", "subtopicId", "topicId", "chapterId", "name"]
+    },
+    "Formula": {
+      "title": "Formula",
+      "description": "Verified or OCR-extracted mathematical formula linked to concept hierarchy.",
+      "type": "object",
+      "properties": {
+        "formulaId": { "type": "string", "maxLength": 100, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "string", "maxLength": 64 },
+        "subtopicId": { "type": "string", "maxLength": 64 },
+        "conceptId": { "type": "string", "maxLength": 64 },
+        "formulaText": { "type": "string", "maxLength": 4000 },
+        "sourcePdfId": { "type": "string", "maxLength": 32 },
+        "pageNumber": { "type": "integer" }
+      },
+      "required": ["formulaId", "formulaText"]
+    },
+    "Rule": {
+      "title": "Rule",
+      "description": "Mathematics theorem or divisibility/property rule.",
+      "type": "object",
+      "properties": {
+        "ruleId": { "type": "string", "maxLength": 100, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "conceptId": { "type": "string", "maxLength": 64 },
+        "ruleText": { "type": "string", "maxLength": 4000 },
+        "sourcePdfId": { "type": "string", "maxLength": 32 },
+        "pageNumber": { "type": "integer" }
+      },
+      "required": ["ruleId", "ruleText"]
+    },
+    "Trick": {
+      "title": "Trick",
+      "description": "Short calculation or problem-solving trick.",
+      "type": "object",
+      "properties": {
+        "trickId": { "type": "string", "maxLength": 100, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "conceptId": { "type": "string", "maxLength": 64 },
+        "trickText": { "type": "string", "maxLength": 4000 },
+        "sourcePdfId": { "type": "string", "maxLength": 32 },
+        "pageNumber": { "type": "integer" }
+      },
+      "required": ["trickId", "trickText"]
+    },
+    "SolvedExample": {
+      "title": "SolvedExample",
+      "description": "Solved example from class notes.",
+      "type": "object",
+      "properties": {
+        "exampleId": { "type": "string", "maxLength": 100, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "conceptId": { "type": "string", "maxLength": 64 },
+        "exampleText": { "type": "string", "maxLength": 8000 },
+        "sourcePdfId": { "type": "string", "maxLength": 32 },
+        "pageNumber": { "type": "integer" }
+      },
+      "required": ["exampleId", "exampleText"]
+    },
+    "CanonicalQuestion": {
+      "title": "CanonicalQuestion",
+      "description": "Deduplicated canonical SSC Mathematics PYQ/practice question with Phase 4 eligibility and verification status.",
+      "type": "object",
+      "properties": {
+        "canonicalId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "questionText": { "type": "string", "maxLength": 12000 },
+        "correctAnswer": { "type": "string", "maxLength": 16 },
+        "answerStatus": { "type": "string", "enum": ["SOURCE_VERIFIED", "MATHEMATICALLY_VERIFIED", "VERIFIED_TEXT", "VERIFICATION_REQUIRED", "ANSWER_MISSING", "AMBIGUOUS"] },
+        "eligibilityStatus": { "type": "string", "enum": ["READY", "REVIEW_REQUIRED", "INELIGIBLE"] },
+        "isMathematics": { "type": "boolean" },
+        "hasSolution": { "type": "boolean" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "conceptId": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["canonicalId", "questionText", "answerStatus", "eligibilityStatus", "isMathematics"]
+    },
+    "QuestionSource": {
+      "title": "QuestionSource",
+      "description": "Source PDF audit metadata from Phase 1 and Phase 2.",
+      "type": "object",
+      "properties": {
+        "fileId": { "type": "string", "maxLength": 32, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "filename": { "type": "string", "maxLength": 240 },
+        "documentType": { "type": "string", "maxLength": 120 },
+        "pageCount": { "type": "integer" },
+        "processingStatus": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["fileId", "filename"]
+    },
+    "ExamMetadataEntry": {
+      "title": "ExamMetadataEntry",
+      "description": "Verified SSC exam paper/shift summary metadata.",
+      "type": "object",
+      "properties": {
+        "metaId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "examName": { "type": "string", "maxLength": 64 },
+        "tier": { "type": "string", "maxLength": 32 },
+        "paperAuthenticityCategory": { "type": "string", "maxLength": 64 },
+        "questionCount": { "type": "integer" }
+      },
+      "required": ["metaId", "examName"]
+    },
+    "ContentManifest": {
+      "title": "ContentManifest",
+      "description": "Global content and Phase 4 quality audit manifest.",
+      "type": "object",
+      "properties": {
+        "manifestId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "phase": { "type": "string", "maxLength": 64 },
+        "totalCanonicalQuestions": { "type": "integer" },
+        "readyQuestions": { "type": "integer" }
+      },
+      "required": ["manifestId", "phase", "readyQuestions"]
+    },
+    "ContentReview": {
+      "title": "ContentReview",
+      "description": "Admin review decision for a REVIEW_REQUIRED canonical question.",
+      "type": "object",
+      "properties": {
+        "canonicalId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "reviewDecision": { "type": "string", "enum": ["APPROVED_READY", "KEEP_REVIEW_REQUIRED", "MARK_INELIGIBLE"] },
+        "reviewedByUid": { "type": "string", "maxLength": 128 },
+        "reviewedByEmail": { "type": "string", "maxLength": 200 },
+        "notes": { "type": "string", "maxLength": 2000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["canonicalId", "reviewDecision", "reviewedByUid", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized administrator registry record.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 200 },
+        "grantedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Individual student/admin profile isolated per uid.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 160 },
+        "photoURL": { "type": "string", "maxLength": 1000 },
+        "role": { "type": "string", "enum": ["student", "admin"] },
+        "targetExam": { "type": "string", "enum": ["SSC CGL", "SSC CHSL", "SSC GD", "SSC CPO"] },
+        "targetCycle": { "type": "string", "maxLength": 32 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "role", "targetExam", "targetCycle", "createdAt", "updatedAt"]
+    },
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "Aggregated student progress counters.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "pyqsSolved": { "type": "integer" },
+        "pyqsAttempted": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "incorrectCount": { "type": "integer" },
+        "skippedCount": { "type": "integer" },
+        "totalStudySeconds": { "type": "integer" },
+        "currentStreak": { "type": "integer" },
+        "longestStreak": { "type": "integer" },
+        "lastStudyDate": { "type": "string", "maxLength": 16 },
+        "completedConceptIds": { "type": "array" },
+        "chapterSolvedCounts": { "type": "object" },
+        "lastActivity": { "type": "object", "description": "Cross-device resume pointer for Continue Where You Left Off." },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "pyqsSolved", "pyqsAttempted", "correctCount", "incorrectCount", "totalStudySeconds", "currentStreak", "updatedAt"]
+    },
+    "PracticeSession": {
+      "title": "PracticeSession",
+      "description": "Individual Practice Engine session document.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sessionId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "filters": { "type": "object" },
+        "questionIds": { "type": "array" },
+        "answers": { "type": "object" },
+        "outcomes": { "type": "object" },
+        "status": { "type": "string", "enum": ["ACTIVE", "COMPLETED"] },
+        "currentIndex": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "incorrectCount": { "type": "integer" },
+        "durationSeconds": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "sessionId", "questionIds", "status", "createdAt", "updatedAt"]
+    },
+    "MockAttempt": {
+      "title": "MockAttempt",
+      "description": "Mathematics-only CBT Mock Test session with autosave and terminal submit lock.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "mockId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "examName": { "type": "string", "enum": ["SSC CGL", "SSC CHSL", "SSC GD", "SSC CPO"] },
+        "targetCycle": { "type": "string", "maxLength": 32 },
+        "tier": { "type": "string", "maxLength": 32 },
+        "label": { "type": "string", "maxLength": 120 },
+        "compositionSummary": { "type": "string", "maxLength": 400 },
+        "questionIds": { "type": "array" },
+        "responses": { "type": "object" },
+        "questionStatuses": { "type": "object" },
+        "timeLimitSeconds": { "type": "integer" },
+        "remainingSeconds": { "type": "integer" },
+        "currentIndex": { "type": "integer" },
+        "status": { "type": "string", "enum": ["IN_PROGRESS", "SUBMITTED"] },
+        "score": { "type": "number" },
+        "correctCount": { "type": "integer" },
+        "incorrectCount": { "type": "integer" },
+        "unattemptedCount": { "type": "integer" },
+        "accuracy": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "mockId", "examName", "targetCycle", "questionIds", "status", "timeLimitSeconds", "remainingSeconds", "createdAt", "updatedAt"]
+    },
+    "Rapid10Session": {
+      "title": "Rapid10Session",
+      "description": "Rapid 10 sprint session with concept breakdown.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sessionId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "questionIds": { "type": "array" },
+        "answers": { "type": "object" },
+        "outcomes": { "type": "object" },
+        "conceptBreakdown": { "type": "object" },
+        "status": { "type": "string", "enum": ["ACTIVE", "COMPLETED"] },
+        "currentIndex": { "type": "integer" },
+        "score": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "incorrectCount": { "type": "integer" },
+        "accuracy": { "type": "number" },
+        "durationSeconds": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "sessionId", "questionIds", "status", "createdAt", "updatedAt"]
+    },
+    "DailyLog": {
+      "title": "DailyLog",
+      "description": "Per-day study log keyed by YYYY-MM-DD in IST.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dateKey": { "type": "string", "maxLength": 16, "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "timezone": { "type": "string", "maxLength": 64 },
+        "questionsAttempted": { "type": "integer" },
+        "questionsCompleted": { "type": "integer" },
+        "correctAnswers": { "type": "integer" },
+        "incorrectAnswers": { "type": "integer" },
+        "practiceDurationSec": { "type": "integer" },
+        "mockDurationSec": { "type": "integer" },
+        "conceptsStudied": { "type": "array" },
+        "sessionsCount": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "dateKey", "timezone", "questionsAttempted", "questionsCompleted", "correctAnswers", "incorrectAnswers", "updatedAt"]
+    },
+    "WeaknessRecord": {
+      "title": "WeaknessRecord",
+      "description": "Evidence-based concept mastery and weakness classification.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "conceptId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "attempts": { "type": "integer" },
+        "correct": { "type": "integer" },
+        "incorrect": { "type": "integer" },
+        "skipped": { "type": "integer" },
+        "totalTimeSec": { "type": "integer" },
+        "formulaErrors": { "type": "integer" },
+        "recentOutcomes": { "type": "array" },
+        "accuracy": { "type": "number" },
+        "classification": { "type": "string", "enum": ["STRONG", "IMPROVING", "WEAK", "INSUFFICIENT_EVIDENCE"] },
+        "confidence": { "type": "string", "enum": ["LOW", "MEDIUM", "HIGH"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "conceptId", "attempts", "correct", "incorrect", "classification", "confidence", "updatedAt"]
+    },
+    "BookmarkItem": {
+      "title": "BookmarkItem",
+      "description": "Bookmarked canonical PYQ for quick revision.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "canonicalId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "conceptId": { "type": "string", "maxLength": 64 },
+        "examName": { "type": "string", "maxLength": 64 },
+        "note": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "canonicalId", "createdAt"]
+    },
+    "QuestionLedgerEntry": {
+      "title": "QuestionLedgerEntry",
+      "description": "Centralized No-PYQ-Overlap allocation & completion ledger per canonicalId.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "canonicalId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["ALLOCATED", "COMPLETED"] },
+        "allocatedSessionId": { "type": "string", "maxLength": 128 },
+        "allocatedMode": { "type": "string", "enum": ["PRACTICE", "RAPID10", "MOCK"] },
+        "lastAnswer": { "type": "string", "maxLength": 16 },
+        "lastOutcome": { "type": "string", "enum": ["CORRECT", "INCORRECT", "SKIPPED", "UNATTEMPTED"] },
+        "attemptCount": { "type": "integer" },
+        "timeSpentSec": { "type": "integer" },
+        "conceptId": { "type": "string", "maxLength": 64 },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "allocatedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "canonicalId", "status", "allocatedSessionId", "allocatedMode", "attemptCount", "updatedAt"]
+    },
+    "StudySessionLog": {
+      "title": "StudySessionLog",
+      "description": "Unified summary record of a student's Practice, Rapid 10, or Mock session.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sessionId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "mode": { "type": "string", "enum": ["PRACTICE", "RAPID10", "MOCK"] },
+        "title": { "type": "string", "maxLength": 160 },
+        "questionCount": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "accuracy": { "type": "number" },
+        "durationSeconds": { "type": "integer" },
+        "status": { "type": "string", "enum": ["ACTIVE", "COMPLETED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "sessionId", "mode", "title", "questionCount", "status", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/subjects/{subjectId}": { "schema": { "$ref": "#/entities/Subject" }, "description": "Shared Mathematics subject metadata." },
+    "/chapters/{chapterId}": { "schema": { "$ref": "#/entities/Chapter" }, "description": "Shared 33 Mathematics chapters." },
+    "/topics/{topicId}": { "schema": { "$ref": "#/entities/Topic" }, "description": "Shared 52 Mathematics topics." },
+    "/subtopics/{subtopicId}": { "schema": { "$ref": "#/entities/Subtopic" }, "description": "Shared 67 Mathematics subtopics." },
+    "/concepts/{conceptId}": { "schema": { "$ref": "#/entities/Concept" }, "description": "Shared 71 Mathematics concepts." },
+    "/formulas/{formulaId}": { "schema": { "$ref": "#/entities/Formula" }, "description": "Shared Mathematics formulas." },
+    "/rules/{ruleId}": { "schema": { "$ref": "#/entities/Rule" }, "description": "Shared Mathematics rules and theorems." },
+    "/tricks/{trickId}": { "schema": { "$ref": "#/entities/Trick" }, "description": "Shared Mathematics short tricks." },
+    "/solved_examples/{exampleId}": { "schema": { "$ref": "#/entities/SolvedExample" }, "description": "Shared Mathematics solved examples." },
+    "/questions/{canonicalId}": { "schema": { "$ref": "#/entities/CanonicalQuestion" }, "description": "Shared canonical Mathematics PYQs." },
+    "/question_sources/{sourcePdfId}": { "schema": { "$ref": "#/entities/QuestionSource" }, "description": "Source PDF audit references." },
+    "/exam_metadata/{metaId}": { "schema": { "$ref": "#/entities/ExamMetadataEntry" }, "description": "Exam metadata summary entries." },
+    "/content_manifest/{manifestId}": { "schema": { "$ref": "#/entities/ContentManifest" }, "description": "Content and Phase 4 manifest." },
+    "/content_reviews/{canonicalId}": { "schema": { "$ref": "#/entities/ContentReview" }, "description": "Admin QA review decisions." },
+    "/admins/{adminUid}": { "schema": { "$ref": "#/entities/AdminRecord" }, "description": "Authorized admin UIDs." },
+    "/users/{uid}": { "schema": { "$ref": "#/entities/UserProfile" }, "description": "Private student/admin profile." },
+    "/user_progress/{uid}": { "schema": { "$ref": "#/entities/UserProgress" }, "description": "Private aggregated student progress." },
+    "/practice_attempts/{uid}/sessions/{sessionId}": { "schema": { "$ref": "#/entities/PracticeSession" }, "description": "Private Practice Engine sessions." },
+    "/mock_attempts/{uid}/tests/{mockId}": { "schema": { "$ref": "#/entities/MockAttempt" }, "description": "Private CBT Mock Test attempts." },
+    "/rapid10_history/{uid}/sessions/{sessionId}": { "schema": { "$ref": "#/entities/Rapid10Session" }, "description": "Private Rapid 10 sessions." },
+    "/daily_logs/{uid}/days/{dateKey}": { "schema": { "$ref": "#/entities/DailyLog" }, "description": "Private daily study logs." },
+    "/weakness_records/{uid}/concepts/{conceptId}": { "schema": { "$ref": "#/entities/WeaknessRecord" }, "description": "Private concept weakness records." },
+    "/bookmarks/{uid}/items/{canonicalId}": { "schema": { "$ref": "#/entities/BookmarkItem" }, "description": "Private question bookmarks." },
+    "/question_history/{uid}/ledger/{canonicalId}": { "schema": { "$ref": "#/entities/QuestionLedgerEntry" }, "description": "Private No-PYQ-Overlap allocation & completion ledger." },
+    "/study_sessions/{uid}/items/{sessionId}": { "schema": { "$ref": "#/entities/StudySessionLog" }, "description": "Private recent study sessions." }
+  }
+}

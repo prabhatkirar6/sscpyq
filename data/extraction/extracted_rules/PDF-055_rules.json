@@ -1,0 +1,91 @@
+{
+  "fileId": "PDF-055",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+  "totalItems": 7,
+  "items": [
+    {
+      "contentId": "RULE-PDF055-P003-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 3,
+      "extractedContent": "27 A ८88८+ ८98८5 CACD (Ext angie theorem) Pt 3",
+      "ocrConfidence": 65.94,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF055-P005-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 5,
+      "extractedContent": "os a * cabon Rule :> A :",
+      "ocrConfidence": 53.8,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF055-P005-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 5,
+      "extractedContent": "\\ Concept: ee ८८८33... — 25२० पर",
+      "ocrConfidence": 53.8,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF055-P006-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 6,
+      "extractedContent": "हे. कक cae I+ end ०! casey end 2:4",
+      "ocrConfidence": 60.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF055-P008-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 8,
+      "extractedContent": "aN Concept: 0,",
+      "ocrConfidence": 58.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF055-P008-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 8,
+      "extractedContent": "= Concept: eee पत्त तक ig",
+      "ocrConfidence": 58.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF055-P011-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 11,
+      "extractedContent": "= Concept: SS Se",
+      "ocrConfidence": 60.33,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

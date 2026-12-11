@@ -1,0 +1,29 @@
+{
+  "fileId": "PDF-056",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "DIAG-PDF056-P006",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 6,
+      "extractedContent": ". ¥ e\n| ee\nProbability Sheet-2 x\n| ७)... ७॥) G2) (33) (५५) (55) (66) 9(%०७७) = = हि.\n| पा). (७७७) Fisst dice Ga from second dial) = I= P (doublet) |\n। ir एड + = 50 | 4 कर] b\nMat (mr) 5५७७४ (37>) ७ (59) (62) + Probability = h= lie] 4\n:\n8 जद. two dice ",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF056-P013",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 13,
+      "extractedContent": "a 9923\n»\n| ee\n| =a z\na e सांख्यिकी रा\n| i (सांख्यिकी) ः\n। Statistics\n», CHAPTER; ४ हे कि = :\nes\na ar data. F ( observati\n| is ir jue oceurs in the data. Frequency of observations\ni Pa, of a particular value is the number of times the valu :\nwe The ee",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

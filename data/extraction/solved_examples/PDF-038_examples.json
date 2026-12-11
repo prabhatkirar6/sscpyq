@@ -1,0 +1,67 @@
+{
+  "fileId": "PDF-038",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+  "totalItems": 5,
+  "items": [
+    {
+      "contentId": "EX-PDF038-P003-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 3,
+      "extractedContent": "९. gut १8४०७",
+      "ocrConfidence": 64.42,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF038-P004-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 4,
+      "extractedContent": "2. 3 = |",
+      "ocrConfidence": 66.33,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF038-P008-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 8,
+      "extractedContent": "2. or Sm = a =< ay om",
+      "ocrConfidence": 63.51,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF038-P014-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 14,
+      "extractedContent": "94. one of the diagonals of a rhombus is 70 percent of the other diagonal. What is th 5 Geometry Beer",
+      "ocrConfidence": 60.83,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF038-P014-005",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 14,
+      "extractedContent": "3. One side of a rhombus is 26 cm and one of the diagonals is 42 cm. What is the area of the rhombus? rom",
+      "ocrConfidence": 60.83,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

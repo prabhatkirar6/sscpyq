@@ -1,0 +1,103 @@
+{
+  "fileId": "PDF-050",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+  "totalItems": 8,
+  "items": [
+    {
+      "contentId": "EX-PDF050-P004-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 4,
+      "extractedContent": "2. २.० ४ 2-250 के २2 = |",
+      "ocrConfidence": 46.89,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P004-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 4,
+      "extractedContent": "2. ad, = 2. ry we",
+      "ocrConfidence": 46.89,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P007-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 7,
+      "extractedContent": "q 2 2 2 ta",
+      "ocrConfidence": 48.93,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P008-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 8,
+      "extractedContent": "8. if x= 32.5, y > 34.6 and 25 30.9, then the value o ie हि",
+      "ocrConfidence": 52.24,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P009-005",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 9,
+      "extractedContent": "56. Which of the following is a factor of 3V3x' + 2V2y? -8xy + 6V6 ? \\ )",
+      "ocrConfidence": 52.67,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P011-006",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 11,
+      "extractedContent": "3. 3 che 2 %",
+      "ocrConfidence": 49.98,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P012-007",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 12,
+      "extractedContent": "2. 2२5 पलक. y+ Bis:",
+      "ocrConfidence": 49.36,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF050-P014-008",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 14,
+      "extractedContent": "2. - 2",
+      "ocrConfidence": 50.29,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

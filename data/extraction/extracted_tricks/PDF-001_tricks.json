@@ -1,0 +1,79 @@
+{
+  "fileId": "PDF-001",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+  "totalItems": 6,
+  "items": [
+    {
+      "contentId": "TRICK-PDF001-P019-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 19,
+      "extractedContent": "Divisibility Rule of 2, 4, 8, 6 To check divisibility of 3, we apply following method»",
+      "ocrConfidence": 73.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF001-P019-002",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 19,
+      "extractedContent": "» 2» Last digit should be zero or divisible by 2. ]3 की विभाज्यता जाँचने के लिए हम निम्नलिखित विधि का प्रयोग करते",
+      "ocrConfidence": 73.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF001-P019-003",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 19,
+      "extractedContent": "i 46 -+ shar + S626 से Teves होते iG To कहना: divisibility of 7, we apply following method",
+      "ocrConfidence": 73.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF001-P019-004",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 19,
+      "extractedContent": "Ee i U7 विभाज्यता जाँचने के लिए हम निम्नलिखित विधि का प्रयोग करते हैं-+",
+      "ocrConfidence": 73.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF001-P019-005",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 19,
+      "extractedContent": "To check divisibility of 7, we apply following method—> 3%",
+      "ocrConfidence": 73.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF001-P019-006",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 19,
+      "extractedContent": "! 7 की विभाज्यता जाँचने के लिए के लिये हम इस विधि को करते > ५... षाए number of the form ABAB is divisble by 0",
+      "ocrConfidence": 73.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

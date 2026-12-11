@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-004",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF004-P021",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 21,
+      "extractedContent": "3 5. The sides of a triangular field are 62 m, 86 m and 279 पा. Find the greatest length of tape that would be able to\nexactly measure each of them without any fractions. /@ त्रिभुजाकार मैदान की भुजाएँ 62 मी., 86 मी. और 279 मी. हैं। उस टेप\nकी अधिकतम ",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

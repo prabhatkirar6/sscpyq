@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-001",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF001-P010",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageNumber": 10,
+      "extractedContent": "Number System Sh\nLak three no'= x-), x, २+।\nert) +4 CH= (८+)-० (२+)\npeas x(a) A Bnumbeyawr —ly05]\naan (3 Bag [ony #*« | Hee\nKe +2, -2 -3,-25-] ७\nक्‍ How many Pairs (m, n) of positive integers satisfy the ni-m= 4०5\nequation m? + 05 = n?? (nm) Une m) =",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

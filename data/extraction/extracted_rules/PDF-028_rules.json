@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-028",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "RULE-PDF028-P011-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+      "pageNumber": 11,
+      "extractedContent": "Relative speed ७ same (Gi-S2) in both Cases",
+      "ocrConfidence": 79.13,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

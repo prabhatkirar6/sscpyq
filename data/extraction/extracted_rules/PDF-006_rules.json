@@ -1,0 +1,139 @@
+{
+  "fileId": "PDF-006",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+  "totalItems": 11,
+  "items": [
+    {
+      "contentId": "RULE-PDF006-P004-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 4,
+      "extractedContent": "| ab+cs—sabe LCase) श्र",
+      "ocrConfidence": 53.02,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P007-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 7,
+      "extractedContent": "सरलीकृत करने पर, गुणनफल (2-३ १-६) arte - 3) के बराबर होगा:",
+      "ocrConfidence": 45.05,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P011-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 11,
+      "extractedContent": "aft दो घतात्पक संख्याओं का योग 65 है और उनके गुणनफल का वर्गमूल 26 है, तो उनके ब्युत्क्रमों का योग ज्ञात करें।",
+      "ocrConfidence": 68.47,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P011-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 11,
+      "extractedContent": "यदि तीन लगातार धनात्मक पूर्णांक का गुणनफल 5600@, तो इन पूर्णांकों के वर्ग का योग है?",
+      "ocrConfidence": 68.47,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P012-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 12,
+      "extractedContent": "0.325 और .0302 के गुणनफल में दशमलब बिंदु के बाद कितने अंक होंगे?",
+      "ocrConfidence": 65.08,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P012-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 12,
+      "extractedContent": "97. How much be the multiplication of 0.529 and 2.0 is more by ?/0.529 और 2.0 का गुणनफल | 4 कितना अधिक है?",
+      "ocrConfidence": 65.08,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P012-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 12,
+      "extractedContent": "Mm, Concept: -",
+      "ocrConfidence": 65.08,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P020-008",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 20,
+      "extractedContent": "घर एक पूर्ण वर्ग संख्या प्राप्त होती है। वह छोटी से छोटी संख्या ज्ञात करें, जिसे xd गुणा करने पर पूर्ण वर्ग संख्या प्राप्त हो।",
+      "ocrConfidence": 65.32,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P021-009",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 21,
+      "extractedContent": "चार लगातार विषम संख्याओं के गुणनफल में क्या जोड़ा जाए कि वह पूर्ण बर्ग बन जाए?",
+      "ocrConfidence": 68.34,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P021-010",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 21,
+      "extractedContent": "चार लगातार संख्याओं के गुणनफल में क्या जोड़ा जाए कि वह पूर्ण वर्ग बन जाए?",
+      "ocrConfidence": 68.34,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF006-P024-011",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageNumber": 24,
+      "extractedContent": "| ७७५० ob indices Cams के नियम) a",
+      "ocrConfidence": 54.85,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "fileId": "PDF-057",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "RULE-PDF057-P008-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 8,
+      "extractedContent": "\"Wi, वितरण का माध्य 22 है और मानक बिचलन 7 है। गुणांक भिनतता का मान क्‍या है? 3०",
+      "ocrConfidence": 54.25,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF057-P008-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 8,
+      "extractedContent": "© शक बंटन का माध्य 22 हैं और मानक विचलन 5 है। विचरण गुणांक का मान क्‍या है?",
+      "ocrConfidence": 54.25,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

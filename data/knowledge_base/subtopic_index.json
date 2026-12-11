@@ -1,0 +1,1350 @@
+{
+  "generatedAt": "2026-12-10T06:58:59.985805Z",
+  "totalSubtopics": 67,
+  "subtopics": [
+    {
+      "subtopicId": "SUB-01-01-01",
+      "topicId": "TOP-01-01",
+      "chapterId": "CH-01",
+      "name": "Number Types & Decimal Expansions",
+      "conceptIds": [
+        "CON-01-01-01-01",
+        "CON-01-01-01-02"
+      ],
+      "counts": {
+        "notes": 12,
+        "formulas": 630,
+        "rules": 40,
+        "tricks": 2,
+        "examples": 106,
+        "pyqs": 142,
+        "tables": 0,
+        "diagrams": 6
+      },
+      "nameHi": "संख्या प्रकार एवं दशमलव प्रसार"
+    },
+    {
+      "subtopicId": "SUB-01-02-01",
+      "topicId": "TOP-01-02",
+      "chapterId": "CH-01",
+      "name": "Divisibility Rules",
+      "conceptIds": [
+        "CON-01-02-01-01"
+      ],
+      "counts": {
+        "notes": 27,
+        "formulas": 38,
+        "rules": 10,
+        "tricks": 4,
+        "examples": 66,
+        "pyqs": 199,
+        "tables": 0,
+        "diagrams": 11
+      },
+      "nameHi": "विभाज्यता के नियम"
+    },
+    {
+      "subtopicId": "SUB-01-02-02",
+      "topicId": "TOP-01-02",
+      "chapterId": "CH-01",
+      "name": "Remainder Theorem & Cyclicity",
+      "conceptIds": [
+        "CON-01-02-02-01",
+        "CON-01-02-02-02"
+      ],
+      "counts": {
+        "notes": 27,
+        "formulas": 56,
+        "rules": 8,
+        "tricks": 0,
+        "examples": 71,
+        "pyqs": 62,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "nameHi": "शेषफल प्रमेय एवं चक्रीयता"
+    },
+    {
+      "subtopicId": "SUB-01-02-03",
+      "topicId": "TOP-01-02",
+      "chapterId": "CH-01",
+      "name": "Factors & Divisors",
+      "conceptIds": [
+        "CON-01-02-03-01"
+      ],
+      "counts": {
+        "notes": 4,
+        "formulas": 33,
+        "rules": 38,
+        "tricks": 0,
+        "examples": 12,
+        "pyqs": 11,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "गुणनखंड एवं भाजक"
+    },
+    {
+      "subtopicId": "SUB-01-03-01",
+      "topicId": "TOP-01-03",
+      "chapterId": "CH-01",
+      "name": "Arithmetic, Geometric & Special Series",
+      "conceptIds": [
+        "CON-01-03-01-01"
+      ],
+      "counts": {
+        "notes": 3,
+        "formulas": 10,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 3,
+        "pyqs": 6,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "समांतर, गुणोत्तर एवं विशेष श्रेणी"
+    },
+    {
+      "subtopicId": "SUB-02-01-01",
+      "topicId": "TOP-02-01",
+      "chapterId": "CH-02",
+      "name": "LCM Computation & Remainder Problems",
+      "conceptIds": [
+        "CON-02-01-01-01"
+      ],
+      "counts": {
+        "notes": 9,
+        "formulas": 131,
+        "rules": 14,
+        "tricks": 1,
+        "examples": 35,
+        "pyqs": 30,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "ल.स. गणना एवं शेषफल प्रश्न"
+    },
+    {
+      "subtopicId": "SUB-02-02-01",
+      "topicId": "TOP-02-02",
+      "chapterId": "CH-02",
+      "name": "HCF Computation & Remainder Problems",
+      "conceptIds": [
+        "CON-02-02-01-01"
+      ],
+      "counts": {
+        "notes": 17,
+        "formulas": 234,
+        "rules": 23,
+        "tricks": 7,
+        "examples": 65,
+        "pyqs": 15,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "म.स. गणना एवं शेषफल प्रश्न"
+    },
+    {
+      "subtopicId": "SUB-02-03-01",
+      "topicId": "TOP-02-03",
+      "chapterId": "CH-02",
+      "name": "Product & Ratio Relations",
+      "conceptIds": [
+        "CON-02-03-01-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 21,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "गुणनफल एवं अनुपात संबंध"
+    },
+    {
+      "subtopicId": "SUB-03-01-01",
+      "topicId": "TOP-03-01",
+      "chapterId": "CH-03",
+      "name": "BODMAS, Fractions & Continued Fractions",
+      "conceptIds": [
+        "CON-03-01-01-01",
+        "CON-03-01-01-02"
+      ],
+      "counts": {
+        "notes": 26,
+        "formulas": 389,
+        "rules": 22,
+        "tricks": 0,
+        "examples": 79,
+        "pyqs": 319,
+        "tables": 0,
+        "diagrams": 8
+      },
+      "nameHi": "बोडमास, भिन्न एवं सतत भिन्न"
+    },
+    {
+      "subtopicId": "SUB-03-01-02",
+      "topicId": "TOP-03-01",
+      "chapterId": "CH-03",
+      "name": "Squares, Cubes & Identity-based Calculations",
+      "conceptIds": [
+        "CON-03-01-02-01"
+      ],
+      "counts": {
+        "notes": 8,
+        "formulas": 4,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 13,
+        "pyqs": 106,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "वर्ग, घन एवं सर्वसमिका गणना"
+    },
+    {
+      "subtopicId": "SUB-04-01-01",
+      "topicId": "TOP-04-01",
+      "chapterId": "CH-04",
+      "name": "Exponent Simplification & Comparison",
+      "conceptIds": [
+        "CON-04-01-01-01"
+      ],
+      "counts": {
+        "notes": 31,
+        "formulas": 348,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 78,
+        "pyqs": 7,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "nameHi": "घातांक सरलीकरण एवं तुलना"
+    },
+    {
+      "subtopicId": "SUB-04-02-01",
+      "topicId": "TOP-04-02",
+      "chapterId": "CH-04",
+      "name": "Conjugates & Nested Square Roots",
+      "conceptIds": [
+        "CON-04-02-01-01"
+      ],
+      "counts": {
+        "notes": 1,
+        "formulas": 1,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 1,
+        "pyqs": 37,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "संयुग्मी एवं अनंत वर्गमूल"
+    },
+    {
+      "subtopicId": "SUB-05-01-01",
+      "topicId": "TOP-05-01",
+      "chapterId": "CH-05",
+      "name": "Fraction-to-Percentage Conversions & Comparison",
+      "conceptIds": [
+        "CON-05-01-01-01"
+      ],
+      "counts": {
+        "notes": 41,
+        "formulas": 554,
+        "rules": 6,
+        "tricks": 4,
+        "examples": 129,
+        "pyqs": 238,
+        "tables": 0,
+        "diagrams": 47
+      },
+      "nameHi": "भिन्न से प्रतिशत रूपांतरण एवं तुलना"
+    },
+    {
+      "subtopicId": "SUB-05-02-01",
+      "topicId": "TOP-05-02",
+      "chapterId": "CH-05",
+      "name": "Successive Change, Price-Consumption & Population",
+      "conceptIds": [
+        "CON-05-02-01-01",
+        "CON-05-02-01-02"
+      ],
+      "counts": {
+        "notes": 5,
+        "formulas": 26,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 15,
+        "pyqs": 209,
+        "tables": 0,
+        "diagrams": 9
+      },
+      "nameHi": "क्रमिक परिवर्तन, मूल्य-खपत एवं जनसंख्या"
+    },
+    {
+      "subtopicId": "SUB-06-01-01",
+      "topicId": "TOP-06-01",
+      "chapterId": "CH-06",
+      "name": "Compounded Ratios, Distribution & Coin Problems",
+      "conceptIds": [
+        "CON-06-01-01-01"
+      ],
+      "counts": {
+        "notes": 28,
+        "formulas": 401,
+        "rules": 10,
+        "tricks": 0,
+        "examples": 86,
+        "pyqs": 263,
+        "tables": 0,
+        "diagrams": 6
+      },
+      "nameHi": "मिश्रित अनुपात, बंटवारा एवं सिक्कों के प्रश्न"
+    },
+    {
+      "subtopicId": "SUB-06-02-01",
+      "topicId": "TOP-06-02",
+      "chapterId": "CH-06",
+      "name": "Mean, Third & Fourth Proportional",
+      "conceptIds": [
+        "CON-06-02-01-01"
+      ],
+      "counts": {
+        "notes": 4,
+        "formulas": 6,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 15,
+        "pyqs": 75,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "मध्यानुपाती, तृतीयानुपाती एवं चतुर्थानुपाती"
+    },
+    {
+      "subtopicId": "SUB-07-01-01",
+      "topicId": "TOP-07-01",
+      "chapterId": "CH-07",
+      "name": "Capital × Time Profit Sharing",
+      "conceptIds": [
+        "CON-07-01-01-01"
+      ],
+      "counts": {
+        "notes": 9,
+        "formulas": 92,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 23,
+        "pyqs": 116,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "पूंजी × समय लाभ विभाजन"
+    },
+    {
+      "subtopicId": "SUB-08-01-01",
+      "topicId": "TOP-08-01",
+      "chapterId": "CH-08",
+      "name": "Basic, Consecutive Numbers & Replacement Problems",
+      "conceptIds": [
+        "CON-08-01-01-01"
+      ],
+      "counts": {
+        "notes": 24,
+        "formulas": 308,
+        "rules": 8,
+        "tricks": 2,
+        "examples": 82,
+        "pyqs": 407,
+        "tables": 1,
+        "diagrams": 17
+      },
+      "nameHi": "सामान्य, क्रमागत संख्याएँ एवं प्रतिस्थापन"
+    },
+    {
+      "subtopicId": "SUB-09-01-01",
+      "topicId": "TOP-09-01",
+      "chapterId": "CH-09",
+      "name": "Past, Present & Future Age Comparisons",
+      "conceptIds": [
+        "CON-09-01-01-01"
+      ],
+      "counts": {
+        "notes": 8,
+        "formulas": 64,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 21,
+        "pyqs": 59,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "nameHi": "भूत, वर्तमान एवं भविष्य आयु तुलना"
+    },
+    {
+      "subtopicId": "SUB-10-01-01",
+      "topicId": "TOP-10-01",
+      "chapterId": "CH-10",
+      "name": "Profit/Loss % on CP & SP",
+      "conceptIds": [
+        "CON-10-01-01-01"
+      ],
+      "counts": {
+        "notes": 38,
+        "formulas": 457,
+        "rules": 4,
+        "tricks": 0,
+        "examples": 132,
+        "pyqs": 345,
+        "tables": 0,
+        "diagrams": 15
+      },
+      "nameHi": "क्रय और विक्रय मूल्य पर लाभ-हानि प्रतिशत"
+    },
+    {
+      "subtopicId": "SUB-10-01-02",
+      "topicId": "TOP-10-01",
+      "chapterId": "CH-10",
+      "name": "Dishonest Shopkeeper & Faulty Weights",
+      "conceptIds": [
+        "CON-10-01-02-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 52,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "बेईमान दुकानदार एवं त्रुटिपूर्ण बाट"
+    },
+    {
+      "subtopicId": "SUB-11-01-01",
+      "topicId": "TOP-11-01",
+      "chapterId": "CH-11",
+      "name": "MP-CP-SP Relationship & Free Articles",
+      "conceptIds": [
+        "CON-11-01-01-01"
+      ],
+      "counts": {
+        "notes": 37,
+        "formulas": 483,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 124,
+        "pyqs": 537,
+        "tables": 0,
+        "diagrams": 9
+      },
+      "nameHi": "अंकित-क्रय-विक्रय मूल्य संबंध एवं मुफ्त वस्तुएँ"
+    },
+    {
+      "subtopicId": "SUB-12-01-01",
+      "topicId": "TOP-12-01",
+      "chapterId": "CH-12",
+      "name": "Concentration Mixing & Repeated Replacement",
+      "conceptIds": [
+        "CON-12-01-01-01"
+      ],
+      "counts": {
+        "notes": 17,
+        "formulas": 175,
+        "rules": 7,
+        "tricks": 0,
+        "examples": 51,
+        "pyqs": 162,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "सांद्रता मिश्रण एवं क्रमिक प्रतिस्थापन"
+    },
+    {
+      "subtopicId": "SUB-12-02-01",
+      "topicId": "TOP-12-02",
+      "chapterId": "CH-12",
+      "name": "Weighted Mean Ratio via Cross-Difference",
+      "conceptIds": [
+        "CON-12-02-01-01"
+      ],
+      "counts": {
+        "notes": 19,
+        "formulas": 164,
+        "rules": 14,
+        "tricks": 0,
+        "examples": 48,
+        "pyqs": 21,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "nameHi": "पृथकीकरण नियम द्वारा भारित माध्य अनुपात"
+    },
+    {
+      "subtopicId": "SUB-13-01-01",
+      "topicId": "TOP-13-01",
+      "chapterId": "CH-13",
+      "name": "SI = PRT/100 & Rate/Time Variations",
+      "conceptIds": [
+        "CON-13-01-01-01"
+      ],
+      "counts": {
+        "notes": 26,
+        "formulas": 299,
+        "rules": 4,
+        "tricks": 0,
+        "examples": 88,
+        "pyqs": 283,
+        "tables": 0,
+        "diagrams": 8
+      },
+      "nameHi": "साधारण ब्याज सूत्र एवं दर-समय परिवर्तन"
+    },
+    {
+      "subtopicId": "SUB-14-01-01",
+      "topicId": "TOP-14-01",
+      "chapterId": "CH-14",
+      "name": "Annual, Half-Yearly, Quarterly Compounding & CI-SI Difference",
+      "conceptIds": [
+        "CON-14-01-01-01"
+      ],
+      "counts": {
+        "notes": 39,
+        "formulas": 472,
+        "rules": 1,
+        "tricks": 1,
+        "examples": 136,
+        "pyqs": 190,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "वार्षिक, अर्धवार्षिक, तिमाही संयोजन एवं अंतर"
+    },
+    {
+      "subtopicId": "SUB-15-01-01",
+      "topicId": "TOP-15-01",
+      "chapterId": "CH-15",
+      "name": "Annual / Equal Loan Repayment Installments",
+      "conceptIds": [
+        "CON-15-01-01-01"
+      ],
+      "counts": {
+        "notes": 5,
+        "formulas": 56,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 11,
+        "pyqs": 29,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "समान वार्षिक ऋण भुगतान किश्तें"
+    },
+    {
+      "subtopicId": "SUB-16-01-01",
+      "topicId": "TOP-16-01",
+      "chapterId": "CH-16",
+      "name": "LCM Work Method, Alternate Days & Leaving Mid-Work",
+      "conceptIds": [
+        "CON-16-01-01-01"
+      ],
+      "counts": {
+        "notes": 34,
+        "formulas": 548,
+        "rules": 4,
+        "tricks": 1,
+        "examples": 121,
+        "pyqs": 321,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "nameHi": "ल.स. कार्य विधि, एकांतर दिन एवं कार्य छोड़ना"
+    },
+    {
+      "subtopicId": "SUB-16-01-02",
+      "topicId": "TOP-16-01",
+      "chapterId": "CH-16",
+      "name": "MDH Chain Rule & Work-Wages",
+      "conceptIds": [
+        "CON-16-01-02-01"
+      ],
+      "counts": {
+        "notes": 13,
+        "formulas": 5,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 18,
+        "pyqs": 107,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "श्रमिक-दिन-घंटे नियम एवं मजदूरी"
+    },
+    {
+      "subtopicId": "SUB-17-01-01",
+      "topicId": "TOP-17-01",
+      "chapterId": "CH-17",
+      "name": "Filling, Emptying & Alternate Opening of Pipes",
+      "conceptIds": [
+        "CON-17-01-01-01"
+      ],
+      "counts": {
+        "notes": 17,
+        "formulas": 317,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 50,
+        "pyqs": 71,
+        "tables": 0,
+        "diagrams": 51
+      },
+      "nameHi": "भरने, खाली करने एवं एकांतर नल संचालन"
+    },
+    {
+      "subtopicId": "SUB-18-01-01",
+      "topicId": "TOP-18-01",
+      "chapterId": "CH-18",
+      "name": "Uniform Motion, Early/Late & Average Speed",
+      "conceptIds": [
+        "CON-18-01-01-01"
+      ],
+      "counts": {
+        "notes": 49,
+        "formulas": 708,
+        "rules": 8,
+        "tricks": 0,
+        "examples": 136,
+        "pyqs": 208,
+        "tables": 0,
+        "diagrams": 12
+      },
+      "nameHi": "एकसमान गति, समय अंतर एवं औसत चाल"
+    },
+    {
+      "subtopicId": "SUB-18-01-02",
+      "topicId": "TOP-18-01",
+      "chapterId": "CH-18",
+      "name": "Relative Speed, Thief-Police & Meeting Point",
+      "conceptIds": [
+        "CON-18-01-02-01"
+      ],
+      "counts": {
+        "notes": 4,
+        "formulas": 22,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 10,
+        "pyqs": 93,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "सापेक्ष चाल, चोर-पुलिस एवं मिलन बिंदु"
+    },
+    {
+      "subtopicId": "SUB-19-01-01",
+      "topicId": "TOP-19-01",
+      "chapterId": "CH-19",
+      "name": "Crossing Pole, Platform, Tunnel & Another Train",
+      "conceptIds": [
+        "CON-19-01-01-01"
+      ],
+      "counts": {
+        "notes": 12,
+        "formulas": 188,
+        "rules": 1,
+        "tricks": 1,
+        "examples": 35,
+        "pyqs": 44,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "खंभा, प्लेटफॉर्म, सुरंग एवं दूसरी रेलगाड़ी पार करना"
+    },
+    {
+      "subtopicId": "SUB-20-01-01",
+      "topicId": "TOP-20-01",
+      "chapterId": "CH-20",
+      "name": "Still Water & Current Speed Relations",
+      "conceptIds": [
+        "CON-20-01-01-01"
+      ],
+      "counts": {
+        "notes": 13,
+        "formulas": 156,
+        "rules": 2,
+        "tricks": 0,
+        "examples": 38,
+        "pyqs": 60,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "शांत जल एवं धारा चाल संबंध"
+    },
+    {
+      "subtopicId": "SUB-21-01-01",
+      "topicId": "TOP-21-01",
+      "chapterId": "CH-21",
+      "name": "Head Start, Beats by Distance/Time & Circular Meetings",
+      "conceptIds": [
+        "CON-21-01-01-01"
+      ],
+      "counts": {
+        "notes": 6,
+        "formulas": 66,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 13,
+        "pyqs": 79,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "बढ़त, दूरी-समय से हार-जीत एवं वृत्ताकार मिलन"
+    },
+    {
+      "subtopicId": "SUB-22-01-01",
+      "topicId": "TOP-22-01",
+      "chapterId": "CH-22",
+      "name": "Angle Types, Complementary/Supplementary & Parallel Lines",
+      "conceptIds": [
+        "CON-22-01-01-01"
+      ],
+      "counts": {
+        "notes": 48,
+        "formulas": 434,
+        "rules": 18,
+        "tricks": 0,
+        "examples": 4,
+        "pyqs": 196,
+        "tables": 0,
+        "diagrams": 48
+      },
+      "nameHi": "कोण प्रकार, पूरक-संपूरक एवं समांतर रेखाएँ"
+    },
+    {
+      "subtopicId": "SUB-22-02-01",
+      "topicId": "TOP-22-02",
+      "chapterId": "CH-22",
+      "name": "Triangle Properties, Inequalities & Congruence",
+      "conceptIds": [
+        "CON-22-02-01-01"
+      ],
+      "counts": {
+        "notes": 10,
+        "formulas": 1561,
+        "rules": 51,
+        "tricks": 1,
+        "examples": 17,
+        "pyqs": 195,
+        "tables": 0,
+        "diagrams": 38
+      },
+      "nameHi": "त्रिभुज गुणधर्म, असमिका एवं सर्वांगसमता"
+    },
+    {
+      "subtopicId": "SUB-22-02-02",
+      "topicId": "TOP-22-02",
+      "chapterId": "CH-22",
+      "name": "Similarity & Proportionality Theorems",
+      "conceptIds": [
+        "CON-22-02-02-01"
+      ],
+      "counts": {
+        "notes": 1,
+        "formulas": 24,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 63,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "nameHi": "समरूपता एवं समानुपातिकता प्रमेय"
+    },
+    {
+      "subtopicId": "SUB-22-02-03",
+      "topicId": "TOP-22-02",
+      "chapterId": "CH-22",
+      "name": "Centres & Special Theorems of Triangles",
+      "conceptIds": [
+        "CON-22-02-03-01"
+      ],
+      "counts": {
+        "notes": 3,
+        "formulas": 57,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 51,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "nameHi": "त्रिभुज के केंद्र एवं विशेष प्रमेय"
+    },
+    {
+      "subtopicId": "SUB-22-03-01",
+      "topicId": "TOP-22-03",
+      "chapterId": "CH-22",
+      "name": "Properties of Quadrilaterals",
+      "conceptIds": [
+        "CON-22-03-01-01"
+      ],
+      "counts": {
+        "notes": 10,
+        "formulas": 470,
+        "rules": 12,
+        "tricks": 0,
+        "examples": 6,
+        "pyqs": 10,
+        "tables": 0,
+        "diagrams": 12
+      },
+      "nameHi": "चतुर्भुजों के गुणधर्म"
+    },
+    {
+      "subtopicId": "SUB-22-03-02",
+      "topicId": "TOP-22-03",
+      "chapterId": "CH-22",
+      "name": "Regular & Convex Polygons",
+      "conceptIds": [
+        "CON-22-03-02-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 45,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "सम एवं उत्तल बहुभुज"
+    },
+    {
+      "subtopicId": "SUB-22-04-01",
+      "topicId": "TOP-22-04",
+      "chapterId": "CH-22",
+      "name": "Chords, Arcs & Inscribed Angles",
+      "conceptIds": [
+        "CON-22-04-01-01"
+      ],
+      "counts": {
+        "notes": 29,
+        "formulas": 892,
+        "rules": 19,
+        "tricks": 0,
+        "examples": 8,
+        "pyqs": 278,
+        "tables": 0,
+        "diagrams": 43
+      },
+      "nameHi": "जीवा, चाप एवं अंतर्निहित कोण"
+    },
+    {
+      "subtopicId": "SUB-22-04-02",
+      "topicId": "TOP-22-04",
+      "chapterId": "CH-22",
+      "name": "Tangents, Secants & Cyclic Quadrilaterals",
+      "conceptIds": [
+        "CON-22-04-02-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 32,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 229,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "स्पर्श रेखा, छेदक रेखा एवं चक्रीय चतुर्भुज"
+    },
+    {
+      "subtopicId": "SUB-23-01-01",
+      "topicId": "TOP-23-01",
+      "chapterId": "CH-23",
+      "name": "Cartesian Plane, Distance, Midpoint & Triangle Area",
+      "conceptIds": [
+        "CON-23-01-01-01"
+      ],
+      "counts": {
+        "notes": 10,
+        "formulas": 417,
+        "rules": 4,
+        "tricks": 0,
+        "examples": 4,
+        "pyqs": 24,
+        "tables": 1,
+        "diagrams": 15
+      },
+      "nameHi": "कार्तीय तल, दूरी, मध्यबिंदु एवं त्रिभुज क्षेत्रफल"
+    },
+    {
+      "subtopicId": "SUB-23-02-01",
+      "topicId": "TOP-23-02",
+      "chapterId": "CH-23",
+      "name": "Slope, Intercepts, Perpendicular Distance & Reflections",
+      "conceptIds": [
+        "CON-23-02-01-01"
+      ],
+      "counts": {
+        "notes": 5,
+        "formulas": 38,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 38,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "nameHi": "ढाल, अंतःखंड, लंब दूरी एवं प्रतिबिंब"
+    },
+    {
+      "subtopicId": "SUB-24-01-01",
+      "topicId": "TOP-24-01",
+      "chapterId": "CH-24",
+      "name": "Area & Perimeter of Triangles & Quadrilaterals",
+      "conceptIds": [
+        "CON-24-01-01-01"
+      ],
+      "counts": {
+        "notes": 26,
+        "formulas": 1127,
+        "rules": 20,
+        "tricks": 0,
+        "examples": 10,
+        "pyqs": 375,
+        "tables": 0,
+        "diagrams": 34
+      },
+      "nameHi": "त्रिभुज एवं चतुर्भुज का क्षेत्रफल व परिमाप"
+    },
+    {
+      "subtopicId": "SUB-24-01-02",
+      "topicId": "TOP-24-01",
+      "chapterId": "CH-24",
+      "name": "Area & Arc Length of Circles, Sectors & Segments",
+      "conceptIds": [
+        "CON-24-01-02-01"
+      ],
+      "counts": {
+        "notes": 2,
+        "formulas": 37,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 2,
+        "pyqs": 137,
+        "tables": 0,
+        "diagrams": 3
+      },
+      "nameHi": "वृत्त, त्रिज्यखंड एवं वृत्तखंड का क्षेत्रफल"
+    },
+    {
+      "subtopicId": "SUB-25-01-01",
+      "topicId": "TOP-25-01",
+      "chapterId": "CH-25",
+      "name": "Cube & Cuboid Surface Area and Volume",
+      "conceptIds": [
+        "CON-25-01-01-01"
+      ],
+      "counts": {
+        "notes": 8,
+        "formulas": 1138,
+        "rules": 6,
+        "tricks": 0,
+        "examples": 9,
+        "pyqs": 163,
+        "tables": 0,
+        "diagrams": 15
+      },
+      "nameHi": "घन एवं घनाभ का पृष्ठीय क्षेत्रफल व आयतन"
+    },
+    {
+      "subtopicId": "SUB-25-01-02",
+      "topicId": "TOP-25-01",
+      "chapterId": "CH-25",
+      "name": "Prism & Pyramid",
+      "conceptIds": [
+        "CON-25-01-02-01"
+      ],
+      "counts": {
+        "notes": 5,
+        "formulas": 46,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 53,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "nameHi": "प्रिज्म एवं पिरामिड"
+    },
+    {
+      "subtopicId": "SUB-25-02-01",
+      "topicId": "TOP-25-02",
+      "chapterId": "CH-25",
+      "name": "Cylinder & Hollow Cylinder",
+      "conceptIds": [
+        "CON-25-02-01-01"
+      ],
+      "counts": {
+        "notes": 7,
+        "formulas": 74,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 96,
+        "tables": 0,
+        "diagrams": 10
+      },
+      "nameHi": "बेलन एवं खोखला बेलन"
+    },
+    {
+      "subtopicId": "SUB-25-02-02",
+      "topicId": "TOP-25-02",
+      "chapterId": "CH-25",
+      "name": "Cone & Frustum of Cone",
+      "conceptIds": [
+        "CON-25-02-02-01"
+      ],
+      "counts": {
+        "notes": 9,
+        "formulas": 74,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 1,
+        "pyqs": 83,
+        "tables": 0,
+        "diagrams": 8
+      },
+      "nameHi": "शंकु एवं शंकु का छिन्नक"
+    },
+    {
+      "subtopicId": "SUB-25-02-03",
+      "topicId": "TOP-25-02",
+      "chapterId": "CH-25",
+      "name": "Sphere, Hemisphere & Recasting",
+      "conceptIds": [
+        "CON-25-02-03-01"
+      ],
+      "counts": {
+        "notes": 6,
+        "formulas": 54,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 222,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "गोला, अर्धगोला एवं पुनर्गठन"
+    },
+    {
+      "subtopicId": "SUB-26-01-01",
+      "topicId": "TOP-26-01",
+      "chapterId": "CH-26",
+      "name": "Square, Cubic & Three-Variable Identities",
+      "conceptIds": [
+        "CON-26-01-01-01"
+      ],
+      "counts": {
+        "notes": 48,
+        "formulas": 1743,
+        "rules": 30,
+        "tricks": 0,
+        "examples": 12,
+        "pyqs": 686,
+        "tables": 0,
+        "diagrams": 5
+      },
+      "nameHi": "वर्ग, घन एवं त्रि-चर सर्वसमिकाएँ"
+    },
+    {
+      "subtopicId": "SUB-26-02-01",
+      "topicId": "TOP-26-02",
+      "chapterId": "CH-26",
+      "name": "x + 1/x Power Ladders",
+      "conceptIds": [
+        "CON-26-02-01-01"
+      ],
+      "counts": {
+        "notes": 5,
+        "formulas": 28,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 25,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "nameHi": "x + 1/x घात श्रृंखला"
+    },
+    {
+      "subtopicId": "SUB-26-03-01",
+      "topicId": "TOP-26-03",
+      "chapterId": "CH-26",
+      "name": "Systems of Linear Equations & Remainder/Factor Theorem",
+      "conceptIds": [
+        "CON-26-03-01-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 10,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "रैखिक समीकरण निकाय एवं गुणनखंड प्रमेय"
+    },
+    {
+      "subtopicId": "SUB-27-01-01",
+      "topicId": "TOP-27-01",
+      "chapterId": "CH-27",
+      "name": "Nature of Roots & Vieta's Relations",
+      "conceptIds": [
+        "CON-27-01-01-01"
+      ],
+      "counts": {
+        "notes": 6,
+        "formulas": 227,
+        "rules": 9,
+        "tricks": 0,
+        "examples": 1,
+        "pyqs": 5,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "मूलों की प्रकृति एवं मूलों का योग-गुणनफल"
+    },
+    {
+      "subtopicId": "SUB-28-01-01",
+      "topicId": "TOP-28-01",
+      "chapterId": "CH-28",
+      "name": "Pythagorean Identities & Standard Angle Values",
+      "conceptIds": [
+        "CON-28-01-01-01"
+      ],
+      "counts": {
+        "notes": 44,
+        "formulas": 2021,
+        "rules": 20,
+        "tricks": 0,
+        "examples": 20,
+        "pyqs": 840,
+        "tables": 0,
+        "diagrams": 86
+      },
+      "nameHi": "त्रिकोणमितीय सर्वसमिकाएँ एवं मानक कोण मान"
+    },
+    {
+      "subtopicId": "SUB-28-02-01",
+      "topicId": "TOP-28-02",
+      "chapterId": "CH-28",
+      "name": "Sum-to-Product, Double/Triple Angles & Trigonometric Equations",
+      "conceptIds": [
+        "CON-28-02-01-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 60,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "nameHi": "योग-अंतर सूत्र, द्विगुण कोण एवं समीकरण"
+    },
+    {
+      "subtopicId": "SUB-28-03-01",
+      "topicId": "TOP-28-03",
+      "chapterId": "CH-28",
+      "name": "Extreme Values of Trigonometric & Algebraic Functions",
+      "conceptIds": [
+        "CON-28-03-01-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 59,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 1,
+        "pyqs": 4,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "त्रिकोणमितीय फलनों के चरम मान"
+    },
+    {
+      "subtopicId": "SUB-29-01-01",
+      "topicId": "TOP-29-01",
+      "chapterId": "CH-29",
+      "name": "Towers, Shadows, Moving Observers & Clouds/Lakes",
+      "conceptIds": [
+        "CON-29-01-01-01"
+      ],
+      "counts": {
+        "notes": 11,
+        "formulas": 237,
+        "rules": 3,
+        "tricks": 2,
+        "examples": 7,
+        "pyqs": 74,
+        "tables": 0,
+        "diagrams": 10
+      },
+      "nameHi": "मीनार, छाया एवं प्रेक्षक दूरी के प्रश्न"
+    },
+    {
+      "subtopicId": "SUB-30-01-01",
+      "topicId": "TOP-30-01",
+      "chapterId": "CH-30",
+      "name": "nPr, nCr, Word Arrangements & Committee Selection",
+      "conceptIds": [
+        "CON-30-01-01-01"
+      ],
+      "counts": {
+        "notes": 9,
+        "formulas": 197,
+        "rules": 6,
+        "tricks": 4,
+        "examples": 1,
+        "pyqs": 0,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "nameHi": "क्रमचय, चक्रीय व्यवस्था एवं संचय चयन"
+    },
+    {
+      "subtopicId": "SUB-31-01-01",
+      "topicId": "TOP-31-01",
+      "chapterId": "CH-31",
+      "name": "Coins, Dice, Cards, Balls & Independent Events",
+      "conceptIds": [
+        "CON-31-01-01-01"
+      ],
+      "counts": {
+        "notes": 12,
+        "formulas": 368,
+        "rules": 7,
+        "tricks": 0,
+        "examples": 4,
+        "pyqs": 14,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "nameHi": "सिक्के, पासे, ताश एवं स्वतंत्र घटनाएँ"
+    },
+    {
+      "subtopicId": "SUB-32-01-01",
+      "topicId": "TOP-32-01",
+      "chapterId": "CH-32",
+      "name": "Mean, Median, Mode & Empirical Relation",
+      "conceptIds": [
+        "CON-32-01-01-01"
+      ],
+      "counts": {
+        "notes": 7,
+        "formulas": 227,
+        "rules": 3,
+        "tricks": 4,
+        "examples": 4,
+        "pyqs": 34,
+        "tables": 0,
+        "diagrams": 43
+      },
+      "nameHi": "माध्य, माध्यिका, बहुलक एवं आनुभविक संबंध"
+    },
+    {
+      "subtopicId": "SUB-32-02-01",
+      "topicId": "TOP-32-02",
+      "chapterId": "CH-32",
+      "name": "Range, Mean Deviation, Variance, SD & Moments",
+      "conceptIds": [
+        "CON-32-02-01-01"
+      ],
+      "counts": {
+        "notes": 3,
+        "formulas": 17,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 1,
+        "pyqs": 2,
+        "tables": 0,
+        "diagrams": 11
+      },
+      "nameHi": "परिसर, माध्य विचलन, प्रसरण एवं मानक विचलन"
+    },
+    {
+      "subtopicId": "SUB-32-03-01",
+      "topicId": "TOP-32-03",
+      "chapterId": "CH-32",
+      "name": "Probability Distributions & Random Variables",
+      "conceptIds": [
+        "CON-32-03-01-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 0,
+        "tables": 0,
+        "diagrams": 9
+      },
+      "nameHi": "प्रायिकता बंटन एवं यादृच्छिक चर"
+    },
+    {
+      "subtopicId": "SUB-32-03-02",
+      "topicId": "TOP-32-03",
+      "chapterId": "CH-32",
+      "name": "Correlation, Regression, ANOVA, Time Series & Index Numbers",
+      "conceptIds": [
+        "CON-32-03-02-01"
+      ],
+      "counts": {
+        "notes": 0,
+        "formulas": 0,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 0,
+        "pyqs": 0,
+        "tables": 0,
+        "diagrams": 12
+      },
+      "nameHi": "सहसंबंध, समाश्रयण, प्रसरण विश्लेषण एवं सूचकांक"
+    },
+    {
+      "subtopicId": "SUB-33-01-01",
+      "topicId": "TOP-33-01",
+      "chapterId": "CH-33",
+      "name": "Tables, Bar Graphs, Line Graphs & Pie Charts",
+      "conceptIds": [
+        "CON-33-01-01-01"
+      ],
+      "counts": {
+        "notes": 22,
+        "formulas": 194,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 26,
+        "pyqs": 995,
+        "tables": 36,
+        "diagrams": 137
+      },
+      "nameHi": "सारणी, दंड आरेख, रेखाचित्र एवं पाई चार्ट"
+    }
+  ]
+}

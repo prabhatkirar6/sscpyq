@@ -1,0 +1,5516 @@
+{
+  "sourcePdf": "pyq part 4.pdf",
+  "fileId": "PDF-063",
+  "totalItems": 164,
+  "items": [
+    {
+      "contentId": "DIAG-PDF063-S1-Q2",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 21,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q2",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p20_1",
+          "x": 70.13309444309712,
+          "y": 632.3438531709184,
+          "w": 327.77801555180355,
+          "h": 175.12347362302177
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q6",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 22,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q6",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p21_1",
+          "x": 70.13309444309712,
+          "y": 567.5955619015423,
+          "w": 165.21049475856913,
+          "h": 29.07711220531018
+        },
+        {
+          "name": "img_p21_2",
+          "x": 97.227615075504,
+          "y": 532.572674371444,
+          "w": 28.416313614144002,
+          "h": 31.059604678514738
+        },
+        {
+          "name": "img_p21_3",
+          "x": 97.227615075504,
+          "y": 496.8867308570421,
+          "w": 31.72050256937904,
+          "h": 31.72050256937904
+        },
+        {
+          "name": "img_p21_4",
+          "x": 97.227615075504,
+          "y": 463.84284631075656,
+          "w": 31.72050256937904,
+          "h": 29.07711220531018
+        },
+        {
+          "name": "img_p21_5",
+          "x": 98.54930905754209,
+          "y": 428.1589467901408,
+          "w": 31.72050256937904,
+          "h": 31.72050256937904
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q7",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 23,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q7",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p22_1",
+          "x": 70.13309444309712,
+          "y": 598.6460382820668,
+          "w": 315.22204572206783,
+          "h": 187.67942845280305
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q10",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 24,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q10",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p23_1",
+          "x": 70.13309444309712,
+          "y": 480.3728446808882,
+          "w": 327.77801555180355,
+          "h": 126.88161427872001
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q11",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 25,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q11",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p24_1",
+          "x": 70.13309444309712,
+          "y": 605.2640807846359,
+          "w": 209.48736615647087,
+          "h": 181.0714568410978
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 26,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q14",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p25_2",
+          "x": 144.14756743841522,
+          "y": 562.9596981646097,
+          "w": 136.79458614319392,
+          "h": 33.70299954256992
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q21",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 28,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q21",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p27_1",
+          "x": 70.13309444309712,
+          "y": 368.68131639416526,
+          "w": 327.77801555180355,
+          "h": 38.32888447983696
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q23",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 29,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q23",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p28_6",
+          "x": 70.13309444309712,
+          "y": 583.4452322841357,
+          "w": 35.68559251546896,
+          "h": 11.234365847424002
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S1-Q24",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 29,
+      "relatedQuestionId": "PYQ-PDF063-S1-QUAN-Q24",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p28_11",
+          "x": 70.13309444309712,
+          "y": 371.3148311625156,
+          "w": 327.77801555180355,
+          "h": 22.468631695152
+        },
+        {
+          "name": "img_p28_12",
+          "x": 97.227615075504,
+          "y": 349.5069084588022,
+          "w": 23.790326677187043,
+          "h": 17.84274475789104
+        },
+        {
+          "name": "img_p28_13",
+          "x": 98.54930905754209,
+          "y": 310.51704098835955,
+          "w": 21.147035712816,
+          "h": 35.02469252461104
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q2",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 59,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q2",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p58_1",
+          "x": 70.13309444309712,
+          "y": 532.5646177744567,
+          "w": 327.77801555180355,
+          "h": 274.911163267523
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q3",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 59,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q3",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p58_4",
+          "x": 97.227615075504,
+          "y": 301.93024890506956,
+          "w": 74.01447299531807,
+          "h": 26.433719641248004
+        },
+        {
+          "name": "img_p58_5",
+          "x": 98.54930905754209,
+          "y": 276.1563532579505,
+          "w": 75.3361739773349,
+          "h": 21.807834703980962
+        },
+        {
+          "name": "img_p58_6",
+          "x": 97.227615075504,
+          "y": 247.7404596425297,
+          "w": 75.3361739773349,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p58_7",
+          "x": 97.227615075504,
+          "y": 218.6625480396497,
+          "w": 70.71028104009217,
+          "h": 25.11202465921296
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q5",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 60,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q5",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p59_1",
+          "x": 84.671653245744,
+          "y": 605.2489435396941,
+          "w": 231.2953028601418,
+          "h": 11.895163838592001
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q8",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 61,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q8",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p60_1",
+          "x": 70.13309444309712,
+          "y": 569.5795708701366,
+          "w": 312.5790407568274,
+          "h": 33.70299954256992
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q9",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 61,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q9",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p60_2",
+          "x": 97.227615075504,
+          "y": 332.99622708568813,
+          "w": 74.01447299531807,
+          "h": 21.807834703980962
+        },
+        {
+          "name": "img_p60_3",
+          "x": 97.227615075504,
+          "y": 307.8833124291808,
+          "w": 73.35367600414705,
+          "h": 21.147035712816
+        },
+        {
+          "name": "img_p60_4",
+          "x": 98.54930905754209,
+          "y": 284.093395550748,
+          "w": 72.03198242210776,
+          "h": 19.82534073078096
+        },
+        {
+          "name": "img_p60_5",
+          "x": 97.227615075504,
+          "y": 257.6604731070765,
+          "w": 72.69278001327696,
+          "h": 22.468631695152
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q11",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 62,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q11",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p61_1",
+          "x": 70.13309444309712,
+          "y": 569.5701106731555,
+          "w": 106.39567555616304,
+          "h": 27.094617832111393
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 63,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q14",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p62_1",
+          "x": 70.13309444309712,
+          "y": 564.3006405396131,
+          "w": 100.44869263504609,
+          "h": 32.381301560544
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q15",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 63,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q15",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p62_6",
+          "x": 70.13309444309712,
+          "y": 252.38157277646184,
+          "w": 327.77801555180355,
+          "h": 53.52833527336608
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q16",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 64,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q16",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p63_1",
+          "x": 97.227615075504,
+          "y": 747.3446468584019,
+          "w": 23.129529686016,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p63_2",
+          "x": 98.54930905754209,
+          "y": 718.9297292400141,
+          "w": 23.129529686016,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p63_3",
+          "x": 97.227615075504,
+          "y": 673.9908258546957,
+          "w": 23.129529686016,
+          "h": 24.451225668048
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q17",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 64,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q17",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p63_4",
+          "x": 70.13309444309712,
+          "y": 374.62971191524866,
+          "w": 327.77801555180355,
+          "h": 165.21049475856913
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q18",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 65,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q18",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p64_1",
+          "x": 70.13309444309712,
+          "y": 774.4300962926451,
+          "w": 150.01155086349902,
+          "h": 33.04219815141226
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q20",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 65,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q20",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p64_6",
+          "x": 70.13309444309712,
+          "y": 345.5433161124204,
+          "w": 307.95306381984,
+          "h": 36.34638950664
+        },
+        {
+          "name": "img_p64_7",
+          "x": 98.54930905754209,
+          "y": 314.4834105348204,
+          "w": 38.32888447983696,
+          "h": 27.094617832111393
+        },
+        {
+          "name": "img_p64_8",
+          "x": 97.227615075504,
+          "y": 283.42350395722343,
+          "w": 21.147035712816,
+          "h": 27.094617832111393
+        },
+        {
+          "name": "img_p64_9",
+          "x": 97.227615075504,
+          "y": 250.38164940476665,
+          "w": 30.398807587344002,
+          "h": 29.07711220531018
+        },
+        {
+          "name": "img_p64_10",
+          "x": 97.227615075504,
+          "y": 217.33874185551096,
+          "w": 21.807834703980962,
+          "h": 29.07711220531018
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q22",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 66,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q22",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p65_1",
+          "x": 70.13309444309712,
+          "y": 459.2255063647313,
+          "w": 327.77801555180355,
+          "h": 117.6306454017509
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q23",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 66,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q23",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p65_2",
+          "x": 97.227615075504,
+          "y": 220.00027161165573,
+          "w": 27.094617832111393,
+          "h": 13.877757811488001
+        },
+        {
+          "name": "img_p65_3",
+          "x": 97.227615075504,
+          "y": 200.83433187628964,
+          "w": 29.738010596172963,
+          "h": 15.199353793824
+        },
+        {
+          "name": "img_p65_4",
+          "x": 98.54930905754209,
+          "y": 182.33138712541268,
+          "w": 27.75541462328304,
+          "h": 14.538555802656001
+        },
+        {
+          "name": "img_p65_5",
+          "x": 97.227615075504,
+          "y": 161.84644739981874,
+          "w": 27.75541462328304,
+          "h": 16.521049775856003
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q24",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 67,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q24",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p66_1",
+          "x": 70.13309444309712,
+          "y": 669.365459311592,
+          "w": 261.6942134471727,
+          "h": 127.54261026928609
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S2-Q25",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 67,
+      "relatedQuestionId": "PYQ-PDF063-S2-QUAN-Q25",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p66_2",
+          "x": 98.54930905754209,
+          "y": 436.74811947045487,
+          "w": 20.486137721952,
+          "h": 17.84274475789104
+        },
+        {
+          "name": "img_p66_3",
+          "x": 97.227615075504,
+          "y": 401.0622370558672,
+          "w": 27.094617832111393,
+          "h": 31.72050256937904
+        },
+        {
+          "name": "img_p66_4",
+          "x": 97.227615075504,
+          "y": 379.91529524276575,
+          "w": 23.790326677187043,
+          "h": 17.18194776672
+        },
+        {
+          "name": "img_p66_5",
+          "x": 97.227615075504,
+          "y": 358.76734553272826,
+          "w": 24.451225668048,
+          "h": 17.18194776672
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q1",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 94,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q1",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p93_3",
+          "x": 97.227615075504,
+          "y": 342.23505768939856,
+          "w": 29.07711220531018,
+          "h": 15.860251784688002
+        },
+        {
+          "name": "img_p93_4",
+          "x": 97.227615075504,
+          "y": 323.7311209415373,
+          "w": 28.416313614144002,
+          "h": 14.538555802656001
+        },
+        {
+          "name": "img_p93_5",
+          "x": 97.227615075504,
+          "y": 288.70624941747036,
+          "w": 40.97227444390705,
+          "h": 31.059604678514738
+        },
+        {
+          "name": "img_p93_6",
+          "x": 98.54930905754209,
+          "y": 253.68137789340352,
+          "w": 40.97227444390705,
+          "h": 31.059604678514738
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q4",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 95,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q4",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p94_3",
+          "x": 70.13309444309712,
+          "y": 352.16257842406384,
+          "w": 327.77801555180355,
+          "h": 33.70299954256992
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q8",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 97,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q8",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p96_1",
+          "x": 70.13309444309712,
+          "y": 764.5124323772162,
+          "w": 327.77801555180355,
+          "h": 42.954868416803045
+        },
+        {
+          "name": "img_p96_3",
+          "x": 97.227615075504,
+          "y": 714.9506040456324,
+          "w": 82.60544587868112,
+          "h": 23.129529686016
+        },
+        {
+          "name": "img_p96_4",
+          "x": 97.227615075504,
+          "y": 683.8896904710966,
+          "w": 75.3361739773349,
+          "h": 27.094617832111393
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q10",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 97,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q10",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p96_6",
+          "x": 70.13309444309712,
+          "y": 309.19178455619345,
+          "w": 327.77801555180355,
+          "h": 38.32888447983696
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q12",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 98,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q12",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p97_4",
+          "x": 70.13309444309712,
+          "y": 372.64710654664816,
+          "w": 327.77801555180355,
+          "h": 243.19026169935697
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q13",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 99,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q13",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p98_1",
+          "x": 70.13309444309712,
+          "y": 673.3227962640325,
+          "w": 327.77801555180355,
+          "h": 134.15159617790786
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q16",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 100,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q16",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p99_1",
+          "x": 97.227615075504,
+          "y": 757.9260679165245,
+          "w": 20.486137721952,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p99_2",
+          "x": 98.54930905754209,
+          "y": 729.5111502981367,
+          "w": 20.486137721952,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p99_3",
+          "x": 97.227615075504,
+          "y": 701.0952570827147,
+          "w": 20.486137721952,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p99_4",
+          "x": 97.227615075504,
+          "y": 672.6783260704476,
+          "w": 20.486137721952,
+          "h": 24.451225668048
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q20",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 101,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q20",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p100_1",
+          "x": 70.13309444309712,
+          "y": 586.0991022463478,
+          "w": 327.77801555180355,
+          "h": 21.147035712816
+        },
+        {
+          "name": "img_p100_2",
+          "x": 97.227615075504,
+          "y": 564.2922173394793,
+          "w": 54.850033255392006,
+          "h": 17.84274475789104
+        },
+        {
+          "name": "img_p100_3",
+          "x": 97.227615075504,
+          "y": 541.162273654722,
+          "w": 62.119312156716965,
+          "h": 19.16444173992
+        },
+        {
+          "name": "img_p100_4",
+          "x": 97.227615075504,
+          "y": 517.371318979444,
+          "w": 25.11202465921296,
+          "h": 19.82534073078096
+        },
+        {
+          "name": "img_p100_5",
+          "x": 98.54930905754209,
+          "y": 494.90333228233123,
+          "w": 60.797615174688005,
+          "h": 18.50364274875504
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q22",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 102,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q22",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p101_1",
+          "x": 70.13309444309712,
+          "y": 672.0004084163429,
+          "w": 327.77801555180355,
+          "h": 114.32565344895697
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S3-Q25",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 103,
+      "relatedQuestionId": "PYQ-PDF063-S3-QUAN-Q25",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p102_1",
+          "x": 70.13309444309712,
+          "y": 601.9681204258653,
+          "w": 309.2750548009752,
+          "h": 184.37544249695088
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q6",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 134,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q6",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p133_1",
+          "x": 70.13309444309712,
+          "y": 563.6315729521053,
+          "w": 327.77801555180355,
+          "h": 25.11202465921296
+        },
+        {
+          "name": "img_p133_2",
+          "x": 97.227615075504,
+          "y": 543.1446342325884,
+          "w": 23.129529686016,
+          "h": 16.521049775856003
+        },
+        {
+          "name": "img_p133_3",
+          "x": 98.54930905754209,
+          "y": 511.42469466149777,
+          "w": 21.147035712816,
+          "h": 27.75541462328304
+        },
+        {
+          "name": "img_p133_4",
+          "x": 97.227615075504,
+          "y": 490.27674495146033,
+          "w": 25.11202465921296,
+          "h": 17.18194776672
+        },
+        {
+          "name": "img_p133_5",
+          "x": 97.227615075504,
+          "y": 457.23585139608207,
+          "w": 23.129529686016,
+          "h": 29.07711220531018
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q7",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 134,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q7",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p133_6",
+          "x": 70.13309444309712,
+          "y": 315.1542783253773,
+          "w": 297.38009596176,
+          "h": 29.07711220531018
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q12",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 136,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q12",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p135_1",
+          "x": 70.13309444309712,
+          "y": 439.40098223572875,
+          "w": 327.77801555180355,
+          "h": 157.28051786577217
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q13",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 137,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q13",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p136_1",
+          "x": 70.13309444309712,
+          "y": 779.0645563295841,
+          "w": 327.77801555180355,
+          "h": 28.416313614144002
+        },
+        {
+          "name": "img_p136_3",
+          "x": 97.227615075504,
+          "y": 714.3037533030238,
+          "w": 31.72050256937904,
+          "h": 35.02469252461104
+        },
+        {
+          "name": "img_p136_4",
+          "x": 98.54930905754209,
+          "y": 690.5118216307159,
+          "w": 21.807834703980962,
+          "h": 19.82534073078096
+        },
+        {
+          "name": "img_p136_5",
+          "x": 97.227615075504,
+          "y": 651.5229301573063,
+          "w": 33.04219815141226,
+          "h": 35.02469252461104
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 137,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q14",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p136_6",
+          "x": 70.13309444309712,
+          "y": 439.39051504180867,
+          "w": 223.3653259673448,
+          "h": 77.97956094141409
+        },
+        {
+          "name": "img_p136_7",
+          "x": 97.227615075504,
+          "y": 399.0806391842038,
+          "w": 40.311477452736,
+          "h": 15.199353793824
+        },
+        {
+          "name": "img_p136_8",
+          "x": 97.227615075504,
+          "y": 379.9156918458208,
+          "w": 31.059604678514738,
+          "h": 15.199353793824
+        },
+        {
+          "name": "img_p136_9",
+          "x": 97.227615075504,
+          "y": 362.7337460790947,
+          "w": 33.04219815141226,
+          "h": 13.216859820624002
+        },
+        {
+          "name": "img_p136_10",
+          "x": 98.54930905754209,
+          "y": 344.89078932184816,
+          "w": 38.32888447983696,
+          "h": 13.877757811488001
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q15",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 138,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q15",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p137_1",
+          "x": 70.13309444309712,
+          "y": 549.743755341198,
+          "w": 327.77801555180355,
+          "h": 216.7563480586987
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q17",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 139,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q17",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p138_1",
+          "x": 97.227615075504,
+          "y": 757.2656673198876,
+          "w": 41.63317443476497,
+          "h": 35.68559251546896
+        },
+        {
+          "name": "img_p138_2",
+          "x": 98.54930905754209,
+          "y": 717.6147878589276,
+          "w": 42.954868416803045,
+          "h": 35.68559251546896
+        },
+        {
+          "name": "img_p138_3",
+          "x": 97.227615075504,
+          "y": 677.9648863949946,
+          "w": 39.650581461865926,
+          "h": 35.68559251546896
+        },
+        {
+          "name": "img_p138_4",
+          "x": 97.227615075504,
+          "y": 641.6180228897954,
+          "w": 50.884945309296,
+          "h": 32.381301560544
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q21",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 140,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q21",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p139_1",
+          "x": 70.13309444309712,
+          "y": 436.74811947045487,
+          "w": 163.88949577441824,
+          "h": 159.92451482799697
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q22",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 141,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q22",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p140_2",
+          "x": 98.54930905754209,
+          "y": 762.5347098504689,
+          "w": 23.129529686016,
+          "h": 29.738010596172963
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q24",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 141,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q24",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p140_6",
+          "x": 70.13309444309712,
+          "y": 352.81190141159306,
+          "w": 94.50061071727009,
+          "h": 33.04219815141226
+        },
+        {
+          "name": "img_p140_7",
+          "x": 97.227615075504,
+          "y": 334.30897166067047,
+          "w": 23.790326677187043,
+          "h": 14.538555802656001
+        },
+        {
+          "name": "img_p140_9",
+          "x": 97.227615075504,
+          "y": 282.10111637303305,
+          "w": 23.129529686016,
+          "h": 29.738010596172963
+        },
+        {
+          "name": "img_p140_10",
+          "x": 97.227615075504,
+          "y": 248.39825083005576,
+          "w": 23.129529686016,
+          "h": 29.738010596172963
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S4-Q25",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 142,
+      "relatedQuestionId": "PYQ-PDF063-S4-QUAN-Q25",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p141_1",
+          "x": 70.13309444309712,
+          "y": 633.0246394094997,
+          "w": 327.77801555180355,
+          "h": 142.74256906127087
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q3",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 171,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q3",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p170_3",
+          "x": 70.13309444309712,
+          "y": 428.8118711837652,
+          "w": 327.77801555180355,
+          "h": 167.85449172079393
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q4",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 171,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q4",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p170_4",
+          "x": 179.17246996238785,
+          "y": 206.76858219741578,
+          "w": 171.15847767664607,
+          "h": 32.381301560544
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q8",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 173,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q8",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p172_1",
+          "x": 70.13309444309712,
+          "y": 743.3800475150815,
+          "w": 327.77801555180355,
+          "h": 64.10180712991392
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 175,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q14",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p174_1",
+          "x": 70.13309444309712,
+          "y": 763.8760188286188,
+          "w": 327.77801555180355,
+          "h": 43.615669407961924
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q15",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 175,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q15",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p174_2",
+          "x": 70.13309444309712,
+          "y": 453.27894204660265,
+          "w": 327.77801555180355,
+          "h": 131.50759921568306
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q20",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 177,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q20",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p176_4",
+          "x": 70.13309444309712,
+          "y": 368.6722528002391,
+          "w": 291.4321290436344,
+          "h": 37.668087488665925
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S5-Q21",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 178,
+      "relatedQuestionId": "PYQ-PDF063-S5-QUAN-Q21",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p177_1",
+          "x": 70.13309444309712,
+          "y": 638.9740409275249,
+          "w": 327.77801555180355,
+          "h": 136.79458614319392
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q1",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 207,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q1",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p206_4",
+          "x": 168.59849510736913,
+          "y": 570.2409484638035,
+          "w": 35.02469252461104,
+          "h": 11.234365847424002
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q2",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 208,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q2",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p207_1",
+          "x": 70.13309444309712,
+          "y": 640.2822683118036,
+          "w": 327.77801555180355,
+          "h": 147.36854599825824
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q3",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 208,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q3",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p207_4",
+          "x": 70.13309444309712,
+          "y": 383.87400479529435,
+          "w": 327.77801555180355,
+          "h": 25.77292265007696
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q4",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 209,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q4",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p208_1",
+          "x": 70.13309444309712,
+          "y": 617.8058893664627,
+          "w": 327.77801555180355,
+          "h": 189.66242942446178
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q6",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 210,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q6",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p209_1",
+          "x": 97.227615075504,
+          "y": 757.9189873165702,
+          "w": 34.36389553344,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p209_2",
+          "x": 97.227615075504,
+          "y": 729.5021177041164,
+          "w": 34.36389553344,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p209_3",
+          "x": 97.227615075504,
+          "y": 701.0861627888819,
+          "w": 34.36389553344,
+          "h": 24.451225668048
+        },
+        {
+          "name": "img_p209_4",
+          "x": 98.54930905754209,
+          "y": 672.6712454704932,
+          "w": 34.36389553344,
+          "h": 24.451225668048
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q7",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 210,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q7",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p209_5",
+          "x": 70.13309444309712,
+          "y": 521.3377495257193,
+          "w": 327.77801555180355,
+          "h": 38.32888447983696
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q10",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 211,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q10",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p210_1",
+          "x": 70.13309444309712,
+          "y": 577.5001035659038,
+          "w": 216.09533686817886,
+          "h": 31.059604678514738
+        },
+        {
+          "name": "img_p210_2",
+          "x": 98.54930905754209,
+          "y": 541.1531790608902,
+          "w": 58.15422421062096,
+          "h": 32.381301560544
+        },
+        {
+          "name": "img_p210_3",
+          "x": 97.227615075504,
+          "y": 503.48423457482954,
+          "w": 58.15422421062096,
+          "h": 33.70299954256992
+        },
+        {
+          "name": "img_p210_4",
+          "x": 97.227615075504,
+          "y": 467.8003660541196,
+          "w": 58.81512020149105,
+          "h": 31.72050256937904
+        },
+        {
+          "name": "img_p210_5",
+          "x": 97.227615075504,
+          "y": 430.13148156787656,
+          "w": 55.51083024656304,
+          "h": 33.70299954256992
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q11",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 211,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q11",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p210_7",
+          "x": 117.71365379775696,
+          "y": 304.57185027031613,
+          "w": 40.97227444390705,
+          "h": 11.895163838592001
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q13",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 212,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q13",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p211_1",
+          "x": 98.54930905754209,
+          "y": 567.6046564953741,
+          "w": 37.668087488665925,
+          "h": 14.538555802656001
+        },
+        {
+          "name": "img_p211_2",
+          "x": 97.227615075504,
+          "y": 546.4567067853367,
+          "w": 35.02469252461104,
+          "h": 17.18194776672
+        },
+        {
+          "name": "img_p211_3",
+          "x": 97.227615075504,
+          "y": 529.2757380156405,
+          "w": 37.668087488665925,
+          "h": 13.216859820624002
+        },
+        {
+          "name": "img_p211_4",
+          "x": 97.227615075504,
+          "y": 509.4497492868295,
+          "w": 36.34638950664,
+          "h": 15.860251784688002
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q17",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 213,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q17",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p212_1",
+          "x": 84.671653245744,
+          "y": 390.48865870390387,
+          "w": 70.04938504922208,
+          "h": 25.77292265007696
+        },
+        {
+          "name": "img_p212_2",
+          "x": 176.52847300016305,
+          "y": 390.48865870390387,
+          "w": 47.58075735405792,
+          "h": 25.77292265007696
+        },
+        {
+          "name": "img_p212_3",
+          "x": 97.227615075504,
+          "y": 358.7687491327221,
+          "w": 30.398807587344002,
+          "h": 27.75541462328304
+        },
+        {
+          "name": "img_p212_5",
+          "x": 97.227615075504,
+          "y": 313.1699027536365,
+          "w": 24.451225668048,
+          "h": 10.573467856559999
+        },
+        {
+          "name": "img_p212_6",
+          "x": 97.227615075504,
+          "y": 279.46799920773475,
+          "w": 29.738010596172963,
+          "h": 27.75541462328304
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q18",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 214,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q18",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p213_1",
+          "x": 70.13309444309712,
+          "y": 652.1744809508456,
+          "w": 327.77801555180355,
+          "h": 155.2985228910552
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q23",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 216,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q23",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p215_1",
+          "x": 70.13309444309712,
+          "y": 387.84626413254705,
+          "w": 327.77801555180355,
+          "h": 19.16444173992
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S6-Q24",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 217,
+      "relatedQuestionId": "PYQ-PDF063-S6-QUAN-Q24",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p216_1",
+          "x": 70.13309444309712,
+          "y": 778.3956716329984,
+          "w": 327.77801555180355,
+          "h": 29.07711220531018
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q1",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 246,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q1",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p245_1",
+          "x": 70.13309444309712,
+          "y": 751.3039358049084,
+          "w": 327.77801555180355,
+          "h": 56.17173023742096
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q2",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 246,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q2",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p245_4",
+          "x": 70.13309444309712,
+          "y": 556.3545344528902,
+          "w": 327.77801555180355,
+          "h": 15.860251784688002
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q9",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 248,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q9",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p247_1",
+          "x": 70.13309444309712,
+          "y": 388.5080683291778,
+          "w": 315.22204572206783,
+          "h": 29.07711220531018
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q11",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 249,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q11",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p248_2",
+          "x": 70.13309444309712,
+          "y": 416.9155087445561,
+          "w": 327.77801555180355,
+          "h": 185.0364379875185
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q13",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 250,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q13",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p249_1",
+          "x": 70.13309444309712,
+          "y": 351.5082514304426,
+          "w": 327.77801555180355,
+          "h": 238.56426976241522
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 251,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q14",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p250_1",
+          "x": 70.13309444309712,
+          "y": 765.8475766093245,
+          "w": 327.77801555180355,
+          "h": 41.63317443476497
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q16",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 251,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q16",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p250_6",
+          "x": 70.13309444309712,
+          "y": 253.6941035606157,
+          "w": 216.7563480586987,
+          "h": 33.70299954256992
+        },
+        {
+          "name": "img_p250_8",
+          "x": 97.227615075504,
+          "y": 214.70621908414483,
+          "w": 55.51083024656304,
+          "h": 17.18194776672
+        },
+        {
+          "name": "img_p250_10",
+          "x": 97.227615075504,
+          "y": 175.0553401231833,
+          "w": 21.147035712816,
+          "h": 17.18194776672
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q17",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 252,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q17",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p251_1",
+          "x": 70.13309444309712,
+          "y": 769.1431083651372,
+          "w": 327.77801555180355,
+          "h": 38.32888447983696
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q19",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 252,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q19",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p251_2",
+          "x": 70.13309444309712,
+          "y": 373.2982297372265,
+          "w": 111.02165979312821,
+          "h": 16.521049775856003
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q22",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 253,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q22",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p252_12",
+          "x": 70.13309444309712,
+          "y": 245.7721982647605,
+          "w": 327.77801555180355,
+          "h": 159.2635188374309
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q23",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 254,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q23",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p253_1",
+          "x": 70.13309444309712,
+          "y": 642.9305226740436,
+          "w": 220.06132501153826,
+          "h": 132.82959019681826
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S7-Q25",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 255,
+      "relatedQuestionId": "PYQ-PDF063-S7-QUAN-Q25",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p254_1",
+          "x": 97.227615075504,
+          "y": 761.8747368567929,
+          "w": 46.9198573632,
+          "h": 20.486137721952
+        },
+        {
+          "name": "img_p254_2",
+          "x": 97.227615075504,
+          "y": 740.0668146530779,
+          "w": 48.24155434522896,
+          "h": 17.84274475789104
+        },
+        {
+          "name": "img_p254_3",
+          "x": 98.54930905754209,
+          "y": 714.9538384967575,
+          "w": 48.902450336099044,
+          "h": 21.147035712816
+        },
+        {
+          "name": "img_p254_4",
+          "x": 97.227615075504,
+          "y": 691.8249328088447,
+          "w": 43.615669407961924,
+          "h": 19.16444173992
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q1",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 265,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q1",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p264_1",
+          "x": 77.51998361999887,
+          "y": 518.3999591499784,
+          "w": 161.5199641199989,
+          "h": 27.47999238000019
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q4",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 266,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q4",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p265_2",
+          "x": 77.51996324000267,
+          "y": 566.039754980016,
+          "w": 125.15994117000598,
+          "h": 40.919981790001444
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q5",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 266,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q5",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p265_3",
+          "x": 103.67991949001969,
+          "y": 344.7597809300344,
+          "w": 114.23991957001752,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p265_4",
+          "x": 103.67991949001969,
+          "y": 324.35980223002605,
+          "w": 101.5199283600157,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p265_5",
+          "x": 105.1199214100177,
+          "y": 303.9597935300402,
+          "w": 107.99991900002028,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p265_6",
+          "x": 103.67991949001969,
+          "y": 283.4398194200286,
+          "w": 114.23991957001752,
+          "h": 16.679987490003132
+        },
+        {
+          "name": "img_p265_9",
+          "x": 77.39992110002797,
+          "y": 365.0396429601282,
+          "w": 64.79993820002133,
+          "h": 28.31996943001288
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q8",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 267,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q8",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p266_6",
+          "x": 91.9199035800364,
+          "y": 386.6396878600699,
+          "w": 59.519941230021594,
+          "h": 11.759987490005166
+        },
+        {
+          "name": "img_p266_7",
+          "x": 168.47982402006815,
+          "y": 386.6396878600699,
+          "w": 60.23994126002112,
+          "h": 11.759987490005166
+        },
+        {
+          "name": "img_p266_8",
+          "x": 249.2397530100887,
+          "y": 386.6396878600699,
+          "w": 37.919964330011986,
+          "h": 11.759987490005166
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q16",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 270,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q16",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p269_1",
+          "x": 77.51996324000267,
+          "y": 566.5197959899951,
+          "w": 275.279860860018,
+          "h": 40.43997453000516
+        },
+        {
+          "name": "img_p269_2",
+          "x": 105.11994794000515,
+          "y": 546.7197571400184,
+          "w": 23.639987430001856,
+          "h": 15.959992770000625
+        },
+        {
+          "name": "img_p269_3",
+          "x": 103.67994566000657,
+          "y": 513.5997782000139,
+          "w": 26.159986920001643,
+          "h": 29.27998611000146
+        },
+        {
+          "name": "img_p269_4",
+          "x": 103.67994566000657,
+          "y": 477.1198159400019,
+          "w": 42.11997819000302,
+          "h": 32.63998293000242
+        },
+        {
+          "name": "img_p269_5",
+          "x": 103.67994566000657,
+          "y": 439.5598377199981,
+          "w": 34.43998128000291,
+          "h": 33.71998089000324
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q20",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 271,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q20",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p270_1",
+          "x": 105.1199214100177,
+          "y": 349.43977042004093,
+          "w": 67.07995119001149,
+          "h": 15.959988780002433
+        },
+        {
+          "name": "img_p270_2",
+          "x": 103.67991949001969,
+          "y": 329.6397672700507,
+          "w": 66.95994903001314,
+          "h": 15.959988780002433
+        },
+        {
+          "name": "img_p270_3",
+          "x": 103.67991949001969,
+          "y": 309.8398248700149,
+          "w": 66.95994903001314,
+          "h": 15.959988780002433
+        },
+        {
+          "name": "img_p270_4",
+          "x": 103.67991949001969,
+          "y": 290.03979097004765,
+          "w": 66.3599509800119,
+          "h": 15.959988780002433
+        },
+        {
+          "name": "img_p270_7",
+          "x": 77.39992110002797,
+          "y": 369.1196573801118,
+          "w": 180.9598257900612,
+          "h": 12.239987760004595
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q24",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 273,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q24",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p272_2",
+          "x": 103.55989869003403,
+          "y": 747.5992884002441,
+          "w": 22.55997669000922,
+          "h": 29.039971710010153
+        },
+        {
+          "name": "img_p272_3",
+          "x": 103.55989869003403,
+          "y": 715.1993575501951,
+          "w": 28.31996943001288,
+          "h": 28.799972700009313
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q26",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 273,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q26",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p272_28",
+          "x": 103.55989869003403,
+          "y": 228.7198327800238,
+          "w": 26.399975100008408,
+          "h": 23.75997474001042
+        },
+        {
+          "name": "img_p272_31",
+          "x": 105.11989488003685,
+          "y": 207.9598137900557,
+          "w": 26.399975100008408,
+          "h": 10.319989680003873
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S8-Q28",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 274,
+      "relatedQuestionId": "PYQ-PDF063-S8-MODU-Q28",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p273_1",
+          "x": 105.11994794000515,
+          "y": 536.6397446800265,
+          "w": 46.07997471000401,
+          "h": 24.959986770001937
+        },
+        {
+          "name": "img_p273_2",
+          "x": 103.67994566000657,
+          "y": 509.87977906001436,
+          "w": 47.879976810002624,
+          "h": 22.919988540001437
+        },
+        {
+          "name": "img_p273_3",
+          "x": 103.67994566000657,
+          "y": 482.3998123000029,
+          "w": 45.35997807000247,
+          "h": 23.639987430001856
+        },
+        {
+          "name": "img_p273_4",
+          "x": 103.67994566000657,
+          "y": 453.7197726400281,
+          "w": 44.03997873000239,
+          "h": 24.839987580001555
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q1",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 323,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q1",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p322_1",
+          "x": 77.51998361999887,
+          "y": 529.3199384199825,
+          "w": 141.11997521999737,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p322_3",
+          "x": 103.67997258,
+          "y": 508.7999240499873,
+          "w": 127.67996808000001,
+          "h": 16.67999583
+        },
+        {
+          "name": "img_p322_4",
+          "x": 105.11997521999923,
+          "y": 488.3999351499858,
+          "w": 134.15997020999907,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p322_5",
+          "x": 103.67997258,
+          "y": 470.5199343699871,
+          "w": 82.31997942000001,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p322_6",
+          "x": 103.67997258,
+          "y": 450.1199154699931,
+          "w": 190.79995529999925,
+          "h": 16.559995110000187
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q2",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 323,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q2",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p322_7",
+          "x": 77.5199639900027,
+          "y": 329.5198877399954,
+          "w": 275.279860860018,
+          "h": 11.639994180000729
+        },
+        {
+          "name": "img_p322_11",
+          "x": 103.6799464100066,
+          "y": 242.03995097998006,
+          "w": 20.39999130000053,
+          "h": 14.039992230001257
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q4",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 324,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q4",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p323_2",
+          "x": 77.51996324000267,
+          "y": 549.9597477700231,
+          "w": 275.279860860018,
+          "h": 46.79997585000331
+        },
+        {
+          "name": "img_p323_4",
+          "x": 103.67994566000657,
+          "y": 512.9998052500014,
+          "w": 22.3199888400014,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p323_5",
+          "x": 103.67994566000657,
+          "y": 494.5198032400058,
+          "w": 21.71998839000174,
+          "h": 14.639992680000917
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q5",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 324,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q5",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p323_7",
+          "x": 77.5199436100114,
+          "y": 351.35978273003116,
+          "w": 275.2797920400528,
+          "h": 16.319987760003066
+        },
+        {
+          "name": "img_p323_8",
+          "x": 103.67991949001969,
+          "y": 330.8398093700189,
+          "w": 81.71994021001423,
+          "h": 16.679987490003132
+        },
+        {
+          "name": "img_p323_9",
+          "x": 105.1199214100177,
+          "y": 306.59980655003017,
+          "w": 93.2399278200192,
+          "h": 20.399986200002708
+        },
+        {
+          "name": "img_p323_10",
+          "x": 103.67991949001969,
+          "y": 286.19982785002173,
+          "w": 100.7999199000223,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p323_11",
+          "x": 103.67991949001969,
+          "y": 265.7998191500359,
+          "w": 87.4799298900198,
+          "h": 16.559986830003673
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q7",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 325,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q7",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p324_1",
+          "x": 77.51996324000267,
+          "y": 558.5997589500164,
+          "w": 275.279860860018,
+          "h": 39.71997789000362
+        },
+        {
+          "name": "img_p324_2",
+          "x": 105.11994794000515,
+          "y": 531.2397876300072,
+          "w": 113.63994243000751,
+          "h": 23.5199889900011
+        },
+        {
+          "name": "img_p324_3",
+          "x": 103.67994566000657,
+          "y": 503.75982086999574,
+          "w": 109.79994060000912,
+          "h": 23.639987430001856
+        },
+        {
+          "name": "img_p324_4",
+          "x": 103.67994566000657,
+          "y": 478.1998051500084,
+          "w": 79.07996196000421,
+          "h": 21.71998839000174
+        },
+        {
+          "name": "img_p324_5",
+          "x": 103.67994566000657,
+          "y": 453.95985776998657,
+          "w": 93.23995113000697,
+          "h": 20.39999130000053
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q9",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 326,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q9",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p325_1",
+          "x": 77.51998286999884,
+          "y": 775.1998791999816,
+          "w": 275.2799604299927,
+          "h": 24.959993010000186
+        },
+        {
+          "name": "img_p325_2",
+          "x": 105.1199744699992,
+          "y": 752.1598459599915,
+          "w": 112.43996664000132,
+          "h": 19.199995949999813
+        },
+        {
+          "name": "img_p325_3",
+          "x": 103.67997182999997,
+          "y": 729.2398689399871,
+          "w": 176.15995970999907,
+          "h": 19.07999523
+        },
+        {
+          "name": "img_p325_4",
+          "x": 103.67997182999997,
+          "y": 706.1998356999968,
+          "w": 135.3599669099998,
+          "h": 19.199995949999813
+        },
+        {
+          "name": "img_p325_5",
+          "x": 103.67997182999997,
+          "y": 683.8798945299836,
+          "w": 217.07994722999962,
+          "h": 18.47999463000019
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q10",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 326,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q10",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p325_7",
+          "x": 103.67994566000657,
+          "y": 545.5198074899939,
+          "w": 137.87992056001391,
+          "h": 16.679991660001043
+        },
+        {
+          "name": "img_p325_8",
+          "x": 103.67994566000657,
+          "y": 527.6397504300259,
+          "w": 71.51996874000223,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p325_9",
+          "x": 105.11994794000515,
+          "y": 507.23979738000617,
+          "w": 98.39995230000542,
+          "h": 16.559990970001415
+        },
+        {
+          "name": "img_p325_10",
+          "x": 103.67994566000657,
+          "y": 486.8398135800019,
+          "w": 118.67994066000745,
+          "h": 16.559990970001415
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q12",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 327,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q12",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p326_1",
+          "x": 77.51998286999884,
+          "y": 779.7598150599975,
+          "w": 275.2799296800004,
+          "h": 20.399996399999626
+        },
+        {
+          "name": "img_p326_2",
+          "x": 103.67997182999997,
+          "y": 745.9198580199889,
+          "w": 59.999985,
+          "h": 29.9999925
+        },
+        {
+          "name": "img_p326_3",
+          "x": 103.67997182999997,
+          "y": 712.0799009799803,
+          "w": 71.51998661999887,
+          "h": 29.9999925
+        },
+        {
+          "name": "img_p326_4",
+          "x": 105.1199744699992,
+          "y": 678.239882439987,
+          "w": 60.11998796999925,
+          "h": 29.9999925
+        },
+        {
+          "name": "img_p326_5",
+          "x": 103.67997182999997,
+          "y": 644.3999246499786,
+          "w": 71.51998661999887,
+          "h": 29.9999925
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 327,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q14",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p326_6",
+          "x": 77.5199436100114,
+          "y": 332.15978638003605,
+          "w": 275.2797920400528,
+          "h": 14.519989860002164
+        },
+        {
+          "name": "img_p326_7",
+          "x": 103.67991949001969,
+          "y": 311.75980768002773,
+          "w": 25.559982330003677,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p326_8",
+          "x": 103.67991949001969,
+          "y": 291.23983432001546,
+          "w": 24.839981370004665,
+          "h": 16.679987490003132
+        },
+        {
+          "name": "img_p326_9",
+          "x": 103.67991949001969,
+          "y": 270.83985562000714,
+          "w": 23.639981520005,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p326_10",
+          "x": 105.1199214100177,
+          "y": 250.43984617002195,
+          "w": 26.279981040004373,
+          "h": 16.559986830003673
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q15",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 328,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q15",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p327_2",
+          "x": 103.67997182999997,
+          "y": 772.0798859799802,
+          "w": 25.559995109999626,
+          "h": 13.439995890000189
+        },
+        {
+          "name": "img_p327_3",
+          "x": 105.1199744699992,
+          "y": 754.7998610499875,
+          "w": 25.559995109999626,
+          "h": 13.439995890000189
+        },
+        {
+          "name": "img_p327_4",
+          "x": 103.67997182999997,
+          "y": 737.639891589981,
+          "w": 26.159993460000003,
+          "h": 13.319996670000002
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q17",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 328,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q17",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p327_7",
+          "x": 103.67991949001969,
+          "y": 394.5597635800295,
+          "w": 38.87997159000674,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p327_8",
+          "x": 103.67991949001969,
+          "y": 377.27980804000254,
+          "w": 38.2799735400055,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p327_9",
+          "x": 103.67991949001969,
+          "y": 360.1198171600022,
+          "w": 38.87997159000674,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p327_10",
+          "x": 105.1199214100177,
+          "y": 342.8398008700209,
+          "w": 38.99997075000732,
+          "h": 13.439989170003088
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q18",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 329,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q18",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p328_1",
+          "x": 77.51998286999884,
+          "y": 770.0398452399904,
+          "w": 275.2799296800004,
+          "h": 30.119993219999813
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q19",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 329,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q19",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p328_6",
+          "x": 77.51996324000267,
+          "y": 533.9997940000028,
+          "w": 275.279860860018,
+          "h": 19.199991150000827
+        },
+        {
+          "name": "img_p328_7",
+          "x": 105.11994794000515,
+          "y": 498.3597968200081,
+          "w": 76.6799616600048,
+          "h": 31.919984040002003
+        },
+        {
+          "name": "img_p328_8",
+          "x": 103.67994566000657,
+          "y": 457.4398037800123,
+          "w": 76.55996697000216,
+          "h": 37.07997921000345
+        },
+        {
+          "name": "img_p328_9",
+          "x": 103.67994566000657,
+          "y": 416.63980618001875,
+          "w": 78.47995626000717,
+          "h": 36.95998077000269
+        },
+        {
+          "name": "img_p328_10",
+          "x": 103.67994566000657,
+          "y": 380.879875059991,
+          "w": 82.31995884000517,
+          "h": 31.919984040002003
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q20",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 329,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q20",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p328_14",
+          "x": 103.55989869003403,
+          "y": 205.43982756004402,
+          "w": 51.359949390018535,
+          "h": 10.319989680003873
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q21",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 330,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q21",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p329_2",
+          "x": 105.1199744699992,
+          "y": 767.7598165599977,
+          "w": 83.63997834000018,
+          "h": 17.87999478000019
+        },
+        {
+          "name": "img_p329_3",
+          "x": 103.67997182999997,
+          "y": 742.7998625499878,
+          "w": 96.3599766599998,
+          "h": 21.119995469999814
+        },
+        {
+          "name": "img_p329_4",
+          "x": 103.67997182999997,
+          "y": 720.4798606299896,
+          "w": 64.43997864000131,
+          "h": 18.47999463000019
+        },
+        {
+          "name": "img_p329_5",
+          "x": 103.67997182999997,
+          "y": 698.1598587099916,
+          "w": 89.39997914999962,
+          "h": 18.47999463000019
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q23",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 330,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q23",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p329_6",
+          "x": 77.5199436100114,
+          "y": 335.9997780000402,
+          "w": 273.83979087005423,
+          "h": 21.719982960004643
+        },
+        {
+          "name": "img_p329_10",
+          "x": 103.67991949001969,
+          "y": 257.3998617000068,
+          "w": 75.3599442300136,
+          "h": 19.199986350003044
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q24",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 331,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q24",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p330_2",
+          "x": 103.67997182999997,
+          "y": 767.6398233399963,
+          "w": 64.43997864000131,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p330_3",
+          "x": 103.67997182999997,
+          "y": 749.7598225599976,
+          "w": 71.51998661999887,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p330_4",
+          "x": 105.1199744699992,
+          "y": 731.8798832799835,
+          "w": 60.71998257000057,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p330_5",
+          "x": 103.67997182999997,
+          "y": 711.3598689099883,
+          "w": 56.15998221000093,
+          "h": 16.67999583
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q27",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 332,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q27",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p331_1",
+          "x": 77.51998286999884,
+          "y": 770.0398444899903,
+          "w": 275.2799296800004,
+          "h": 30.11998947000075
+        },
+        {
+          "name": "img_p331_2",
+          "x": 105.1199744699992,
+          "y": 751.5598693599852,
+          "w": 31.919992020000002,
+          "h": 14.63999634
+        },
+        {
+          "name": "img_p331_3",
+          "x": 103.67997182999997,
+          "y": 732.9598372599944,
+          "w": 28.07999298,
+          "h": 14.75999631
+        },
+        {
+          "name": "img_p331_4",
+          "x": 103.67997182999997,
+          "y": 714.4798613799895,
+          "w": 34.439989890000376,
+          "h": 14.75999631
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q28",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 332,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q28",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p331_6",
+          "x": 77.51996324000267,
+          "y": 568.5597722200064,
+          "w": 275.279860860018,
+          "h": 18.479990010001533
+        },
+        {
+          "name": "img_p331_7",
+          "x": 103.67994566000657,
+          "y": 544.9197690400124,
+          "w": 100.79994510000856,
+          "h": 19.799989350001617
+        },
+        {
+          "name": "img_p331_8",
+          "x": 103.67994566000657,
+          "y": 521.2797658600184,
+          "w": 129.5999412000051,
+          "h": 19.799989350001617
+        },
+        {
+          "name": "img_p331_9",
+          "x": 103.67994566000657,
+          "y": 497.75978887001133,
+          "w": 72.11996694000302,
+          "h": 19.799989350001617
+        },
+        {
+          "name": "img_p331_10",
+          "x": 105.11994794000515,
+          "y": 474.11981644000196,
+          "w": 225.35990307000628,
+          "h": 19.799989350001617
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q29",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 332,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q29",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p331_11",
+          "x": 77.5199436100114,
+          "y": 347.2797660400436,
+          "w": 275.2797920400528,
+          "h": 17.87998584000392
+        },
+        {
+          "name": "img_p331_13",
+          "x": 103.67991949001969,
+          "y": 310.1998073500265,
+          "w": 24.839981370004665,
+          "h": 14.63998902000275
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q30",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 333,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q30",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p332_2",
+          "x": 105.1199744699992,
+          "y": 763.6798633299865,
+          "w": 28.199991450000375,
+          "h": 14.63999634
+        },
+        {
+          "name": "img_p332_3",
+          "x": 103.67997182999997,
+          "y": 745.1998266999968,
+          "w": 21.719993820000187,
+          "h": 14.63999634
+        },
+        {
+          "name": "img_p332_4",
+          "x": 103.67997182999997,
+          "y": 726.719850819992,
+          "w": 28.07999298,
+          "h": 14.63999634
+        },
+        {
+          "name": "img_p332_5",
+          "x": 103.67997182999997,
+          "y": 708.1198794699859,
+          "w": 21.719993820000187,
+          "h": 14.75999631
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q32",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 333,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q32",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p332_6",
+          "x": 77.5199436100114,
+          "y": 386.03971997006585,
+          "w": 275.2797920400528,
+          "h": 19.079985690003586
+        },
+        {
+          "name": "img_p332_7",
+          "x": 105.1199214100177,
+          "y": 356.63974802005583,
+          "w": 42.839967870008046,
+          "h": 25.559982330003677
+        },
+        {
+          "name": "img_p332_8",
+          "x": 103.67991949001969,
+          "y": 327.23980682002275,
+          "w": 42.71996571000971,
+          "h": 25.559982330003677
+        },
+        {
+          "name": "img_p332_9",
+          "x": 103.67991949001969,
+          "y": 297.83983487001274,
+          "w": 42.71996571000971,
+          "h": 25.559982330003677
+        },
+        {
+          "name": "img_p332_10",
+          "x": 103.67991949001969,
+          "y": 267.83985737000705,
+          "w": 42.71996571000971,
+          "h": 26.279981040004373
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q33",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 334,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q33",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p333_2",
+          "x": 103.67997182999997,
+          "y": 761.7598203099976,
+          "w": 24.839993789999998,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p333_4",
+          "x": 103.67997182999997,
+          "y": 725.2798489299927,
+          "w": 25.559995109999626,
+          "h": 16.67999583
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q34",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 334,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q34",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p333_6",
+          "x": 77.51996324000267,
+          "y": 582.8397365800231,
+          "w": 275.279860860018,
+          "h": 15.719991390001361
+        },
+        {
+          "name": "img_p333_7",
+          "x": 103.67994566000657,
+          "y": 563.0397584800158,
+          "w": 60.599971950002676,
+          "h": 15.959992770000625
+        },
+        {
+          "name": "img_p333_8",
+          "x": 103.67994566000657,
+          "y": 545.159762920017,
+          "w": 92.51995824000355,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p333_9",
+          "x": 103.67994566000657,
+          "y": 524.6398144299951,
+          "w": 56.759970120004304,
+          "h": 16.679991660001043
+        },
+        {
+          "name": "img_p333_10",
+          "x": 105.11994794000515,
+          "y": 504.2398006300058,
+          "w": 78.59995920000569,
+          "h": 16.559990970001415
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q36",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 335,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q36",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p334_1",
+          "x": 77.51998286999884,
+          "y": 769.1998814499815,
+          "w": 275.2799296800004,
+          "h": 30.959991510000187
+        },
+        {
+          "name": "img_p334_2",
+          "x": 103.67997182999997,
+          "y": 741.1198712199858,
+          "w": 63.83998778999907,
+          "h": 24.23999394
+        },
+        {
+          "name": "img_p334_3",
+          "x": 105.1199744699992,
+          "y": 713.0398609899901,
+          "w": 63.83998778999907,
+          "h": 24.23999394
+        },
+        {
+          "name": "img_p334_4",
+          "x": 103.67997182999997,
+          "y": 684.839856039993,
+          "w": 63.83998778999907,
+          "h": 24.359994659999813
+        },
+        {
+          "name": "img_p334_5",
+          "x": 103.67997182999997,
+          "y": 650.3999231499785,
+          "w": 49.07998922999963,
+          "h": 30.71999157000019
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q37",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 335,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q37",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p334_6",
+          "x": 77.51996324000267,
+          "y": 521.9997392500325,
+          "w": 275.279860860018,
+          "h": 19.439991030000844
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q38",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 335,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q38",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p334_11",
+          "x": 77.5199436100114,
+          "y": 323.0397672200536,
+          "w": 273.2397853200587,
+          "h": 15.959988780002433
+        },
+        {
+          "name": "img_p334_12",
+          "x": 103.67991949001969,
+          "y": 305.7598116800267,
+          "w": 26.759979930005027,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p334_13",
+          "x": 103.67991949001969,
+          "y": 288.59982080002635,
+          "w": 26.159980380004914,
+          "h": 13.319990010002503
+        },
+        {
+          "name": "img_p334_14",
+          "x": 103.67991949001969,
+          "y": 271.31983526002193,
+          "w": 26.159980380004914,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p334_15",
+          "x": 105.1199214100177,
+          "y": 254.03987971999504,
+          "w": 26.87997909000561,
+          "h": 13.439989170003088
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q39",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 336,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q39",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p335_2",
+          "x": 103.67997182999997,
+          "y": 763.1998829499815,
+          "w": 164.0399522400017,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p335_3",
+          "x": 103.67997182999997,
+          "y": 742.6798685799865,
+          "w": 164.0399522400017,
+          "h": 16.67999583
+        },
+        {
+          "name": "img_p335_4",
+          "x": 105.1199744699992,
+          "y": 722.2798489299927,
+          "w": 160.31995167000207,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p335_5",
+          "x": 103.67997182999997,
+          "y": 701.8798907799835,
+          "w": 167.87994753000265,
+          "h": 16.559995110000187
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q41",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 336,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q41",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p335_6",
+          "x": 77.5199436100114,
+          "y": 347.27976854004345,
+          "w": 275.2797920400528,
+          "h": 28.079978940005272
+        },
+        {
+          "name": "img_p335_7",
+          "x": 103.67991949001969,
+          "y": 319.79977865004616,
+          "w": 20.999984250003944,
+          "h": 23.639981520005
+        },
+        {
+          "name": "img_p335_10",
+          "x": 103.67991949001969,
+          "y": 237.4798328900364,
+          "w": 20.999984250003944,
+          "h": 23.639981520005
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q42",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 337,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q42",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p336_1",
+          "x": 77.51998286999884,
+          "y": 779.7598143099975,
+          "w": 275.2799296800004,
+          "h": 20.399996399999626
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q43",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 337,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q43",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p336_6",
+          "x": 77.51996324000267,
+          "y": 579.1197661900081,
+          "w": 275.279860860018,
+          "h": 16.319991840001023
+        },
+        {
+          "name": "img_p336_7",
+          "x": 103.67994566000657,
+          "y": 561.2397706300094,
+          "w": 143.63992743000938,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p336_8",
+          "x": 103.67994566000657,
+          "y": 540.8398175799896,
+          "w": 171.71991564001002,
+          "h": 16.559990970001415
+        },
+        {
+          "name": "img_p336_9",
+          "x": 105.11994794000515,
+          "y": 520.4398030300008,
+          "w": 233.039876730018,
+          "h": 16.559990970001415
+        },
+        {
+          "name": "img_p336_10",
+          "x": 103.67994566000657,
+          "y": 499.9197937900092,
+          "w": 154.43992503000857,
+          "h": 16.679991660001043
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q44",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 337,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q44",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p336_11",
+          "x": 77.5199436100114,
+          "y": 369.23974307005386,
+          "w": 183.23986782003047,
+          "h": 21.719982960004643
+        },
+        {
+          "name": "img_p336_12",
+          "x": 103.67991949001969,
+          "y": 350.7597764300358,
+          "w": 29.399979450004395,
+          "h": 14.759988930002772
+        },
+        {
+          "name": "img_p336_13",
+          "x": 103.67991949001969,
+          "y": 332.2797790400407,
+          "w": 37.679971740007076,
+          "h": 14.63998902000275
+        },
+        {
+          "name": "img_p336_14",
+          "x": 103.67991949001969,
+          "y": 310.5597638300603,
+          "w": 45.359966730007955,
+          "h": 17.87998584000392
+        },
+        {
+          "name": "img_p336_15",
+          "x": 105.1199214100177,
+          "y": 288.8398401200112,
+          "w": 68.99994825001296,
+          "h": 17.87998584000392
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q46",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 338,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q46",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p337_1",
+          "x": 77.51996324000267,
+          "y": 596.9997637500067,
+          "w": 275.279860860018,
+          "h": 21.47998851000172
+        },
+        {
+          "name": "img_p337_2",
+          "x": 103.67994566000657,
+          "y": 574.6797674100089,
+          "w": 24.839987580001555,
+          "h": 18.479990010001533
+        },
+        {
+          "name": "img_p337_3",
+          "x": 105.11994794000515,
+          "y": 556.1997961499981,
+          "w": 22.439989530001032,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p337_4",
+          "x": 103.67994566000657,
+          "y": 537.5997687000153,
+          "w": 21.71998839000174,
+          "h": 14.759992620000926
+        },
+        {
+          "name": "img_p337_5",
+          "x": 103.67994566000657,
+          "y": 519.1197974400043,
+          "w": 21.71998839000174,
+          "h": 14.639992680000917
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q47",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 338,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q47",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p337_6",
+          "x": 77.5199436100114,
+          "y": 397.55976208003005,
+          "w": 275.2797920400528,
+          "h": 12.599989800002929
+        },
+        {
+          "name": "img_p337_7",
+          "x": 103.67991949001969,
+          "y": 380.27980654000316,
+          "w": 26.759979930005027,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p337_8",
+          "x": 103.67991949001969,
+          "y": 362.9997595000449,
+          "w": 26.759979930005027,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p337_10",
+          "x": 103.67991949001969,
+          "y": 328.5598138300171,
+          "w": 26.759979930005027,
+          "h": 13.439989170003088
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q49",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 339,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q49",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p338_6",
+          "x": 77.51996324000267,
+          "y": 587.6397204300296,
+          "w": 275.279860860018,
+          "h": 14.399993550000527
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q50",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 339,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q50",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p338_11",
+          "x": 77.5199436100114,
+          "y": 386.159743880047,
+          "w": 275.2797920400528,
+          "h": 18.479985390004032
+        },
+        {
+          "name": "img_p338_12",
+          "x": 103.67991949001969,
+          "y": 367.67977724002895,
+          "w": 22.319983260004193,
+          "h": 14.63998902000275
+        },
+        {
+          "name": "img_p338_13",
+          "x": 105.1199214100177,
+          "y": 349.1997798500339,
+          "w": 28.799979900004285,
+          "h": 14.63998902000275
+        },
+        {
+          "name": "img_p338_14",
+          "x": 103.67991949001969,
+          "y": 330.59978780003496,
+          "w": 22.319983260004193,
+          "h": 14.759988930002772
+        },
+        {
+          "name": "img_p338_15",
+          "x": 103.67991949001969,
+          "y": 312.1198519099937,
+          "w": 22.319983260004193,
+          "h": 14.759988930002772
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q52",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 340,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q52",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p339_1",
+          "x": 77.51996324000267,
+          "y": 590.1597391700199,
+          "w": 275.279860860018,
+          "h": 16.79999085000143
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q53",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 340,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q53",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p339_10",
+          "x": 105.11989488003685,
+          "y": 365.27966347010835,
+          "w": 31.439967060013302,
+          "h": 10.319989680003873
+        },
+        {
+          "name": "img_p339_12",
+          "x": 103.55989869003403,
+          "y": 327.83972941006584,
+          "w": 44.8799558700161,
+          "h": 26.399975100008408
+        },
+        {
+          "name": "img_p339_13",
+          "x": 103.55989869003403,
+          "y": 299.039770210043,
+          "w": 31.439967060013302,
+          "h": 25.19997330001096
+        },
+        {
+          "name": "img_p339_14",
+          "x": 103.55989869003403,
+          "y": 270.4797402700908,
+          "w": 31.439967060013302,
+          "h": 24.959974290010116
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q54",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 341,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q54",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p340_2",
+          "x": 103.67997182999997,
+          "y": 763.3198776699827,
+          "w": 45.35998940999981,
+          "h": 16.67999583
+        },
+        {
+          "name": "img_p340_3",
+          "x": 103.67997182999997,
+          "y": 745.439876889984,
+          "w": 47.87998877999981,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p340_4",
+          "x": 105.1199744699992,
+          "y": 727.5598768599851,
+          "w": 34.559992859999625,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p340_5",
+          "x": 103.67997182999997,
+          "y": 707.1598572099913,
+          "w": 47.87998877999981,
+          "h": 16.559995110000187
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q55",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 341,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q55",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p340_6",
+          "x": 77.51996324000267,
+          "y": 580.0797884599971,
+          "w": 275.279860860018,
+          "h": 18.119991690000763
+        },
+        {
+          "name": "img_p340_7",
+          "x": 105.11994794000515,
+          "y": 542.9997897500034,
+          "w": 162.83991483001208,
+          "h": 33.23998488000134
+        },
+        {
+          "name": "img_p340_8",
+          "x": 103.67994566000657,
+          "y": 500.87978531001346,
+          "w": 257.2798698600169,
+          "h": 38.279983110001275
+        },
+        {
+          "name": "img_p340_9",
+          "x": 103.67994566000657,
+          "y": 460.0798177100049,
+          "w": 261.71987064001564,
+          "h": 36.95998077000269
+        },
+        {
+          "name": "img_p340_10",
+          "x": 103.67994566000657,
+          "y": 424.3198258400075,
+          "w": 144.23993313000642,
+          "h": 31.919984040002003
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q56",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 341,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q56",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p340_11",
+          "x": 77.5199436100114,
+          "y": 304.9198148100245,
+          "w": 275.2797920400528,
+          "h": 10.439991420002524
+        },
+        {
+          "name": "img_p340_12",
+          "x": 103.67991949001969,
+          "y": 280.079837190017,
+          "w": 229.19982510004527,
+          "h": 20.999984250003944
+        },
+        {
+          "name": "img_p340_13",
+          "x": 103.67991949001969,
+          "y": 235.7998868999963,
+          "w": 160.79988240002794,
+          "h": 21.119984910003406
+        },
+        {
+          "name": "img_p340_14",
+          "x": 105.1199214100177,
+          "y": 210.95986353002309,
+          "w": 229.9198260600443,
+          "h": 20.999984250003944
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q58",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 342,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q58",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p341_1",
+          "x": 77.51996324000267,
+          "y": 581.8797733100037,
+          "w": 275.279860860018,
+          "h": 25.079987460001572
+        },
+        {
+          "name": "img_p341_2",
+          "x": 103.67994566000657,
+          "y": 563.3998020499928,
+          "w": 22.3199888400014,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p341_3",
+          "x": 105.11994794000515,
+          "y": 544.9197700400122,
+          "w": 22.439989530001032,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p341_4",
+          "x": 103.67994566000657,
+          "y": 526.3198040899986,
+          "w": 22.919988540001437,
+          "h": 14.759992620000926
+        },
+        {
+          "name": "img_p341_5",
+          "x": 103.67994566000657,
+          "y": 507.8398020800031,
+          "w": 21.71998839000174,
+          "h": 14.639992680000917
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q59",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 342,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q59",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p341_12",
+          "x": 224.99977200008487,
+          "y": 374.75966474009994,
+          "w": 81.83992191002697,
+          "h": 12.239987760004595
+        },
+        {
+          "name": "img_p341_19",
+          "x": 103.55989869003403,
+          "y": 324.9597572900385,
+          "w": 81.83992191002697,
+          "h": 23.75997474001042
+        },
+        {
+          "name": "img_p341_20",
+          "x": 103.55989869003403,
+          "y": 297.4797435200694,
+          "w": 64.07993742002256,
+          "h": 23.75997474001042
+        },
+        {
+          "name": "img_p341_23",
+          "x": 105.11989488003685,
+          "y": 276.5997591500669,
+          "w": 91.43990331003958,
+          "h": 10.559990190003214
+        },
+        {
+          "name": "img_p341_25",
+          "x": 103.55989869003403,
+          "y": 242.6398171100301,
+          "w": 59.519941230021594,
+          "h": 23.75997474001042
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q62",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 343,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q62",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p342_1",
+          "x": 77.5199436100114,
+          "y": 413.75973218004714,
+          "w": 275.2797920400528,
+          "h": 11.399990700002704
+        },
+        {
+          "name": "img_p342_2",
+          "x": 103.67991949001969,
+          "y": 393.35975348003876,
+          "w": 76.55994783001044,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p342_3",
+          "x": 105.1199214100177,
+          "y": 374.7597614300398,
+          "w": 41.51996961000723,
+          "h": 14.759988930002772
+        },
+        {
+          "name": "img_p342_4",
+          "x": 103.67991949001969,
+          "y": 356.27976404004477,
+          "w": 34.43997267000759,
+          "h": 14.759988930002772
+        },
+        {
+          "name": "img_p342_5",
+          "x": 103.67991949001969,
+          "y": 337.7997674000492,
+          "w": 43.439965920009286,
+          "h": 14.63998902000275
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q63",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 344,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q63",
+      "imageObjectsCount": 3,
+      "imageBoxes": [
+        {
+          "name": "img_p343_1",
+          "x": 77.51998286999884,
+          "y": 779.7598150599975,
+          "w": 273.83992779000096,
+          "h": 20.399996399999626
+        },
+        {
+          "name": "img_p343_2",
+          "x": 103.67997182999997,
+          "y": 759.3598569099884,
+          "w": 56.75998431000038,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p343_3",
+          "x": 105.1199744699992,
+          "y": 729.3598644099884,
+          "w": 53.03998748999981,
+          "h": 26.159993460000003
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q65",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 344,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q65",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p343_6",
+          "x": 77.5199436100114,
+          "y": 386.0397812200198,
+          "w": 275.27976204007535,
+          "h": 11.759991180002208
+        },
+        {
+          "name": "img_p343_7",
+          "x": 103.67991949001969,
+          "y": 331.1997953500297,
+          "w": 160.19987685003235,
+          "h": 50.999961750009575
+        },
+        {
+          "name": "img_p343_8",
+          "x": 105.1199214100177,
+          "y": 280.0798389400162,
+          "w": 162.23988357002654,
+          "h": 47.27996304001
+        },
+        {
+          "name": "img_p343_9",
+          "x": 103.67991949001969,
+          "y": 223.91987731000847,
+          "w": 162.71987946002943,
+          "h": 52.31996076000983
+        },
+        {
+          "name": "img_p343_10",
+          "x": 103.67991949001969,
+          "y": 167.1599251299939,
+          "w": 161.51988336002697,
+          "h": 52.91995881001106
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q66",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 345,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q66",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p344_2",
+          "x": 105.1199744699992,
+          "y": 769.7998572999876,
+          "w": 171.11996771999736,
+          "h": 16.67999583
+        },
+        {
+          "name": "img_p344_3",
+          "x": 103.67997182999997,
+          "y": 749.3998376499937,
+          "w": 96.3599766599998,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p344_4",
+          "x": 103.67997182999997,
+          "y": 731.5198368699951,
+          "w": 56.75998431000038,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p344_5",
+          "x": 103.67997182999997,
+          "y": 711.1198787199859,
+          "w": 205.55994636000057,
+          "h": 16.559995110000187
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q68",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 345,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q68",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p344_6",
+          "x": 77.5199436100114,
+          "y": 370.79980215001,
+          "w": 275.2797920400528,
+          "h": 40.67996949000764
+        },
+        {
+          "name": "img_p344_7",
+          "x": 103.67991949001969,
+          "y": 353.03980572001393,
+          "w": 52.91995881001106,
+          "h": 14.039988720003201
+        },
+        {
+          "name": "img_p344_8",
+          "x": 105.1199214100177,
+          "y": 335.159783880037,
+          "w": 51.719958960011404,
+          "h": 14.039988720003201
+        },
+        {
+          "name": "img_p344_9",
+          "x": 103.67991949001969,
+          "y": 316.55982258001495,
+          "w": 58.07995794000979,
+          "h": 14.759988930002772
+        },
+        {
+          "name": "img_p344_10",
+          "x": 103.67991949001969,
+          "y": 298.6798614899925,
+          "w": 49.7999656500071,
+          "h": 14.039988720003201
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q70",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 346,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q70",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p345_1",
+          "x": 77.51996324000267,
+          "y": 596.6397796799994,
+          "w": 275.279860860018,
+          "h": 19.679990160001232
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q71",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 346,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q71",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p345_5",
+          "x": 77.5199436100114,
+          "y": 399.3597799800168,
+          "w": 275.2797920400528,
+          "h": 14.27999004000212
+        },
+        {
+          "name": "img_p345_6",
+          "x": 103.67991949001969,
+          "y": 381.47975814003996,
+          "w": 32.51997636000554,
+          "h": 14.039988720003201
+        },
+        {
+          "name": "img_p345_7",
+          "x": 105.1199214100177,
+          "y": 361.0797794400316,
+          "w": 90.11993541001468,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p345_8",
+          "x": 103.67991949001969,
+          "y": 343.1998183500091,
+          "w": 115.55991858001777,
+          "h": 14.039988720003201
+        },
+        {
+          "name": "img_p345_9",
+          "x": 103.67991949001969,
+          "y": 325.3197965100321,
+          "w": 117.47990739002545,
+          "h": 14.039988720003201
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q72",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 347,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q72",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p346_10",
+          "x": 103.55989869003403,
+          "y": 759.7192727802532,
+          "w": 34.07996367001504,
+          "h": 12.479986770005436
+        },
+        {
+          "name": "img_p346_16",
+          "x": 103.55989869003403,
+          "y": 700.5593589402039,
+          "w": 39.119960130015436,
+          "h": 23.75997474001042
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q73",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 347,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q73",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p346_1",
+          "x": 77.51996324000267,
+          "y": 579.5997474500177,
+          "w": 275.279860860018,
+          "h": 11.999994000000752
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q75",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 348,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q75",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p347_1",
+          "x": 77.51998286999884,
+          "y": 773.7598165599975,
+          "w": 275.2799296800004,
+          "h": 26.399994899999623
+        },
+        {
+          "name": "img_p347_2",
+          "x": 105.1199744699992,
+          "y": 755.1598459599912,
+          "w": 21.719993820000187,
+          "h": 14.75999631
+        },
+        {
+          "name": "img_p347_3",
+          "x": 103.67997182999997,
+          "y": 736.6798700799864,
+          "w": 21.719993820000187,
+          "h": 14.63999634
+        },
+        {
+          "name": "g_d1_img_p347_4",
+          "x": 103.67997182999997,
+          "y": 718.1998334499967,
+          "w": 21.719993820000187,
+          "h": 14.63999634
+        },
+        {
+          "name": "img_p347_5",
+          "x": 103.67997182999997,
+          "y": 699.7198575699917,
+          "w": 21.719993820000187,
+          "h": 14.63999634
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q78",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 349,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q78",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p348_2",
+          "x": 105.1199744699992,
+          "y": 759.7198425699918,
+          "w": 109.19997719999888,
+          "h": 17.15999571
+        },
+        {
+          "name": "img_p348_3",
+          "x": 103.67997182999997,
+          "y": 738.5998523499907,
+          "w": 112.91997027000039,
+          "h": 17.279996429999812
+        },
+        {
+          "name": "img_p348_4",
+          "x": 103.67997182999997,
+          "y": 717.5998575999906,
+          "w": 123.23997443999869,
+          "h": 17.15999571
+        },
+        {
+          "name": "img_p348_5",
+          "x": 103.67997182999997,
+          "y": 693.3598734099883,
+          "w": 100.19997944999888,
+          "h": 20.399996399999626
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q80",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 349,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q80",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p348_6",
+          "x": 77.5199436100114,
+          "y": 386.27974004005034,
+          "w": 275.2797920400528,
+          "h": 16.319987760003066
+        },
+        {
+          "name": "img_p348_7",
+          "x": 103.67991949001969,
+          "y": 362.63974352005664,
+          "w": 229.79983065004092,
+          "h": 19.79998440000428
+        },
+        {
+          "name": "img_p348_8",
+          "x": 103.67991949001969,
+          "y": 338.99977700004035,
+          "w": 99.59992380001982,
+          "h": 19.79998440000428
+        },
+        {
+          "name": "img_p348_9",
+          "x": 103.67991949001969,
+          "y": 315.35981048002407,
+          "w": 159.59988630002547,
+          "h": 19.79998440000428
+        },
+        {
+          "name": "img_p348_10",
+          "x": 105.1199214100177,
+          "y": 291.7197832100534,
+          "w": 157.07988369002837,
+          "h": 19.79998440000428
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q83",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 350,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q83",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p349_1",
+          "x": 77.5199436100114,
+          "y": 409.79977365001724,
+          "w": 275.2797920400528,
+          "h": 17.99998650000338
+        },
+        {
+          "name": "img_p349_2",
+          "x": 103.67991949001969,
+          "y": 370.1997666000373,
+          "w": 71.51995086001006,
+          "h": 35.75997168000784
+        },
+        {
+          "name": "img_p349_3",
+          "x": 103.67991949001969,
+          "y": 352.91978106003296,
+          "w": 45.959964780009194,
+          "h": 13.439989170003088
+        },
+        {
+          "name": "img_p349_4",
+          "x": 105.1199214100177,
+          "y": 335.03981997001046,
+          "w": 46.67996499000877,
+          "h": 14.039988720003201
+        },
+        {
+          "name": "img_p349_5",
+          "x": 103.67991949001969,
+          "y": 314.6398412700022,
+          "w": 63.11995566000961,
+          "h": 16.679987490003132
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q84",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 351,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q84",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p350_11",
+          "x": 113.87988012004617,
+          "y": 776.9992857502298,
+          "w": 34.55996694001148,
+          "h": 23.27997897000649
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q85",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 351,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q85",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p350_1",
+          "x": 77.51996324000267,
+          "y": 534.35978007001,
+          "w": 275.279860860018,
+          "h": 10.079994960000631
+        },
+        {
+          "name": "img_p350_2",
+          "x": 105.11994794000515,
+          "y": 516.4797845100111,
+          "w": 41.51997999000223,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p350_3",
+          "x": 103.67994566000657,
+          "y": 498.5997882000126,
+          "w": 85.55996247000273,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p350_4",
+          "x": 103.67994566000657,
+          "y": 480.71979264001374,
+          "w": 32.51998449000166,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p350_5",
+          "x": 103.67994566000657,
+          "y": 465.4798100100079,
+          "w": 32.51998449000166,
+          "h": 11.39999355000109
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q86",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 351,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q86",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p350_6",
+          "x": 77.5199436100114,
+          "y": 337.5598070800186,
+          "w": 275.2797920400528,
+          "h": 18.239986320003425
+        },
+        {
+          "name": "img_p350_7",
+          "x": 105.1199214100177,
+          "y": 317.03983297000684,
+          "w": 130.91990031002572,
+          "h": 16.679987490003132
+        },
+        {
+          "name": "img_p350_8",
+          "x": 103.67991949001969,
+          "y": 296.639793520044,
+          "w": 134.63989827002587,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p350_9",
+          "x": 77.5199436100114,
+          "y": 266.03981047004277,
+          "w": 293.03978847004885,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p350_10",
+          "x": 103.67991949001969,
+          "y": 245.5198521100192,
+          "w": 289.1997951000453,
+          "h": 16.679987490003132
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q87",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 352,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q87",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p351_2",
+          "x": 103.67997182999997,
+          "y": 761.0398489899902,
+          "w": 31.919992020000002,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p351_4",
+          "x": 105.1199744699992,
+          "y": 722.6398345899962,
+          "w": 31.319989920000562,
+          "h": 16.67999583
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q90",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 353,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q90",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p352_10",
+          "x": 77.39992110002797,
+          "y": 776.5192437302719,
+          "w": 210.95979579007246,
+          "h": 23.75997474001042
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q91",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 353,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q91",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p352_2",
+          "x": 103.67994566000657,
+          "y": 565.4397207800339,
+          "w": 26.159986920001643,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p352_3",
+          "x": 105.11994794000515,
+          "y": 547.5597859700047,
+          "w": 26.879985810002058,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p352_4",
+          "x": 103.67994566000657,
+          "y": 529.6797896600062,
+          "w": 25.559988720000852,
+          "h": 14.039992230001257
+        },
+        {
+          "name": "img_p352_5",
+          "x": 103.67994566000657,
+          "y": 511.7997941000073,
+          "w": 26.159986920001643,
+          "h": 14.039992230001257
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q92",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 353,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q92",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p352_6",
+          "x": 77.5199436100114,
+          "y": 390.23975957003444,
+          "w": 275.2797920400528,
+          "h": 12.599989800002929
+        },
+        {
+          "name": "img_p352_7",
+          "x": 103.67991949001969,
+          "y": 353.27976479004434,
+          "w": 22.319983260004193,
+          "h": 14.63998902000275
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q95",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 354,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q95",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p353_6",
+          "x": 77.5199436100114,
+          "y": 351.83979387002273,
+          "w": 275.2797920400528,
+          "h": 18.479985390004032
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q96",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 355,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q96",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p354_6",
+          "x": 103.55989869003403,
+          "y": 754.559303940224,
+          "w": 74.87992212003111,
+          "h": 10.559990190003214
+        },
+        {
+          "name": "img_p354_7",
+          "x": 103.55989869003403,
+          "y": 738.5992974002406,
+          "w": 74.87992212003111,
+          "h": 10.559990190003214
+        },
+        {
+          "name": "img_p354_8",
+          "x": 103.55989869003403,
+          "y": 722.6392916102564,
+          "w": 74.87992212003111,
+          "h": 10.559990190003214
+        },
+        {
+          "name": "img_p354_10",
+          "x": 105.11989488003685,
+          "y": 706.6793465702114,
+          "w": 74.87992212003111,
+          "h": 10.559990190003214
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q97",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 355,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q97",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p354_1",
+          "x": 77.51996324000267,
+          "y": 543.4797690100135,
+          "w": 275.279860860018,
+          "h": 52.55997522000254
+        },
+        {
+          "name": "g_d1_img_p354_2",
+          "x": 105.11994794000515,
+          "y": 524.9997977500026,
+          "w": 22.439989530001032,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p354_3",
+          "x": 103.67994566000657,
+          "y": 506.51979574000705,
+          "w": 21.71998839000174,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p354_4",
+          "x": 103.67994566000657,
+          "y": 487.91979904000885,
+          "w": 21.71998839000174,
+          "h": 14.759992620000926
+        },
+        {
+          "name": "img_p354_5",
+          "x": 103.67994566000657,
+          "y": 469.439827779998,
+          "w": 21.71998839000174,
+          "h": 14.639992680000917
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q99",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 356,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q99",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p355_2",
+          "x": 103.67997332999991,
+          "y": 765.719841069992,
+          "w": 153.83995779000094,
+          "h": 16.559995110000187
+        },
+        {
+          "name": "img_p355_3",
+          "x": 105.11997596999915,
+          "y": 747.8398402899932,
+          "w": 194.15995520999905,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p355_4",
+          "x": 103.67997332999991,
+          "y": 729.9598402599943,
+          "w": 112.31997192,
+          "h": 14.039995740000188
+        },
+        {
+          "name": "img_p355_5",
+          "x": 103.67997332999991,
+          "y": 709.5598821099852,
+          "w": 169.79996054999924,
+          "h": 16.559995110000187
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S9-Q100",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 356,
+      "relatedQuestionId": "PYQ-PDF063-S9-STAT-Q100",
+      "imageObjectsCount": 2,
+      "imageBoxes": [
+        {
+          "name": "img_p355_8",
+          "x": 105.11994944000509,
+          "y": 553.9197675400128,
+          "w": 35.15998242000221,
+          "h": 14.639992680000917
+        },
+        {
+          "name": "img_p355_9",
+          "x": 103.6799471600065,
+          "y": 535.3198015899992,
+          "w": 28.07998596000176,
+          "h": 14.759992620000926
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q5",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 358,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q5",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p357_2",
+          "x": 103.67991949001969,
+          "y": 360.5997670500395,
+          "w": 114.23991957001752,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p357_3",
+          "x": 103.67991949001969,
+          "y": 340.1997883500311,
+          "w": 107.87991609002252,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p357_4",
+          "x": 103.67991949001969,
+          "y": 319.79977965004525,
+          "w": 125.1599098800207,
+          "h": 16.559986830003673
+        },
+        {
+          "name": "img_p357_5",
+          "x": 105.1199214100177,
+          "y": 299.2798055400335,
+          "w": 114.3599149800209,
+          "h": 16.679987490003132
+        },
+        {
+          "name": "img_p357_25",
+          "x": 77.39992110002797,
+          "y": 380.8796248701373,
+          "w": 64.79993820002133,
+          "h": 28.31996943001288
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q6",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 359,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q6",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p358_1",
+          "x": 103.67997182999997,
+          "y": 742.0798949799802,
+          "w": 29.399994149999625,
+          "h": 33.11999097000019
+        },
+        {
+          "name": "img_p358_2",
+          "x": 103.67997182999997,
+          "y": 704.9998869999845,
+          "w": 29.399994149999625,
+          "h": 33.23999318999963
+        },
+        {
+          "name": "img_p358_3",
+          "x": 105.1199744699992,
+          "y": 667.3199039199826,
+          "w": 29.399994149999625,
+          "h": 33.83999154
+        },
+        {
+          "name": "img_p358_4",
+          "x": 103.67997182999997,
+          "y": 629.6398593399962,
+          "w": 29.9999925,
+          "h": 33.83999154
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q10",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 360,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q10",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p359_1",
+          "x": 77.51996324000267,
+          "y": 523.1997506500264,
+          "w": 275.279860860018,
+          "h": 73.55996847000198
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q13",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 361,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q13",
+      "imageObjectsCount": 5,
+      "imageBoxes": [
+        {
+          "name": "img_p360_1",
+          "x": 103.67994566000657,
+          "y": 573.5997484500176,
+          "w": 60.599971950002676,
+          "h": 15.959992770000625
+        },
+        {
+          "name": "img_p360_2",
+          "x": 105.11994794000515,
+          "y": 553.79977110001,
+          "w": 61.31996934000385,
+          "h": 15.959992770000625
+        },
+        {
+          "name": "img_p360_3",
+          "x": 103.67994566000657,
+          "y": 533.9997930000029,
+          "w": 60.599971950002676,
+          "h": 15.959992770000625
+        },
+        {
+          "name": "img_p360_4",
+          "x": 103.67994566000657,
+          "y": 514.1998148999955,
+          "w": 61.31996934000385,
+          "h": 15.959992770000625
+        },
+        {
+          "name": "img_p360_7",
+          "x": 77.39992110002797,
+          "y": 593.1594393401889,
+          "w": 164.39982960006773,
+          "h": 12.479986770005436
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q14",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 361,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q14",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p360_5",
+          "x": 77.5199436100114,
+          "y": 388.6797609900326,
+          "w": 275.2797920400528,
+          "h": 16.559986830003673
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q15",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 362,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q15",
+      "imageObjectsCount": 4,
+      "imageBoxes": [
+        {
+          "name": "img_p361_1",
+          "x": 103.67997182999997,
+          "y": 764.9998704999845,
+          "w": 93.23997444000057,
+          "h": 20.399996399999626
+        },
+        {
+          "name": "img_p361_2",
+          "x": 103.67997182999997,
+          "y": 741.3598614099883,
+          "w": 98.87997228000076,
+          "h": 19.79999430000019
+        },
+        {
+          "name": "img_p361_3",
+          "x": 105.1199744699992,
+          "y": 717.1198772199858,
+          "w": 95.75997830999944,
+          "h": 20.399996399999626
+        },
+        {
+          "name": "img_p361_4",
+          "x": 103.67997182999997,
+          "y": 694.0798439799955,
+          "w": 98.87997228000076,
+          "h": 19.199995949999813
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q20",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 363,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q20",
+      "imageObjectsCount": 1,
+      "imageBoxes": [
+        {
+          "name": "img_p362_3",
+          "x": 77.39992110002797,
+          "y": 353.1596813400986,
+          "w": 276.23971401011346,
+          "h": 23.75997474001042
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q23",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 364,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q23",
+      "imageObjectsCount": 6,
+      "imageBoxes": [
+        {
+          "name": "img_p363_1",
+          "x": 77.5199436100114,
+          "y": 367.67977849002847,
+          "w": 275.2797920400528,
+          "h": 25.559982330003677
+        },
+        {
+          "name": "img_p363_3",
+          "x": 105.11989488003685,
+          "y": 353.3996713501083,
+          "w": 53.75994474002168,
+          "h": 10.559990190003214
+        },
+        {
+          "name": "img_p363_5",
+          "x": 105.11989488003685,
+          "y": 332.51971773007494,
+          "w": 53.75994474002168,
+          "h": 20.879978370008587
+        },
+        {
+          "name": "img_p363_6",
+          "x": 103.55989869003403,
+          "y": 301.19977230003985,
+          "w": 53.75994474002168,
+          "h": 27.59997090001186
+        },
+        {
+          "name": "img_p363_7",
+          "x": 103.55989869003403,
+          "y": 266.03980371003047,
+          "w": 53.75994474002168,
+          "h": 31.439967060013302
+        },
+        {
+          "name": "img_p363_8",
+          "x": 103.55989869003403,
+          "y": 234.8398079100457,
+          "w": 53.75994474002168,
+          "h": 27.59997090001186
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF063-S10-Q30",
+      "contentType": "embedded_question_or_diagram_image",
+      "sourcePdf": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageNumber": 367,
+      "relatedQuestionId": "PYQ-PDF063-S10-MODU-Q30",
+      "imageObjectsCount": 6,
+      "imageBoxes": [
+        {
+          "name": "img_p366_1",
+          "x": 103.67997182999997,
+          "y": 748.4398761399838,
+          "w": 24.23999394,
+          "h": 23.63999334000019
+        },
+        {
+          "name": "img_p366_2",
+          "x": 105.1199744699992,
+          "y": 717.1198764699857,
+          "w": 24.959993010000186,
+          "h": 27.47999238000019
+        },
+        {
+          "name": "img_p366_3",
+          "x": 103.67997182999997,
+          "y": 683.9998899999844,
+          "w": 21.719993820000187,
+          "h": 29.399994149999625
+        },
+        {
+          "name": "img_p366_4",
+          "x": 103.67997182999997,
+          "y": 653.2798654299925,
+          "w": 26.759993310000002,
+          "h": 26.879992530000187
+        },
+        {
+          "name": "img_p366_6",
+          "x": 91.9199035800364,
+          "y": 776.159257840257,
+          "w": 52.559948940018224,
+          "h": 23.75997474001042
+        },
+        {
+          "name": "img_p366_7",
+          "x": 164.99983200006236,
+          "y": 776.159257840257,
+          "w": 80.63991861003102,
+          "h": 23.75997474001042
+        }
+      ],
+      "extractionMethod": "pdfjs_operator_list_bbox",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

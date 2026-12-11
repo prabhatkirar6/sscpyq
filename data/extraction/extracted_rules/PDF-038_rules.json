@@ -1,0 +1,163 @@
+{
+  "fileId": "PDF-038",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+  "totalItems": 13,
+  "items": [
+    {
+      "contentId": "RULE-PDF038-P001-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 1,
+      "extractedContent": "mi, Concept: ee ee Tp",
+      "ocrConfidence": 67.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P002-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 2,
+      "extractedContent": "Mia Concept: टू ४ 7",
+      "ocrConfidence": 64.33,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P003-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 3,
+      "extractedContent": "Bei, Concept: ——— लकी जल ललकलमककटलज थ 2",
+      "ocrConfidence": 64.42,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P005-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 5,
+      "extractedContent": "Pig Concept: —)",
+      "ocrConfidence": 63.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P005-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 5,
+      "extractedContent": "4 (QS + RT >/ = 5RO* (_ theorem )",
+      "ocrConfidence": 63.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P006-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 6,
+      "extractedContent": "ie, Concept: \"©.",
+      "ocrConfidence": 61.11,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P009-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 9,
+      "extractedContent": "Pe \"6 6 = (89 mid point theorem)",
+      "ocrConfidence": 65.54,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P009-008",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 9,
+      "extractedContent": "Py, Concept: = he",
+      "ocrConfidence": 65.54,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P009-009",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 9,
+      "extractedContent": "| Se 4E British flag theorem +7 P is any print inside rectangje ABCD BS",
+      "ocrConfidence": 65.54,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P010-010",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 10,
+      "extractedContent": "a Op lex i 4 SoT4 »७8? Sf Shoe + (theorem)",
+      "ocrConfidence": 63.94,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P012-011",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 12,
+      "extractedContent": "ai | Ley a = [574 a2 2x ISK 24 x cabo - (sine Rule)",
+      "ocrConfidence": 63.18,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P012-012",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 12,
+      "extractedContent": "P a x area BSPx x) % iG ud point theorem) se",
+      "ocrConfidence": 63.18,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF038-P012-013",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageNumber": 12,
+      "extractedContent": "mi, Concept: तब छः",
+      "ocrConfidence": 63.18,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

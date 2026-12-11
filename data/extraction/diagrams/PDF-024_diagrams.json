@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-024",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF024-P017",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+      "pageNumber": 17,
+      "extractedContent": "2 is the time taken by Mohan to cover one round of a circular park of diameter 420 m, if hig wal k at A Ape d\n6 (9 kn/h?/aRe मोहन 9 किमी की चाल से चलता है, तो उसे 420 wher व्यास वाले एक वृत्ताकार पार्क का इक eee Se eee ee ee\n(a) 8.8 minutes (b) 4.4 m",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

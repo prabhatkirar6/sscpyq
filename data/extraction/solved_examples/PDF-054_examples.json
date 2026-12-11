@@ -1,0 +1,43 @@
+{
+  "fileId": "PDF-054",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "EX-PDF054-P002-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "pageNumber": 2,
+      "extractedContent": "५. ६83० fen es Jae a छ ना tore ar",
+      "ocrConfidence": 46.91,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF054-P006-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "pageNumber": 6,
+      "extractedContent": "३. ४ ७) bass -५ < max = 6-5 = [iT] Max—5 = Max ogee ct |",
+      "ocrConfidence": 51.93,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF054-P010-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "pageNumber": 10,
+      "extractedContent": "३. सीढ़ी के आधार से दीवार के शीर्ष का sera कोण ase है, सीढ़ी की लंबाई (मीटर यें) क्या है? . aad",
+      "ocrConfidence": 66.8,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

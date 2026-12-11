@@ -1,0 +1,55 @@
+{
+  "fileId": "PDF-018",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "RULE-PDF018-P002-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "pageNumber": 2,
+      "extractedContent": "times? Assume the same rate of simple interest in each case.",
+      "ocrConfidence": 76.61,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF018-P014-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "pageNumber": 14,
+      "extractedContent": "received equal interest in all the three cases. The amount invested at 5% was:/t व्यक्ति ने कुल ₹57,500 को 4%, 5%",
+      "ocrConfidence": 76.87,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF018-P015-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "pageNumber": 15,
+      "extractedContent": "Concept | VOCAB ड़ j |",
+      "ocrConfidence": 73.3,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF018-P017-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "pageNumber": 17,
+      "extractedContent": "$ 328] years earlier than the second one and the amount received in each case was %36,900. Each sum wa",
+      "ocrConfidence": 77.92,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

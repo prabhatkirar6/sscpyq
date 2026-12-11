@@ -1,0 +1,91 @@
+{
+  "fileId": "PDF-044",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+  "totalItems": 7,
+  "items": [
+    {
+      "contentId": "EX-PDF044-P001-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 1,
+      "extractedContent": "82. 0]",
+      "ocrConfidence": 57.89,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF044-P003-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 3,
+      "extractedContent": "53७. _ 30:",
+      "ocrConfidence": 68.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF044-P004-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 4,
+      "extractedContent": "5. 22 : oe हे 20 Mensuration snag",
+      "ocrConfidence": 64.95,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF044-P009-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 9,
+      "extractedContent": "Ex = a(tetbhthe) 9 ee 2(F0+ tht f)",
+      "ocrConfidence": 65.69,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF044-P010-005",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 10,
+      "extractedContent": "2. aa Concept: >",
+      "ocrConfidence": 64.36,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF044-P010-006",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 10,
+      "extractedContent": "2. Aees='S.",
+      "ocrConfidence": 64.36,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF044-P012-007",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 12,
+      "extractedContent": "q 3 A rectangular block of length 20 em, breadth 45cm and height 3.0 em is cut up into exact number of equal cubes. दूं हू",
+      "ocrConfidence": 67.58,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

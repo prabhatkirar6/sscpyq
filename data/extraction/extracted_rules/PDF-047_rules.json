@@ -1,0 +1,103 @@
+{
+  "fileId": "PDF-047",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+  "totalItems": 8,
+  "items": [
+    {
+      "contentId": "RULE-PDF047-P003-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 3,
+      "extractedContent": "; A Concept: Fi = 2 i",
+      "ocrConfidence": 42.8,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P004-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 4,
+      "extractedContent": "© a संख्याओं के बीच का अंतर 43 और उनका गुणनफल 50 है। उनके वर्गों का योग ज्ञात कीजिए। of,",
+      "ocrConfidence": 54.01,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P004-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 4,
+      "extractedContent": "fa) और उनके वर्गों का योग 528 है। दोनों संख्याओं के गुणनफल का वर्गमूल ज्ञात क product of both",
+      "ocrConfidence": 54.01,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P004-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 4,
+      "extractedContent": "io 8७ (9) 2/5 ‘ के गुणनफल का वर्गमूल ज्ञात कौजिए",
+      "ocrConfidence": 54.01,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P006-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 6,
+      "extractedContent": "गुण ar (a+ b) (a—b) (a?- ab + 97) (a? + ७० + ४७7] निम्नलिखित में से किसके बराबर है? जे",
+      "ocrConfidence": 58.36,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P009-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 9,
+      "extractedContent": "a s *9y= 5 और lasx+ 729y = 20 है तो x और y का गुणफल होगा?",
+      "ocrConfidence": 55.08,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P010-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 10,
+      "extractedContent": "g= 5 और 25x°+ 729y' = 20 है तो « और y का गुणफल होगा q :",
+      "ocrConfidence": 55.02,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF047-P012-008",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageNumber": 12,
+      "extractedContent": "8 3 संख्याओं का योग 59 हैं और उनका गुणनफल 50 है। उनके वर्गों का योग ज्ञात कौजिए।",
+      "ocrConfidence": 48.56,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

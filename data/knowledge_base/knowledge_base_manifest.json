@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-11T08:23:34.426Z",
+  "phase": "Phase 3 - Mathematics Concept Classification & Structured Knowledge Hierarchy",
+  "hierarchyTotals": {
+    "chapters": 33,
+    "topics": 52,
+    "subtopics": 67,
+    "concepts": 71
+  },
+  "mappedContentCounts": {
+    "notes": 959,
+    "formulas": 195,
+    "rules": 142,
+    "tricks": 71,
+    "examples": 71,
+    "pyqs": 3282,
+    "tables": 38,
+    "diagrams": 779,
+    "totalMappedItems": 26828
+  },
+  "unclassifiedItemsCount": 2930,
+  "unclassifiedBreakdown": {
+    "class_note_page": 5,
+    "formula": 2496,
+    "example": 167,
+    "rule": 53,
+    "promo_or_frontmatter": 1,
+    "diagram": 1,
+    "pyq_question": 170,
+    "practice_question": 6,
+    "diagram_reference": 31
+  },
+  "pyqSourceBreakdown": {
+    "PDF-058": 366,
+    "PDF-059": 900,
+    "PDF-060": 465,
+    "PDF-061": 467,
+    "PDF-062": 762,
+    "PDF-063": 322
+  },
+  "duplicateCandidateGroupsCount": 126,
+  "verificationStatusBreakdown": {
+    "VERIFICATION_REQUIRED": 28538,
+    "VERIFIED_TEXT": 1220
+  },
+  "phase2VerificationQueueItemsTracked": 3276,
+  "phase2ManifestReference": "data/extraction/extraction_manifest.json"
+}

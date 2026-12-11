@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-032",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-621-623.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "EX-PDF032-P001-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-621-623.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-621-623.pdf",
+      "pageNumber": 1,
+      "extractedContent": "29. The bar chart given shows the discount percentage १600 7 = = 600 |",
+      "ocrConfidence": 69.57,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "generatedAt": "2026-12-11T08:23:34.426Z",
+  "totalChapters": 33,
+  "chapters": [
+    {
+      "chapterId": "CH-01",
+      "nameEn": "Number System",
+      "nameHi": "संख्या पद्धति",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-01-01",
+        "TOP-01-02",
+        "TOP-01-03"
+      ],
+      "counts": {
+        "notes": 73,
+        "formulas": 767,
+        "rules": 97,
+        "tricks": 6,
+        "examples": 258,
+        "pyqs": 420,
+        "tables": 0,
+        "diagrams": 21
+      },
+      "name": "Number System",
+      "conceptCount": 10
+    },
+    {
+      "chapterId": "CH-02",
+      "nameEn": "LCM and HCF",
+      "nameHi": "लघुत्तम एवं महत्तम समापवर्तक",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-02-01",
+        "TOP-02-02",
+        "TOP-02-03"
+      ],
+      "counts": {
+        "notes": 26,
+        "formulas": 365,
+        "rules": 37,
+        "tricks": 8,
+        "examples": 100,
+        "pyqs": 66,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "name": "LCM and HCF",
+      "conceptCount": 5
+    },
+    {
+      "chapterId": "CH-03",
+      "nameEn": "Calculation and Simplification",
+      "nameHi": "गणना और सरलीकरण",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-03-01"
+      ],
+      "counts": {
+        "notes": 34,
+        "formulas": 393,
+        "rules": 25,
+        "tricks": 0,
+        "examples": 92,
+        "pyqs": 425,
+        "tables": 0,
+        "diagrams": 8
+      },
+      "name": "Calculation and Simplification",
+      "conceptCount": 6
+    },
+    {
+      "chapterId": "CH-04",
+      "nameEn": "Surds and Indices",
+      "nameHi": "घातांक एवं करणी",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-04-01",
+        "TOP-04-02"
+      ],
+      "counts": {
+        "notes": 32,
+        "formulas": 349,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 79,
+        "pyqs": 44,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "name": "Surds and Indices",
+      "conceptCount": 6
+    },
+    {
+      "chapterId": "CH-05",
+      "nameEn": "Percentage",
+      "nameHi": "प्रतिशत",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-05-01",
+        "TOP-05-02"
+      ],
+      "counts": {
+        "notes": 46,
+        "formulas": 580,
+        "rules": 6,
+        "tricks": 4,
+        "examples": 144,
+        "pyqs": 447,
+        "tables": 0,
+        "diagrams": 56
+      },
+      "name": "Percentage",
+      "conceptCount": 8
+    },
+    {
+      "chapterId": "CH-06",
+      "nameEn": "Ratio and Proportion",
+      "nameHi": "अनुपात और समानुपात",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-06-01",
+        "TOP-06-02"
+      ],
+      "counts": {
+        "notes": 32,
+        "formulas": 407,
+        "rules": 10,
+        "tricks": 0,
+        "examples": 101,
+        "pyqs": 338,
+        "tables": 0,
+        "diagrams": 6
+      },
+      "name": "Ratio and Proportion",
+      "conceptCount": 4
+    },
+    {
+      "chapterId": "CH-07",
+      "nameEn": "Partnership",
+      "nameHi": "साझेदारी",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-07-01"
+      ],
+      "counts": {
+        "notes": 9,
+        "formulas": 92,
+        "rules": 1,
+        "tricks": 0,
+        "examples": 23,
+        "pyqs": 116,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "name": "Partnership",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-08",
+      "nameEn": "Average",
+      "nameHi": "औसत",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-08-01"
+      ],
+      "counts": {
+        "notes": 24,
+        "formulas": 308,
+        "rules": 8,
+        "tricks": 2,
+        "examples": 82,
+        "pyqs": 407,
+        "tables": 1,
+        "diagrams": 17
+      },
+      "name": "Average",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-09",
+      "nameEn": "Ages",
+      "nameHi": "आयु",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-09-01"
+      ],
+      "counts": {
+        "notes": 8,
+        "formulas": 64,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 21,
+        "pyqs": 59,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "name": "Ages",
+      "conceptCount": 1
+    },
+    {
+      "chapterId": "CH-10",
+      "nameEn": "Profit and Loss",
+      "nameHi": "लाभ और हानि",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-10-01"
+      ],
+      "counts": {
+        "notes": 38,
+        "formulas": 457,
+        "rules": 4,
+        "tricks": 0,
+        "examples": 132,
+        "pyqs": 397,
+        "tables": 0,
+        "diagrams": 15
+      },
+      "name": "Profit and Loss",
+      "conceptCount": 4
+    },
+    {
+      "chapterId": "CH-11",
+      "nameEn": "Discount",
+      "nameHi": "छूट / बट्टा",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-11-01"
+      ],
+      "counts": {
+        "notes": 37,
+        "formulas": 483,
+        "rules": 3,
+        "tricks": 0,
+        "examples": 124,
+        "pyqs": 537,
+        "tables": 0,
+        "diagrams": 9
+      },
+      "name": "Discount",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-12",
+      "nameEn": "Mixture and Alligation",
+      "nameHi": "मिश्रण और पृथक्करण",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-12-01",
+        "TOP-12-02"
+      ],
+      "counts": {
+        "notes": 36,
+        "formulas": 339,
+        "rules": 21,
+        "tricks": 0,
+        "examples": 99,
+        "pyqs": 183,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "name": "Mixture and Alligation",
+      "conceptCount": 3
+    },
+    {
+      "chapterId": "CH-13",
+      "nameEn": "Simple Interest",
+      "nameHi": "साधारण ब्याज",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-13-01"
+      ],
+      "counts": {
+        "notes": 26,
+        "formulas": 299,
+        "rules": 4,
+        "tricks": 0,
+        "examples": 88,
+        "pyqs": 283,
+        "tables": 0,
+        "diagrams": 8
+      },
+      "name": "Simple Interest",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-14",
+      "nameEn": "Compound Interest",
+      "nameHi": "चक्रवृद्धि ब्याज",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-14-01"
+      ],
+      "counts": {
+        "notes": 39,
+        "formulas": 472,
+        "rules": 1,
+        "tricks": 1,
+        "examples": 136,
+        "pyqs": 190,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "name": "Compound Interest",
+      "conceptCount": 3
+    },
+    {
+      "chapterId": "CH-15",
+      "nameEn": "Installments",
+      "nameHi": "किश्त",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-15-01"
+      ],
+      "counts": {
+        "notes": 5,
+        "formulas": 56,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 11,
+        "pyqs": 29,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "name": "Installments",
+      "conceptCount": 1
+    },
+    {
+      "chapterId": "CH-16",
+      "nameEn": "Time and Work",
+      "nameHi": "समय और कार्य",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-16-01"
+      ],
+      "counts": {
+        "notes": 47,
+        "formulas": 553,
+        "rules": 4,
+        "tricks": 1,
+        "examples": 139,
+        "pyqs": 428,
+        "tables": 0,
+        "diagrams": 2
+      },
+      "name": "Time and Work",
+      "conceptCount": 4
+    },
+    {
+      "chapterId": "CH-17",
+      "nameEn": "Pipes and Cisterns",
+      "nameHi": "नल और टंकी",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-17-01"
+      ],
+      "counts": {
+        "notes": 17,
+        "formulas": 317,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 50,
+        "pyqs": 71,
+        "tables": 0,
+        "diagrams": 51
+      },
+      "name": "Pipes and Cisterns",
+      "conceptCount": 3
+    },
+    {
+      "chapterId": "CH-18",
+      "nameEn": "Time, Speed and Distance",
+      "nameHi": "समय, चाल और दूरी",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-18-01"
+      ],
+      "counts": {
+        "notes": 53,
+        "formulas": 730,
+        "rules": 8,
+        "tricks": 0,
+        "examples": 146,
+        "pyqs": 301,
+        "tables": 0,
+        "diagrams": 12
+      },
+      "name": "Time, Speed and Distance",
+      "conceptCount": 4
+    },
+    {
+      "chapterId": "CH-19",
+      "nameEn": "Trains",
+      "nameHi": "रेलगाड़ी",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-19-01"
+      ],
+      "counts": {
+        "notes": 12,
+        "formulas": 188,
+        "rules": 1,
+        "tricks": 1,
+        "examples": 35,
+        "pyqs": 44,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "name": "Trains",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-20",
+      "nameEn": "Boats and Streams",
+      "nameHi": "नाव तथा धारा",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-20-01"
+      ],
+      "counts": {
+        "notes": 13,
+        "formulas": 156,
+        "rules": 2,
+        "tricks": 0,
+        "examples": 38,
+        "pyqs": 60,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "name": "Boats and Streams",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-21",
+      "nameEn": "Races and Circular Track",
+      "nameHi": "दौड़ एवं वृत्ताकार पथ",
+      "domain": "Arithmetic",
+      "topicIds": [
+        "TOP-21-01"
+      ],
+      "counts": {
+        "notes": 6,
+        "formulas": 66,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 13,
+        "pyqs": 79,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "name": "Races and Circular Track",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-22",
+      "nameEn": "Geometry",
+      "nameHi": "ज्यामिति",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-22-01",
+        "TOP-22-02",
+        "TOP-22-03",
+        "TOP-22-04"
+      ],
+      "counts": {
+        "notes": 101,
+        "formulas": 3470,
+        "rules": 104,
+        "tricks": 1,
+        "examples": 35,
+        "pyqs": 1067,
+        "tables": 0,
+        "diagrams": 149
+      },
+      "name": "Geometry",
+      "conceptCount": 10
+    },
+    {
+      "chapterId": "CH-23",
+      "nameEn": "Coordinate Geometry",
+      "nameHi": "निर्देशांक ज्यामिति",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-23-01",
+        "TOP-23-02"
+      ],
+      "counts": {
+        "notes": 15,
+        "formulas": 455,
+        "rules": 4,
+        "tricks": 0,
+        "examples": 4,
+        "pyqs": 62,
+        "tables": 1,
+        "diagrams": 17
+      },
+      "name": "Coordinate Geometry",
+      "conceptCount": 5
+    },
+    {
+      "chapterId": "CH-24",
+      "nameEn": "2D Mensuration",
+      "nameHi": "2D क्षेत्रमिति",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-24-01"
+      ],
+      "counts": {
+        "notes": 28,
+        "formulas": 1164,
+        "rules": 20,
+        "tricks": 0,
+        "examples": 12,
+        "pyqs": 512,
+        "tables": 0,
+        "diagrams": 37
+      },
+      "name": "2D Mensuration",
+      "conceptCount": 5
+    },
+    {
+      "chapterId": "CH-25",
+      "nameEn": "3D Mensuration",
+      "nameHi": "3D क्षेत्रमिति",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-25-01",
+        "TOP-25-02"
+      ],
+      "counts": {
+        "notes": 35,
+        "formulas": 1386,
+        "rules": 7,
+        "tricks": 0,
+        "examples": 10,
+        "pyqs": 617,
+        "tables": 0,
+        "diagrams": 35
+      },
+      "name": "3D Mensuration",
+      "conceptCount": 5
+    },
+    {
+      "chapterId": "CH-26",
+      "nameEn": "Algebra",
+      "nameHi": "बीजगणित",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-26-01",
+        "TOP-26-02",
+        "TOP-26-03"
+      ],
+      "counts": {
+        "notes": 53,
+        "formulas": 1771,
+        "rules": 30,
+        "tricks": 0,
+        "examples": 12,
+        "pyqs": 721,
+        "tables": 0,
+        "diagrams": 10
+      },
+      "name": "Algebra",
+      "conceptCount": 6
+    },
+    {
+      "chapterId": "CH-27",
+      "nameEn": "Quadratic Equations",
+      "nameHi": "द्विघात समीकरण",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-27-01"
+      ],
+      "counts": {
+        "notes": 6,
+        "formulas": 227,
+        "rules": 9,
+        "tricks": 0,
+        "examples": 1,
+        "pyqs": 5,
+        "tables": 0,
+        "diagrams": 0
+      },
+      "name": "Quadratic Equations",
+      "conceptCount": 3
+    },
+    {
+      "chapterId": "CH-28",
+      "nameEn": "Trigonometry",
+      "nameHi": "त्रिकोणमिति",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-28-01",
+        "TOP-28-02",
+        "TOP-28-03"
+      ],
+      "counts": {
+        "notes": 44,
+        "formulas": 2080,
+        "rules": 23,
+        "tricks": 0,
+        "examples": 21,
+        "pyqs": 904,
+        "tables": 0,
+        "diagrams": 87
+      },
+      "name": "Trigonometry",
+      "conceptCount": 7
+    },
+    {
+      "chapterId": "CH-29",
+      "nameEn": "Height and Distance",
+      "nameHi": "ऊँचाई और दूरी",
+      "domain": "Advance Mathematics",
+      "topicIds": [
+        "TOP-29-01"
+      ],
+      "counts": {
+        "notes": 11,
+        "formulas": 237,
+        "rules": 3,
+        "tricks": 2,
+        "examples": 7,
+        "pyqs": 74,
+        "tables": 0,
+        "diagrams": 10
+      },
+      "name": "Height and Distance",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-30",
+      "nameEn": "Permutation and Combination",
+      "nameHi": "क्रमचय एवं संचय",
+      "domain": "Statistics, Probability & DI",
+      "topicIds": [
+        "TOP-30-01"
+      ],
+      "counts": {
+        "notes": 9,
+        "formulas": 197,
+        "rules": 6,
+        "tricks": 4,
+        "examples": 1,
+        "pyqs": 0,
+        "tables": 0,
+        "diagrams": 4
+      },
+      "name": "Permutation and Combination",
+      "conceptCount": 2
+    },
+    {
+      "chapterId": "CH-31",
+      "nameEn": "Probability",
+      "nameHi": "प्रायिकता",
+      "domain": "Statistics, Probability & DI",
+      "topicIds": [
+        "TOP-31-01"
+      ],
+      "counts": {
+        "notes": 12,
+        "formulas": 368,
+        "rules": 7,
+        "tricks": 0,
+        "examples": 4,
+        "pyqs": 14,
+        "tables": 0,
+        "diagrams": 1
+      },
+      "name": "Probability",
+      "conceptCount": 4
+    },
+    {
+      "chapterId": "CH-32",
+      "nameEn": "Statistics",
+      "nameHi": "सांख्यिकी",
+      "domain": "Statistics, Probability & DI",
+      "topicIds": [
+        "TOP-32-01",
+        "TOP-32-02",
+        "TOP-32-03"
+      ],
+      "counts": {
+        "notes": 10,
+        "formulas": 244,
+        "rules": 4,
+        "tricks": 4,
+        "examples": 5,
+        "pyqs": 36,
+        "tables": 0,
+        "diagrams": 75
+      },
+      "name": "Statistics",
+      "conceptCount": 5
+    },
+    {
+      "chapterId": "CH-33",
+      "nameEn": "Data Interpretation",
+      "nameHi": "आँकड़ा विश्लेषण",
+      "domain": "Statistics, Probability & DI",
+      "topicIds": [
+        "TOP-33-01"
+      ],
+      "counts": {
+        "notes": 22,
+        "formulas": 194,
+        "rules": 0,
+        "tricks": 0,
+        "examples": 26,
+        "pyqs": 995,
+        "tables": 36,
+        "diagrams": 137
+      },
+      "name": "Data Interpretation",
+      "conceptCount": 2
+    }
+  ]
+}

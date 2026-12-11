@@ -1,0 +1,151 @@
+{
+  "fileId": "PDF-050",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+  "totalItems": 12,
+  "items": [
+    {
+      "contentId": "RULE-PDF050-P001-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 1,
+      "extractedContent": "aI Concept: & z है. |!",
+      "ocrConfidence": 49.49,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P003-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 3,
+      "extractedContent": "Bi, Concept: : i ‘",
+      "ocrConfidence": 49.32,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P006-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 6,
+      "extractedContent": "me Concept: at og",
+      "ocrConfidence": 53.38,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P007-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 7,
+      "extractedContent": "cased + 4 (9+१+७5) = ३४ = [व] 2",
+      "ocrConfidence": 48.93,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P007-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 7,
+      "extractedContent": "gf | Concept: z ste",
+      "ocrConfidence": 48.93,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P008-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 8,
+      "extractedContent": "> Fact me the given algebraic expression. > दिए. गए बीजोय व्यंजक का गुणनखंड कौजिए। é",
+      "ocrConfidence": 52.24,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P009-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 9,
+      "extractedContent": "लिल्तलिखित में से कौन सा 3५.0 + 2V2y\" -I8xy + 6४6. का गुणनखंड है? |",
+      "ocrConfidence": 52.67,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P011-008",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 11,
+      "extractedContent": "sic a3+p 43> sabe caseI atbtc=0",
+      "ocrConfidence": 49.98,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P011-009",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 11,
+      "extractedContent": "Concept: %",
+      "ocrConfidence": 49.98,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P014-010",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 14,
+      "extractedContent": "Pe concept me",
+      "ocrConfidence": 50.29,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P014-011",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 14,
+      "extractedContent": ": are } Dar a number जिनकी गुणा 46 We",
+      "ocrConfidence": 50.29,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF050-P014-012",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageNumber": 14,
+      "extractedContent": "a nos Pett गुणा 2 व att -क Ce ie",
+      "ocrConfidence": 50.29,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

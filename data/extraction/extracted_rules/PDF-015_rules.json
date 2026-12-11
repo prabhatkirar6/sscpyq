@@ -1,0 +1,55 @@
+{
+  "fileId": "PDF-015",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "RULE-PDF015-P004-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "pageNumber": 4,
+      "extractedContent": "9. Acompany offers four types of successive discounts: Which offer is best for the company?",
+      "ocrConfidence": 78.39,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF015-P019-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "pageNumber": 19,
+      "extractedContent": "दो मिश्रधातुओं में, एल्युमीनियम से जिंक का अनुपात 5: 6 और 3 : 5/है। यदि पहली मिश्रधातु का 242 किग्रा और दूसरी मिश्रधातु का 44 किग्रा fey",
+      "ocrConfidence": 73.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF015-P019-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "pageNumber": 19,
+      "extractedContent": "जाता है, तो नई मिश्रधातु में एल्युमीनियम और जिंक का अनुपात-होगा॥",
+      "ocrConfidence": 73.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF015-P019-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "pageNumber": 19,
+      "extractedContent": "मिश्रधातु X में 70% तांवा और 30% जस्ता है। मिश्रधातु ४ में 40% तांबा, 25% जस्ता और 35% एल्युमीनियम है। मिश्रधातु १ और ४ को Lae",
+      "ocrConfidence": 73.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "fileId": "PDF-002",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+  "totalItems": 6,
+  "items": [
+    {
+      "contentId": "RULE-PDF002-P012-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageNumber": 12,
+      "extractedContent": "335, 608 और 853 के गुणनफल को 3 से विभाजित करने पर प्राप्त शेषफल क्‍या होगा?",
+      "ocrConfidence": 59.27,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF002-P014-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageNumber": 14,
+      "extractedContent": "[° [Feunalis Theorem) Wt P= prime numbee 2",
+      "ocrConfidence": 50.19,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF002-P015-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageNumber": 15,
+      "extractedContent": "| [Wilson's _ {son's theorem | Ut P= ont prime no: BS |",
+      "ocrConfidence": 56.07,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF002-P016-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageNumber": 16,
+      "extractedContent": "| | +ve /-ve index theorem eek) 2s ame k” Le",
+      "ocrConfidence": 54.2,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF002-P019-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageNumber": 19,
+      "extractedContent": "=. theorem Ut = any natural ‘aumber BS i",
+      "ocrConfidence": 61.7,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF002-P020-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageNumber": 20,
+      "extractedContent": "35. Find the remainder: (Euler’s Remainder Theorem) / शेषफल ज्ञात करें: (यूलर का शेषफल प्रमेय)",
+      "ocrConfidence": 53.91,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

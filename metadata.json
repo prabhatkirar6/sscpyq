@@ -1,0 +1,8 @@
+{
+  "name": "ssc math pyq ",
+  "description": "SSC CGL & SSC CHSL Mathematics PYQ practice, CBT mock tests, chapter-wise Hindi concepts & genuine short tricks, and pure-Hindi AI Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

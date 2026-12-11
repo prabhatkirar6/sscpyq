@@ -1,0 +1,51 @@
+{
+  "fileId": "PDF-057",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "DIAG-PDF057-P001",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 1,
+      "extractedContent": "TA\nues: हि\nStatistics ४ hich takes the ten values न\n2 What is the range of the distribution of a variable which ti :\nFronts दस घानों वाले एक चर के वितरण का परास क्‍या होगा? Spain ,\n47,48, 27, 33, 24, 24, 34, 24, 37, 52. ? _—— इन ब् &)) | 7\n(a) 23 (0)",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF057-P003",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 3,
+      "extractedContent": "| ae हु; . t\ni Statistics ६ ऋण चल हैं! M\n| St what is the median of the data given below? » नौचे दिए गए डेटा का | ५०-४० | !\nJ\n|| 0-20 [40-60 | a\nFrequency Se AN ET 7 | है\nFrequency\n(०) 44575 (७ 50.084 (०0 48-०७ (७) कशा5\nMe’ Class intesval Brequency ६",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF057-P004",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 4,
+      "extractedContent": "Figs Fest i\nwe [9 990: ie Pte\n| 5920\n| Statistics >\n®\ni = be संख्याओं का औसत होता है। ५\n! Mean is the average of all the numbers in given data. > yal) दिए गए आँकड़ों में सभी संख्याओं का oe\n| esas é by adding the numbers and dividing by the aoe by the",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF057-P006",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 6,
+      "extractedContent": "_ ms COR\nf टाइल of 3, +, 4, b, 2.0 is & and median is 5 and a < 6, then what are the values of a and b respectively? ?\n4 mean of 3, 4, a,b, Ze\n| pa यदि 5, 4, 0,6, 20 का माध्य 6 और माध्यिका 5 है और 4 cbt, तो 4 और 6 के om क्रमशः क्‍या है? fA\nhy (०२० (७",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

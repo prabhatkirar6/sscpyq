@@ -1,0 +1,62 @@
+{
+  "fileId": "PDF-053",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+  "totalItems": 5,
+  "items": [
+    {
+      "contentId": "DIAG-PDF053-P001",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "pageNumber": 1,
+      "extractedContent": "‘Me\nTrigonometry Sheet-2\n(sin0 + secOY + (cos0+cosec 8)\" 0° <0< 90° =?\nहदें. 0,००७\nb) 2 (७- (०) I\n(a0 0) a. 3 Lee 2 2\nays’ के (sinystsecus) + (sys + ५४८८5) yf Ley १) कक 8)\nees, put an ee (e (4 Bf\nt + See ५५. pec 5\" C+ axe)?\nes a a a रु Iz xJz\non 2\nsr",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF053-P003",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "pageNumber": 3,
+      "extractedContent": "P< “f\nTrigonometry Sheet-3 . oy\n(_sinA_,l-cosA\\ , ०००४ a} >\nWF | imcosA sin ) iveeex\n3 (9) .\nwa) 3 w 5 (2 @)\na sina, = +A\n९ (! +UsA + os) = Catec’a-I SInA_ =\nGe Se ee ee\nee u sinf [+ cosec A\n०५\nSty LOAF IA eats 9 _2. < ८७९०७ >\nups sina SMA\n3B. Consid",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF053-P004",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "pageNumber": 4,
+      "extractedContent": "Trigonometry Sheet-3 मे | पु\n2\nsine)? ena 9 (ag ऑटो (SR)\n‘cA-tan\n( sec jae a toe mes 7\nu 2 ae q\nvs * fen) > (508) gy (osm tin\n.\nat's ata |-sintq C-sina)Litsina) l+sing ]\nver ae\n< १५98, Evaluate the following expression in terms of trigonometric ratio",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF053-P012",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "pageNumber": 12,
+      "extractedContent": "foe\n'\nés tana tan? + tan°B tan? + tan? tan’a + 2tan’a ria alt = l,sin’a + ang i aay\n(a)0 (b) कस कप\nPut Y=0\" tanY=o ८४ tan’xtan’p =i के a tang = 4\n“+B= Jo:\npr + sinta+ sinta = [2 { If XB ०७ comple mentary then\nbit at! jee® Sin + Sintg =\na ७» Brat us é",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF053-P013",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "pageNumber": 13,
+      "extractedContent": "— \"I is fe €\nTrigonometry Sheet-4 के |\nBH. a(tand + cotd) = I, sind + ००७0 = b and 0< 0< 90, then nee rss a oe b?\naltand + ००0) = I, sin + ००४0 = b और 0< 8 < 90 है, तो # और ७ के बीच संबंध क्‍या हि\n(a) b? = 2(a + ) (b) b? = 2(a-) (० 2a = b?- पं (9) 2a",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

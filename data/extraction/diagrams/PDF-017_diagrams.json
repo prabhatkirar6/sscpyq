@@ -1,0 +1,29 @@
+{
+  "fileId": "PDF-017",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "DIAG-PDF017-P012",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 12,
+      "extractedContent": "The average height of girls in a group is 54 cm and the average height of boys in the group is 3cm more than\nthe average height of all the boys and girls in the group. If the number of girls is 25% less than the number of\nboys, then what is the avera",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF017-P013",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 13,
+      "extractedContent": "\\4. Length and breadth of a rectangle 66.5 cm and 39.9 cm respectively . If the length of rectangle is increased by 49\nand the breadth of the rectangle is decreased by 23%, then percentage change in the perimeter of the rectangle\nwill ७८:/एक आयत की ल",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

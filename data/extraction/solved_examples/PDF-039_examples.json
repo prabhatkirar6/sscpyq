@@ -1,0 +1,103 @@
+{
+  "fileId": "PDF-039",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+  "totalItems": 8,
+  "items": [
+    {
+      "contentId": "EX-PDF039-P002-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 2,
+      "extractedContent": "3. The diagonals of a trapezium divide each other proportionally. > समलंब के विकर्ण एक दूसरे को समानुपातिक विभाजित करते",
+      "ocrConfidence": 66.42,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P002-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 2,
+      "extractedContent": "2. 9 TT में गिछ7० = 20",
+      "ocrConfidence": 66.42,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P003-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 3,
+      "extractedContent": "44. ABCD is a trapezium, where AB is parallel to DC. if AB = 4 cm, BC = 5 cm, CD = 7 cm and DA=2 cm,",
+      "ocrConfidence": 65.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P004-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 4,
+      "extractedContent": "q 4 Geometry &2९६-३",
+      "ocrConfidence": 64.3,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P006-005",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 6,
+      "extractedContent": "५. जि",
+      "ocrConfidence": 59.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P008-006",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 8,
+      "extractedContent": "7. ८089 = $०+ 5 = UG ye",
+      "ocrConfidence": 62.09,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P010-007",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 10,
+      "extractedContent": "32. PRT is a tangent to a circle with center 0, at the point R on it. Diameter SQ of the circle is product to mect 6५",
+      "ocrConfidence": 65.19,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF039-P011-008",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageNumber": 11,
+      "extractedContent": "34. AD is the diameter of a circle with center 0, chord AB a “e base es है, जीवा ४8 और ८9 वृत्त के अंक कि ‘",
+      "ocrConfidence": 64.19,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "fileId": "PDF-010",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "RULE-PDF010-P017-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "pageNumber": 17,
+      "extractedContent": "हर [Componendo and dividendo Rule | श्र",
+      "ocrConfidence": 54.16,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF010-P019-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "pageNumber": 19,
+      "extractedContent": "sum of Squares of two numbers. 2 दो संख्याओं के AM, अँतर और गुणनफल का अनुपात 3:3:60 है, तो उन दो संख्याओं के वर्ग का योग aa कॉक",
+      "ocrConfidence": 61.99,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

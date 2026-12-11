@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-009",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "RULE-PDF009-P012-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageNumber": 12,
+      "extractedContent": "35. Ina factory there are three types of Machine (, M2 & M3 which produce 25%, 35% and 40% of the total products",
+      "ocrConfidence": 77.24,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

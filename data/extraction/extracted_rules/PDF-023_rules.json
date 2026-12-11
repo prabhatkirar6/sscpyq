@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-023",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-451-468.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "RULE-PDF023-P013-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-451-468.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-451-468.pdf",
+      "pageNumber": 13,
+      "extractedContent": "if 45 men can build a wall of 360 m length in 8 days, how many men will take 5 days to build a similar type of",
+      "ocrConfidence": 79.58,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

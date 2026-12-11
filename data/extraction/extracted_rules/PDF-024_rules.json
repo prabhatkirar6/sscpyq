@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-024",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "RULE-PDF024-P018-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+      "pageNumber": 18,
+      "extractedContent": "reach home. His speed in this case is what percent less than his) usual speed?/aifra से घर जाते समय गिरी की कार में",
+      "ocrConfidence": 78.0,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

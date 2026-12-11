@@ -1,0 +1,79 @@
+{
+  "fileId": "PDF-029",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+  "totalItems": 6,
+  "items": [
+    {
+      "contentId": "RULE-PDF029-P009-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 9,
+      "extractedContent": "ar ee || | 7 Concept King ‘",
+      "ocrConfidence": 71.82,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF029-P009-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 9,
+      "extractedContent": "Concept पु",
+      "ocrConfidence": 71.82,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF029-P012-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 12,
+      "extractedContent": "9 क्रमागत धनात्मक पूर्णाकों का औसत 63 है। सबसे/बड़े)और सबसे छोटे पूर्णाक का गुणनफल है",
+      "ocrConfidence": 69.33,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF029-P012-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 12,
+      "extractedContent": "product of P and 57/चार लगातार सम संख्याओं क्रमशः P,Q, R sik S (बढ़ते क्रम में) का औसत 5] है। P और S का गुणनफल क्या है?",
+      "ocrConfidence": 69.33,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF029-P015-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 15,
+      "extractedContent": "numbers is:/26 संख्याओं का औसत 95] है। यदि प्रत्येक संख्या को 0.2 से गुणा faba और 3.6 में जोड़ा जाए, तो संख्याओं के नए सेट का औसत है:",
+      "ocrConfidence": 71.91,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF029-P017-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 17,
+      "extractedContent": "8 50 तक की उन संख्याओं का औसत कया है जो 2 या 5 के गुणज हैं? (द्शमलब के एक स्थान तक सही)",
+      "ocrConfidence": 72.84,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "auditTimestamp": "2026-12-10T04:24:35.518Z",
+  "repositoryUrl": "https://github.com/prabhatkirar12-eng/pdf-library",
+  "branch": "main",
+  "gitTreeTruncated": false,
+  "repositorySizeKB": 640761,
+  "directoryStructure": {
+    "totalDirectoriesIncludingRoot": 2,
+    "totalSubfolders": 1,
+    "directories": [
+      "/",
+      "pdfs/"
+    ]
+  },
+  "fileCounts": {
+    "totalFilesInRepository": 64,
+    "totalPdfFilesInRepository": 63,
+    "totalNonPdfFilesInRepository": 1,
+    "totalPagesAcrossAllPdfs": 4365,
+    "totalPdfSizeBytes": 742621800,
+    "totalPdfSizeMB": 708.22
+  },
+  "completenessCrossCheck": {
+    "githubApiTreeBlobs": 64,
+    "gitCloneFileCount": 64,
+    "pdfsFoundInPdfsDirectory": 63,
+    "pdfsListedInIndexHtmlCatalog": 65,
+    "pdfsMissingFromRepoReferencedByIndexHtml": [
+      {
+        "title": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams.pdf",
+        "referencedPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams.pdf",
+        "category": "Arithmetic",
+        "explanation": "Unsplit master PDF referenced in index.html; only the split part PDFs are committed in pdfs/."
+      },
+      {
+        "title": "Gagan Sir Advance Maths 2026 Complete Classnotes By @yct publication.pdf",
+        "referencedPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication.pdf",
+        "category": "Advance Math",
+        "explanation": "Unsplit master PDF referenced in index.html; only the split part PDFs are committed in pdfs/."
+      }
+    ],
+    "pdfsInRepoMissingFromIndexHtml": []
+  },
+  "nonPdfFiles": [
+    {
+      "repoPath": "index.html",
+      "sizeBytes": 17066,
+      "purpose": "Static Hindi web catalog UI (\"गणित PDF लाइब्रेरी\") listing 65 PDF entries across Arithmetic, Advance Math, and PYQ categories.",
+      "educationalValue": "Provides title, file path, and preliminary category mapping for all 63 existing PDFs plus 2 unsplit missing references."
+    }
+  ]
+}

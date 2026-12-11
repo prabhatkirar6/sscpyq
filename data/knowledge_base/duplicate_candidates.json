@@ -1,0 +1,2657 @@
+{
+  "generatedAt": "2026-12-10T06:58:59.985805Z",
+  "totalDuplicateGroups": 126,
+  "countByCategory": {
+    "cross_file_canonical_shift_overlap": 125,
+    "near_identical_pyq_across_sources": 1
+  },
+  "groups": [
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q01",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.25,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q01",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 12,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q6",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 82,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q02",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.304,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q02",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 13,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q10",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 84,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q03",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.527,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q03",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 13,
+          "conceptId": "CON-10-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q4",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 81,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q04",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.525,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q04",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 13,
+          "conceptId": "CON-05-02-01-02"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q25",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 89,
+          "conceptId": "CON-05-02-01-02"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q05",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.4,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q05",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 14,
+          "conceptId": "CON-11-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q23",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 89,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q06",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.43,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q06",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 14,
+          "conceptId": "CON-13-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q20",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 87,
+          "conceptId": "CON-13-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q07",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.34,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q07",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 14,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q5",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 82,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q08",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.327,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q08",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 15,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q21",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 88,
+          "conceptId": "CON-05-02-01-02"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q09",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.333,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q09",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 15,
+          "conceptId": "CON-22-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q18",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 87,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q10",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.463,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q10",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 15,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q2",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 80,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q11",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.424,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q11",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 15,
+          "conceptId": "CON-21-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 88,
+          "conceptId": "CON-21-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q12",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.258,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q12",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 16,
+          "conceptId": "CON-26-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 87,
+          "conceptId": "CON-01-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q13",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.25,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q13",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 16,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q16",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 86,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q14",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.172,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q14",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 16,
+          "conceptId": "CON-25-02-02-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q9",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 83,
+          "conceptId": "CON-25-02-02-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q15",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.103,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q15",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 16,
+          "conceptId": "CON-03-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q15",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 86,
+          "conceptId": "CON-03-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q16",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.522,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q16",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 16,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q8",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 83,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q17",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.438,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q17",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 16,
+          "conceptId": "CON-01-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 87,
+          "conceptId": "CON-01-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q18",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.2,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q18",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 17,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q14",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 85,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q19",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.287,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q19",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 17,
+          "conceptId": "CON-22-04-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q12",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 85,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q20",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.269,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q20",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 17,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 80,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q21",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.087,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q21",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 18,
+          "conceptId": "CON-26-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q8",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 83,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q22",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.138,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q22",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 18,
+          "conceptId": "CON-06-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q20",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 87,
+          "conceptId": "CON-13-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q23",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.474,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q23",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 18,
+          "conceptId": "CON-08-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q7",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 83,
+          "conceptId": "CON-08-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q24",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.372,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q24",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 18,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q14",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 85,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP01-Q25",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.361,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP01-Q25",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 18,
+          "conceptId": "CON-16-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S4-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 84,
+          "conceptId": "CON-16-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q01",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.182,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q01",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 31,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q20",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 163,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q02",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.337,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q02",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 32,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q14",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 161,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q03",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.458,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q03",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 32,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q12",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 160,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q04",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.357,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q04",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 32,
+          "conceptId": "CON-11-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 156,
+          "conceptId": "CON-11-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q05",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.391,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q05",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 32,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 159,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q06",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.516,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q06",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 33,
+          "conceptId": "CON-10-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q4",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 157,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q07",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.203,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q07",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 33,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q25",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 165,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q08",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.38,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q08",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 33,
+          "conceptId": "CON-22-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q7",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 158,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q09",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.367,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q09",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 33,
+          "conceptId": "CON-24-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q18",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 162,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q10",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.444,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q10",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 34,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q6",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 157,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q11",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.41,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q11",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 34,
+          "conceptId": "CON-25-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q23",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 164,
+          "conceptId": "CON-25-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q12",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.437,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q12",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 34,
+          "conceptId": "CON-18-01-02-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q10",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 159,
+          "conceptId": "CON-18-01-02-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q13",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.316,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q13",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 34,
+          "conceptId": "CON-06-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q2",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 156,
+          "conceptId": "CON-32-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q14",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.375,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q14",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 34,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 164,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q15",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.35,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q15",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 35,
+          "conceptId": "CON-01-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q24",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 165,
+          "conceptId": "CON-01-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q16",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.411,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q16",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 35,
+          "conceptId": "CON-13-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q13",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 160,
+          "conceptId": "CON-13-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q17",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.3,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q17",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 35,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q8",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 158,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q18",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.323,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q18",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 35,
+          "conceptId": "CON-23-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q17",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 162,
+          "conceptId": "CON-01-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q19",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.121,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q19",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 36,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 159,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q20",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.174,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q20",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 36,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q9",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 159,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q21",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.25,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q21",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 36,
+          "conceptId": "CON-03-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q16",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 162,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q22",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.397,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q22",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 36,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q5",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 157,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q23",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.564,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q23",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 37,
+          "conceptId": "CON-08-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q15",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 161,
+          "conceptId": "CON-08-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q24",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.425,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q24",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 37,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 163,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP02-Q25",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (09/09/2024 Shift-III) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.31,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP02-Q25",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 37,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S6-QUAN-Q21",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 164,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q01",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.52,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q01",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 51,
+          "conceptId": "CON-13-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q9",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 459,
+          "conceptId": "CON-13-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q02",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.483,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q02",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 51,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q24",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 465,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q03",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.429,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q03",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 51,
+          "conceptId": "CON-18-01-02-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q20",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 463,
+          "conceptId": "CON-18-01-02-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q04",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.34,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q04",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 51,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q25",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 465,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q05",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.308,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q05",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 52,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 460,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q06",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.475,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q06",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 52,
+          "conceptId": "CON-22-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 456,
+          "conceptId": "CON-24-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q07",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.478,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q07",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 52,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q10",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 459,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q08",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.45,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q08",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 52,
+          "conceptId": "CON-25-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q2",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 456,
+          "conceptId": "CON-25-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q09",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.2,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q09",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 53,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 460,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q10",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.049,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q10",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 53,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q13",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 461,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q11",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.528,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q11",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 53,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q13",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 461,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q12",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.521,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q12",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 53,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q17",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 462,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q13",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.581,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q13",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 53,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q12",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 460,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q14",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.5,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q14",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 54,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q21",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 464,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q15",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.14,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q15",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 54,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q5",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 457,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q16",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.375,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q16",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 54,
+          "conceptId": "CON-08-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 463,
+          "conceptId": "CON-08-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q17",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.391,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q17",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 55,
+          "conceptId": "CON-10-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q18",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 463,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q18",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.276,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q18",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 55,
+          "conceptId": "CON-12-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q8",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 458,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q19",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.409,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q19",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 55,
+          "conceptId": "CON-01-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 464,
+          "conceptId": "CON-01-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q20",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.242,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q20",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 55,
+          "conceptId": "CON-26-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q7",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 458,
+          "conceptId": "CON-26-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q21",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.478,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q21",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 55,
+          "conceptId": "CON-22-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q6",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 458,
+          "conceptId": "CON-22-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q22",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.49,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q22",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 56,
+          "conceptId": "CON-06-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q4",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 457,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q23",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.385,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q23",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 56,
+          "conceptId": "CON-11-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q3",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 457,
+          "conceptId": "CON-11-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q24",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.108,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q24",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 56,
+          "conceptId": "CON-09-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q4",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 457,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP03-Q25",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (12/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.333,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP03-Q25",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 56,
+          "conceptId": "CON-22-04-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S14-QUAN-Q23",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 464,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q01",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.387,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q01",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 70,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q23",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 655,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q02",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.412,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q02",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 70,
+          "conceptId": "CON-01-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q2",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 647,
+          "conceptId": "CON-01-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q03",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.385,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q03",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 70,
+          "conceptId": "CON-22-04-02-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q15",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 652,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q04",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.242,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q04",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 70,
+          "conceptId": "CON-25-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q3",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 647,
+          "conceptId": "CON-01-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q05",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.475,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q05",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 71,
+          "conceptId": "CON-13-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q17",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 652,
+          "conceptId": "CON-13-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q06",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.048,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q06",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 71,
+          "conceptId": "CON-03-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q2",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 647,
+          "conceptId": "CON-01-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q07",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.343,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q07",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 71,
+          "conceptId": "CON-08-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q5",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 648,
+          "conceptId": "CON-08-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q08",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.115,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q08",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 71,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q20",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 654,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q09",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.205,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q09",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 71,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q13",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 651,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q10",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.523,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q10",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 72,
+          "conceptId": "CON-11-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q9",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 649,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q11",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.281,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q11",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 72,
+          "conceptId": "CON-08-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q16",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 652,
+          "conceptId": "CON-08-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q12",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.24,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q12",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 72,
+          "conceptId": "CON-06-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q20",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 654,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q13",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.319,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q13",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 72,
+          "conceptId": "CON-10-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q12",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 651,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q14",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.453,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q14",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 72,
+          "conceptId": "CON-06-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q14",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 651,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q15",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.391,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q15",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 73,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q18",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 653,
+          "conceptId": "CON-05-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q16",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.432,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q16",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 73,
+          "conceptId": "CON-10-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q8",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 649,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q17",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.36,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q17",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 73,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 650,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q18",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.333,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q18",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 73,
+          "conceptId": "CON-22-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 653,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q19",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.234,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q19",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 74,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q21",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 654,
+          "conceptId": "CON-28-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q20",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.338,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q20",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 74,
+          "conceptId": "CON-18-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 647,
+          "conceptId": "CON-18-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q21",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.412,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q21",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 74,
+          "conceptId": "CON-26-03-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q4",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 648,
+          "conceptId": "CON-26-03-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q22",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.333,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q22",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 74,
+          "conceptId": "CON-24-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q10",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 650,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q23",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.357,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q23",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 75,
+          "conceptId": "CON-22-04-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q7",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 649,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q24",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.451,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q24",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 75,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q25",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 655,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP04-Q25",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-I) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.355,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP04-Q25",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 75,
+          "conceptId": "CON-25-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S19-QUAN-Q6",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 648,
+          "conceptId": "CON-25-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q01",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.167,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q01",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 89,
+          "conceptId": "CON-06-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 692,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q02",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.121,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q02",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 89,
+          "conceptId": "CON-17-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q7",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 685,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q03",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.093,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q03",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 90,
+          "conceptId": "CON-21-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q8",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 686,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q04",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.109,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q04",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 90,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 683,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q05",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.163,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q05",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 90,
+          "conceptId": "CON-03-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 687,
+          "conceptId": "CON-25-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q06",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.127,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q06",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 90,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q5",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 685,
+          "conceptId": "CON-26-02-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q07",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.15,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q07",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 91,
+          "conceptId": "CON-28-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 687,
+          "conceptId": "CON-25-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q08",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.153,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q08",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 91,
+          "conceptId": "CON-11-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q21",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 691,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q09",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.111,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q09",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 91,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q17",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 690,
+          "conceptId": "CON-26-03-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q10",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.13,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q10",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 91,
+          "conceptId": "CON-01-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 690,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q11",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.106,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q11",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 91,
+          "conceptId": "CON-22-04-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 683,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q12",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.113,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q12",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 92,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q24",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 693,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q13",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.103,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q13",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 92,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 690,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q14",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.157,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q14",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 92,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 692,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q15",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.107,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q15",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 93,
+          "conceptId": "CON-08-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 692,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q16",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.14,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q16",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 93,
+          "conceptId": "CON-06-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q15",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 689,
+          "conceptId": "CON-08-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q17",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.131,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q17",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 93,
+          "conceptId": "CON-13-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q14",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 688,
+          "conceptId": "CON-13-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q18",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.13,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q18",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 94,
+          "conceptId": "CON-22-02-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q24",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 693,
+          "conceptId": "CON-22-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q19",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.083,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q19",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 94,
+          "conceptId": "CON-25-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q1",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 683,
+          "conceptId": "CON-22-04-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q20",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.149,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q20",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 94,
+          "conceptId": "CON-01-02-02-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q21",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 691,
+          "conceptId": "CON-06-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q21",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.4,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q21",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 94,
+          "conceptId": "CON-03-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q10",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 687,
+          "conceptId": "CON-17-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q22",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.16,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q22",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 94,
+          "conceptId": "CON-05-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q22",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 692,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q23",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.179,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q23",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 95,
+          "conceptId": "CON-33-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q16",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 689,
+          "conceptId": "CON-33-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q24",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.141,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q24",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 95,
+          "conceptId": "CON-10-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 690,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-SHF-PYQ-PDF058-SP05-Q25",
+      "category": "cross_file_canonical_shift_overlap",
+      "status": "REVIEW_REQUIRED_PRESERVE_BOTH",
+      "reason": "PDF-058 Solved Paper (17/09/2024 Shift-II) covers the same official SSC CGL 2024 Tier-I shift as PDF-062; PDF-058 includes OCR solutions while PDF-062 holds official TCS answer key.",
+      "similarityScore": 0.108,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF058-SP05-Q25",
+          "sourcePdfId": "PDF-058",
+          "pageNumber": 95,
+          "conceptId": "CON-12-01-01-01"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S20-QUAN-Q19",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 690,
+          "conceptId": "CON-10-01-01-01"
+        }
+      ]
+    },
+    {
+      "duplicateGroupId": "DUP-PYQ-0126",
+      "category": "near_identical_pyq_across_sources",
+      "status": "REVIEW_REQUIRED_DO_NOT_AUTO_MERGE",
+      "similarityScore": 0.8,
+      "records": [
+        {
+          "pyqId": "PYQ-PDF059-CH01-Q015",
+          "sourcePdfId": "PDF-059",
+          "pageNumber": 483,
+          "exam": "SSC CHSL 2024",
+          "snippet": "निम्नलिखित में से कौन-सी संख्या 22 से विभाज्य है?"
+        },
+        {
+          "pyqId": "PYQ-PDF062-S27-QUAN-Q11",
+          "sourcePdfId": "PDF-062",
+          "pageNumber": 952,
+          "exam": "SSC CGL 2024 2024",
+          "snippet": "निम्नलिखित में से कौन सी संख्या 8 से विभाज्य नहीं है?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-008",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF008-P020",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageNumber": 20,
+      "extractedContent": "SU. ‘The price of sugar has decreased by 5%. By what pereemape can a person increase the consumption so that ther\nno change in the expenditure? /ar की कीमत में 5% की कमी हुई। कोई व्यक्त कितने प्रतिशत उपभोग बढ़ा सकता है ताकि व्यय में कोई of, +\n300 300",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

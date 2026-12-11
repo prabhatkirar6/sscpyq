@@ -1,0 +1,43 @@
+{
+  "fileId": "PDF-009",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "TRICK-PDF009-P007-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageNumber": 7,
+      "extractedContent": "Percentage Break Method A 8 AB BS",
+      "ocrConfidence": 75.81,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF009-P010-002",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageNumber": 10,
+      "extractedContent": "Deviation Method :+ Ss",
+      "ocrConfidence": 49.54,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF009-P014-003",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageNumber": 14,
+      "extractedContent": "Ratio Method. anihat : Final",
+      "ocrConfidence": 59.79,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sourcePdf": "pyq part 2.pdf",
+  "fileId": "PDF-061",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "TBL-PDF061-P01-Q63",
+      "contentType": "table_or_chart_reference",
+      "sourcePdf": "pyq part 2.pdf",
+      "repoPath": "pdfs/pyq part 2.pdf",
+      "pageNumber": 12,
+      "relatedQuestionId": "PYQ-PDF061-P01-Q63",
+      "extractedContent": "समीकरण 2x + 5y = 10 का ग्राफ दकस सबंिु से होकर गुिरता है?",
+      "extractionMethod": "pdftotext_raw",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

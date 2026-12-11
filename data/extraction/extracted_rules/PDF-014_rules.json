@@ -1,0 +1,43 @@
+{
+  "fileId": "PDF-014",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "RULE-PDF014-P001-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "pageNumber": 1,
+      "extractedContent": "Concept VOCAB | ie |",
+      "ocrConfidence": 73.41,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF014-P018-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "pageNumber": 18,
+      "extractedContent": "87. Satish buys two articles type A at 72800 and type\\B at %8400. He sold type A article at x% profit and mark up",
+      "ocrConfidence": 70.07,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF014-P018-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "pageNumber": 18,
+      "extractedContent": "type 8 article 2x% above the cost price and gave x% discount at the time of the sale. By this Satish earn overal,",
+      "ocrConfidence": 70.07,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

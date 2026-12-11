@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-021",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-412-431.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF021-P005",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-412-431.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-412-431.pdf",
+      "pageNumber": 5,
+      "extractedContent": ": a_paf\nInstaliment\n3. Asumof %6,550 is borrowed at !0% p.a. compound interest and paid back in 3 equal annual installments Whar\nis the amount of each installment?/%6,550 कौ राशि 0% वार्षिक चक्रवृद्धि ब्याज की दर पर उधार ot जाती है और 3 समान वार्षिक\n",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

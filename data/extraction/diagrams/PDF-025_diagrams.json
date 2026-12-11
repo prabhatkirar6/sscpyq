@@ -1,0 +1,29 @@
+{
+  "fileId": "PDF-025",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "DIAG-PDF025-P004",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+      "pageNumber": 4,
+      "extractedContent": "A bus can travel 20% faster than a scooter. Both start from point P at the same time, and reach point ९. 60 km\naway from point P, at the same time, On the way however, the bus lost about 0 minutes while stopping at bus\nstations, while the scooter did",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF025-P012",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+      "pageNumber": 12,
+      "extractedContent": "Arvind travels from town A to town B, and Surbhi from town B to town A, both starting at the same time along\nthe same route. After meeting each other, Arvind takes 6 hours to reach town B while Surbhi takes 24 hours to\nreach town A. If Arvind travell",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

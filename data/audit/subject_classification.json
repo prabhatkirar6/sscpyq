@@ -1,0 +1,1039 @@
+{
+  "auditTimestamp": "2026-12-10T04:24:35.520Z",
+  "summary": {
+    "totalPdfs": 63,
+    "exclusiveMathematicsPdfs": 57,
+    "exclusiveMathematicsPages": 943,
+    "mixedSubjectPdfsWithMathematics": 6,
+    "mixedSubjectTotalPages": 3422,
+    "nonMathematicsOnlyPdfs": 0
+  },
+  "groups": {
+    "arithmeticClassNotes": {
+      "count": 32,
+      "totalPages": 623,
+      "subject": "Mathematics (Arithmetic)",
+      "documentType": "Class notes / formula & concept notes with solved examples",
+      "fileIds": [
+        "PDF-001",
+        "PDF-002",
+        "PDF-003",
+        "PDF-004",
+        "PDF-005",
+        "PDF-006",
+        "PDF-007",
+        "PDF-008",
+        "PDF-009",
+        "PDF-010",
+        "PDF-011",
+        "PDF-012",
+        "PDF-013",
+        "PDF-014",
+        "PDF-015",
+        "PDF-016",
+        "PDF-017",
+        "PDF-018",
+        "PDF-019",
+        "PDF-020",
+        "PDF-021",
+        "PDF-022",
+        "PDF-023",
+        "PDF-024",
+        "PDF-025",
+        "PDF-026",
+        "PDF-027",
+        "PDF-028",
+        "PDF-029",
+        "PDF-030",
+        "PDF-031",
+        "PDF-032"
+      ]
+    },
+    "advanceMathsClassNotes": {
+      "count": 25,
+      "totalPages": 320,
+      "subject": "Mathematics (Advance Maths - Gagan Pratap Sir, YCT Publication 2026)",
+      "documentType": "Class notes / theorems / short tricks / solved examples",
+      "fileIds": [
+        "PDF-033",
+        "PDF-034",
+        "PDF-035",
+        "PDF-036",
+        "PDF-037",
+        "PDF-038",
+        "PDF-039",
+        "PDF-040",
+        "PDF-041",
+        "PDF-042",
+        "PDF-043",
+        "PDF-044",
+        "PDF-045",
+        "PDF-046",
+        "PDF-047",
+        "PDF-048",
+        "PDF-049",
+        "PDF-050",
+        "PDF-051",
+        "PDF-052",
+        "PDF-053",
+        "PDF-054",
+        "PDF-055",
+        "PDF-056",
+        "PDF-057"
+      ]
+    },
+    "mixedSubjectExamsAndMcqBooks": {
+      "count": 6,
+      "totalPages": 3422,
+      "details": {
+        "SSC CGL 2025 TIER I SOLVED PAPERS  PRACTICE BOOK.pdf": {
+          "totalPages": 264,
+          "structureSummary": "YCT practice book containing 12 solved SSC CGL Tier-I papers (5 from 2024, 7 from 2023) on pages 3-208, plus 3 practice sets with solutions on pages 209-264.",
+          "mathematicsLocatable": true,
+          "boundaryMechanism": "Each solved paper has 4 sections of 25 questions (Reasoning -> General Awareness -> Quantitative Aptitude -> English Comprehension). Reasoning and English headings appear in text; Quantitative Aptitude starts immediately after GA Q25 and ends before \"English Comprehension\" heading. In Practice Sets (p.209-264), Quant is numbered Q51-Q75.",
+          "estimatedMathPageCount": "~75-80 pages across the 15 sets (approx. 5 pages per paper/set for Q+Solutions).",
+          "nonMathSubjectsOutsideScope": [
+            "General Intelligence and Reasoning",
+            "General Awareness",
+            "English Comprehension"
+          ]
+        },
+        "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf": {
+          "totalPages": 686,
+          "structureSummary": "Pinnacle SSC CHSL Chapter-wise 3600 TCS MCQ Hindi Medium book (pages 1-130, 470-686) with 339 non-CHSL General Studies/Science pages spliced into pages 131-469.",
+          "mathematicsLocatable": true,
+          "boundaryMechanism": "Exact contiguous page boundary verified: Mathematics (Quantitative Aptitude, 22 chapters from Number System to Coordinate Geometry) spans PDF pages 481-609 (129 pages).",
+          "exactMathPageRange": {
+            "startPage": 481,
+            "endPage": 609,
+            "mathPages": 129
+          },
+          "nonMathSubjectsOutsideScope": [
+            "Reasoning (p.5-130)",
+            "Spliced Pinnacle Ancient History / SSC GD Polity / Geography / Economics / Physics / Chemistry / Biology (p.131-469)",
+            "CHSL Current Affairs (p.470-480)",
+            "CHSL English (p.610-686)"
+          ]
+        },
+        "pyq part 1.pdf": {
+          "totalPages": 470,
+          "structureSummary": "21 SSC CGL Tier-I Similar Papers (12 Sep 2025 S1 to 18 Sep 2025 S3), 100 questions per paper.",
+          "mathematicsLocatable": true,
+          "boundaryMechanism": "Question-number boundaries per paper: Q51 to Q75 (25 Quantitative Aptitude questions per shift = 525 math questions).",
+          "nonMathSubjectsOutsideScope": [
+            "Reasoning (Q1-Q25)",
+            "General Awareness (Q26-Q50)",
+            "English Comprehension (Q76-Q100)"
+          ]
+        },
+        "pyq part 2.pdf": {
+          "totalPages": 437,
+          "structureSummary": "21 SSC CGL Tier-I Similar Papers (19 Sep 2025 S1 to 25 Sep 2025 S3), 100 questions per paper.",
+          "mathematicsLocatable": true,
+          "boundaryMechanism": "Question-number boundaries per paper: Q51 to Q75 (25 Quantitative Aptitude questions per shift = 525 math questions).",
+          "nonMathSubjectsOutsideScope": [
+            "Reasoning (Q1-Q25)",
+            "General Awareness (Q26-Q50)",
+            "English Comprehension (Q76-Q100)"
+          ]
+        },
+        "pyq part 3.pdf": {
+          "totalPages": 1153,
+          "structureSummary": "3 SSC CGL Tier-I Similar Papers (26 Sep 2025 S1-S3, p.1-61) + 29 official SSC CGL 2024 Tier-I response sheets (09/09/2024 S1 to 24/09/2024 S2, p.62-1153).",
+          "mathematicsLocatable": true,
+          "boundaryMechanism": "In the 3 Similar Papers (p.1-61): Q51-Q75. In all 29 official CGL 2024 Tier-I papers (p.62-1153): explicit section header \"Section : Quantitative Aptitude\" up to \"Section : English Comprehension\" (~9-10 pages per shift = ~270 math pages).",
+          "nonMathSubjectsOutsideScope": [
+            "General Intelligence and Reasoning",
+            "General Awareness",
+            "English Comprehension"
+          ]
+        },
+        "pyq part 4.pdf": {
+          "totalPages": 412,
+          "structureSummary": "7 official SSC CGL 2024 Tier-I response sheets (24/09/2024 S3 to 26/09/2024 S3, p.1-264) + 3 official SSC CGL 2024 Tier-II papers (18/01/2025 Paper I, 19/01/2025 Paper II Statistics, 20/01/2025 Paper I, p.265-412).",
+          "mathematicsLocatable": true,
+          "boundaryMechanism": "Explicit section headers: \"Section : Quantitative Aptitude\" in all 7 Tier-I papers (p.20-29, 58-66, 94-102, 132-141, 170-178, 207-216, 245-254), \"Section : Module I Mathematical Abilities\" in both Tier-II Paper I shifts (p.265-274, 357-366), and \"Section : Statistics\" in Tier-II Paper II (p.323-356).",
+          "nonMathSubjectsOutsideScope": [
+            "General Intelligence and Reasoning",
+            "General Awareness",
+            "English Comprehension",
+            "Module I Computer Knowledge Module"
+          ]
+        }
+      }
+    }
+  },
+  "entries": [
+    {
+      "fileId": "PDF-001",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-001-021.pdf",
+      "pageCount": 21,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-002",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-022-045.pdf",
+      "pageCount": 24,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-003",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-046-068.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-046-068.pdf",
+      "pageCount": 23,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-004",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageCount": 21,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-005",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-090-111.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-090-111.pdf",
+      "pageCount": 22,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-006",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-112-135.pdf",
+      "pageCount": 24,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-007",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-136-160.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-136-160.pdf",
+      "pageCount": 25,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-008",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-161-182.pdf",
+      "pageCount": 22,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-009",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-010",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "pageCount": 20,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-011",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-012",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-241-259.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-241-259.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-013",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-014",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-279-297.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-015",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-298-316.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-016",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-317-335.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-317-335.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-017",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-018",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-355-373.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-019",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-374-392.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-374-392.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-020",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-393-411.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-393-411.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-021",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-412-431.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-412-431.pdf",
+      "pageCount": 20,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-022",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-432-450.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-432-450.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-023",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-451-468.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-451-468.pdf",
+      "pageCount": 18,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-024",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-469-487.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-025",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-488-506.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-026",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-027",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-526-544.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-028",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-029",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageCount": 20,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-030",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "pageCount": 19,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-031",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-603-620.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-603-620.pdf",
+      "pageCount": 18,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-032",
+      "filename": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-621-623.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-621-623.pdf",
+      "pageCount": 3,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Arithmetic)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-033",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+      "pageCount": 11,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-034",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-012-022.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-012-022.pdf",
+      "pageCount": 11,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-035",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-023-034.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-023-034.pdf",
+      "pageCount": 12,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-036",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-035-045.pdf",
+      "pageCount": 11,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-037",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-046-058.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-046-058.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-038",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-059-072.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-039",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-073-084.pdf",
+      "pageCount": 12,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-040",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-085-097.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-085-097.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-041",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-098-112.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-098-112.pdf",
+      "pageCount": 15,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-042",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-113-126.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-113-126.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-043",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-127-139.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-127-139.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-044",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-045",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-153-164.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-153-164.pdf",
+      "pageCount": 12,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-046",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-165-177.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-165-177.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-047",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-178-190.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-048",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-191-204.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-191-204.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-049",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-205-218.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-205-218.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-050",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-219-232.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-051",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-052",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-246-259.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-246-259.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-053",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-260-273.pdf",
+      "pageCount": 14,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-054",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-274-286.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-055",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-056",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageCount": 13,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-057",
+      "filename": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageCount": 8,
+      "mathematicsRelevance": "exclusive",
+      "subjectsPresent": [
+        "Mathematics (Advance Maths)"
+      ],
+      "outsideScopeSubjects": [],
+      "mixedSubjectBoundaryDetails": null
+    },
+    {
+      "fileId": "PDF-058",
+      "filename": "SSC CGL 2025 TIER I SOLVED PAPERS  PRACTICE BOOK.pdf",
+      "repoPath": "pdfs/SSC CGL 2025 TIER I SOLVED PAPERS  PRACTICE BOOK.pdf",
+      "pageCount": 264,
+      "mathematicsRelevance": "partial_mixed_subject",
+      "subjectsPresent": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "Quantitative Aptitude",
+        "English Comprehension"
+      ],
+      "outsideScopeSubjects": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "English Comprehension"
+      ],
+      "mixedSubjectBoundaryDetails": {
+        "totalPages": 264,
+        "structureSummary": "YCT practice book containing 12 solved SSC CGL Tier-I papers (5 from 2024, 7 from 2023) on pages 3-208, plus 3 practice sets with solutions on pages 209-264.",
+        "mathematicsLocatable": true,
+        "boundaryMechanism": "Each solved paper has 4 sections of 25 questions (Reasoning -> General Awareness -> Quantitative Aptitude -> English Comprehension). Reasoning and English headings appear in text; Quantitative Aptitude starts immediately after GA Q25 and ends before \"English Comprehension\" heading. In Practice Sets (p.209-264), Quant is numbered Q51-Q75.",
+        "estimatedMathPageCount": "~75-80 pages across the 15 sets (approx. 5 pages per paper/set for Q+Solutions).",
+        "nonMathSubjectsOutsideScope": [
+          "General Intelligence and Reasoning",
+          "General Awareness",
+          "English Comprehension"
+        ]
+      }
+    },
+    {
+      "fileId": "PDF-059",
+      "filename": "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "repoPath": "pdfs/SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "pageCount": 686,
+      "mathematicsRelevance": "partial_mixed_subject",
+      "subjectsPresent": [
+        "Reasoning",
+        "General Studies (incl. spliced SSC GD & Pinnacle GK/Science)",
+        "Quantitative Aptitude (Mathematics)",
+        "English"
+      ],
+      "outsideScopeSubjects": [
+        "Reasoning",
+        "General Studies",
+        "Spliced SSC GD / Pinnacle History / Geography / Economics / Physics / Chemistry / Biology",
+        "English"
+      ],
+      "mixedSubjectBoundaryDetails": {
+        "totalPages": 686,
+        "structureSummary": "Pinnacle SSC CHSL Chapter-wise 3600 TCS MCQ Hindi Medium book (pages 1-130, 470-686) with 339 non-CHSL General Studies/Science pages spliced into pages 131-469.",
+        "mathematicsLocatable": true,
+        "boundaryMechanism": "Exact contiguous page boundary verified: Mathematics (Quantitative Aptitude, 22 chapters from Number System to Coordinate Geometry) spans PDF pages 481-609 (129 pages).",
+        "exactMathPageRange": {
+          "startPage": 481,
+          "endPage": 609,
+          "mathPages": 129
+        },
+        "nonMathSubjectsOutsideScope": [
+          "Reasoning (p.5-130)",
+          "Spliced Pinnacle Ancient History / SSC GD Polity / Geography / Economics / Physics / Chemistry / Biology (p.131-469)",
+          "CHSL Current Affairs (p.470-480)",
+          "CHSL English (p.610-686)"
+        ]
+      }
+    },
+    {
+      "fileId": "PDF-060",
+      "filename": "pyq part 1.pdf",
+      "repoPath": "pdfs/pyq part 1.pdf",
+      "pageCount": 470,
+      "mathematicsRelevance": "partial_mixed_subject",
+      "subjectsPresent": [
+        "General Intelligence and Reasoning (Q1-Q25)",
+        "General Awareness (Q26-Q50)",
+        "Quantitative Aptitude (Q51-Q75)",
+        "English Comprehension (Q76-Q100)"
+      ],
+      "outsideScopeSubjects": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "English Comprehension"
+      ],
+      "mixedSubjectBoundaryDetails": {
+        "totalPages": 470,
+        "structureSummary": "21 SSC CGL Tier-I Similar Papers (12 Sep 2025 S1 to 18 Sep 2025 S3), 100 questions per paper.",
+        "mathematicsLocatable": true,
+        "boundaryMechanism": "Question-number boundaries per paper: Q51 to Q75 (25 Quantitative Aptitude questions per shift = 525 math questions).",
+        "nonMathSubjectsOutsideScope": [
+          "Reasoning (Q1-Q25)",
+          "General Awareness (Q26-Q50)",
+          "English Comprehension (Q76-Q100)"
+        ]
+      }
+    },
+    {
+      "fileId": "PDF-061",
+      "filename": "pyq part 2.pdf",
+      "repoPath": "pdfs/pyq part 2.pdf",
+      "pageCount": 437,
+      "mathematicsRelevance": "partial_mixed_subject",
+      "subjectsPresent": [
+        "General Intelligence and Reasoning (Q1-Q25)",
+        "General Awareness (Q26-Q50)",
+        "Quantitative Aptitude (Q51-Q75)",
+        "English Comprehension (Q76-Q100)"
+      ],
+      "outsideScopeSubjects": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "English Comprehension"
+      ],
+      "mixedSubjectBoundaryDetails": {
+        "totalPages": 437,
+        "structureSummary": "21 SSC CGL Tier-I Similar Papers (19 Sep 2025 S1 to 25 Sep 2025 S3), 100 questions per paper.",
+        "mathematicsLocatable": true,
+        "boundaryMechanism": "Question-number boundaries per paper: Q51 to Q75 (25 Quantitative Aptitude questions per shift = 525 math questions).",
+        "nonMathSubjectsOutsideScope": [
+          "Reasoning (Q1-Q25)",
+          "General Awareness (Q26-Q50)",
+          "English Comprehension (Q76-Q100)"
+        ]
+      }
+    },
+    {
+      "fileId": "PDF-062",
+      "filename": "pyq part 3.pdf",
+      "repoPath": "pdfs/pyq part 3.pdf",
+      "pageCount": 1153,
+      "mathematicsRelevance": "partial_mixed_subject",
+      "subjectsPresent": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "Quantitative Aptitude",
+        "English Comprehension"
+      ],
+      "outsideScopeSubjects": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "English Comprehension"
+      ],
+      "mixedSubjectBoundaryDetails": {
+        "totalPages": 1153,
+        "structureSummary": "3 SSC CGL Tier-I Similar Papers (26 Sep 2025 S1-S3, p.1-61) + 29 official SSC CGL 2024 Tier-I response sheets (09/09/2024 S1 to 24/09/2024 S2, p.62-1153).",
+        "mathematicsLocatable": true,
+        "boundaryMechanism": "In the 3 Similar Papers (p.1-61): Q51-Q75. In all 29 official CGL 2024 Tier-I papers (p.62-1153): explicit section header \"Section : Quantitative Aptitude\" up to \"Section : English Comprehension\" (~9-10 pages per shift = ~270 math pages).",
+        "nonMathSubjectsOutsideScope": [
+          "General Intelligence and Reasoning",
+          "General Awareness",
+          "English Comprehension"
+        ]
+      }
+    },
+    {
+      "fileId": "PDF-063",
+      "filename": "pyq part 4.pdf",
+      "repoPath": "pdfs/pyq part 4.pdf",
+      "pageCount": 412,
+      "mathematicsRelevance": "partial_mixed_subject",
+      "subjectsPresent": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "Quantitative Aptitude (Tier I)",
+        "English Comprehension",
+        "Module I Mathematical Abilities (Tier II)",
+        "Statistics (Tier II Paper II)",
+        "Computer Knowledge Module (Tier II)"
+      ],
+      "outsideScopeSubjects": [
+        "General Intelligence and Reasoning",
+        "General Awareness",
+        "English Comprehension",
+        "Computer Knowledge Module"
+      ],
+      "mixedSubjectBoundaryDetails": {
+        "totalPages": 412,
+        "structureSummary": "7 official SSC CGL 2024 Tier-I response sheets (24/09/2024 S3 to 26/09/2024 S3, p.1-264) + 3 official SSC CGL 2024 Tier-II papers (18/01/2025 Paper I, 19/01/2025 Paper II Statistics, 20/01/2025 Paper I, p.265-412).",
+        "mathematicsLocatable": true,
+        "boundaryMechanism": "Explicit section headers: \"Section : Quantitative Aptitude\" in all 7 Tier-I papers (p.20-29, 58-66, 94-102, 132-141, 170-178, 207-216, 245-254), \"Section : Module I Mathematical Abilities\" in both Tier-II Paper I shifts (p.265-274, 357-366), and \"Section : Statistics\" in Tier-II Paper II (p.323-356).",
+        "nonMathSubjectsOutsideScope": [
+          "General Intelligence and Reasoning",
+          "General Awareness",
+          "English Comprehension",
+          "Module I Computer Knowledge Module"
+        ]
+      }
+    }
+  ]
+}

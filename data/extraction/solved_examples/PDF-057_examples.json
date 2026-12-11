@@ -1,0 +1,55 @@
+{
+  "fileId": "PDF-057",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "EX-PDF057-P004-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 4,
+      "extractedContent": "400. find the mean of those values obtained in step 2. > अब चरण 2 में प्राप्त उन मानों का माध्य ज्ञात कीजिए।",
+      "ocrConfidence": 68.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF057-P006-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 6,
+      "extractedContent": "34. The score of Maths of 50 students of a class is given in the following table. Calculate the mean score?",
+      "ocrConfidence": 65.7,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF057-P007-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 7,
+      "extractedContent": "42. rr",
+      "ocrConfidence": 56.4,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF057-P008-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 8,
+      "extractedContent": "७. (a) 22.66 (b) 46.66 (०) 93.3333 (d) 483 |",
+      "ocrConfidence": 54.25,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

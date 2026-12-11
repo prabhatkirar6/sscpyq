@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-028",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "TRICK-PDF028-P010-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-545-563.pdf",
+      "pageNumber": 10,
+      "extractedContent": "के पास चल रहे हैं। एक ट्रेन उनके पीछे से आई और उन्हें क्रमशः 90 और 00 सेकंड में पार किया। एक इलेक्ट्रिक पोस्ट को पार करने के लिए ट्रेन द्वार",
+      "ocrConfidence": 79.83,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "auditTimestamp": "2026-12-10T04:24:35.522Z",
+  "exactFileHashDuplicates": {
+    "count": 0,
+    "groups": [],
+    "note": "All 63 PDF files in pdfs/ have distinct SHA-256 and MD5 checksums."
+  },
+  "splitSeriesValidation": [
+    {
+      "seriesName": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams",
+      "expectedParentInIndexHtml": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams.pdf",
+      "parentExistsInRepo": false,
+      "chunkCount": 32,
+      "pageRangeCovered": "1-623",
+      "sumOfVerifiedPages": 623,
+      "gapsOrOverlaps": "None (contiguous 1-623 across 32 chunks)"
+    },
+    {
+      "seriesName": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication",
+      "expectedParentInIndexHtml": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication.pdf",
+      "parentExistsInRepo": false,
+      "chunkCount": 25,
+      "pageRangeCovered": "1-320",
+      "sumOfVerifiedPages": 320,
+      "gapsOrOverlaps": "None (contiguous 1-320 across 25 chunks)"
+    },
+    {
+      "seriesName": "pyq part 1..4",
+      "chunkCount": 4,
+      "totalPapersAcross4Parts": 84,
+      "duplicateShiftsAcrossParts": 0,
+      "gapsOrOverlaps": "None; sequential date/shift continuation from 12 Sep 2025 through 26 Sep 2025, then CGL 2024 Tier-I 09/09/2024 through 26/09/2024, plus CGL 2024 Tier-II 18-20 Jan 2025."
+    }
+  ],
+  "overlappingOrRepeatedExamPapers": [
+    {
+      "type": "same_exam_shift_different_presentation",
+      "fileA": {
+        "fileId": "PDF-058",
+        "filename": "SSC CGL 2025 TIER I SOLVED PAPERS  PRACTICE BOOK.pdf",
+        "format": "YCT Solved Paper with bilingual step-by-step explanations (legacy Chanakya font)"
+      },
+      "fileB": {
+        "fileId": "PDF-062",
+        "filename": "pyq part 3.pdf",
+        "format": "Official TCS SSC CGL 2024 Tier-I Answer Key Response Sheet (no step-by-step solutions)"
+      },
+      "overlappingShifts": [
+        {
+          "examDate": "09/09/2024",
+          "shift": "Shift-I (9:00 AM - 10:00 AM)",
+          "fileAPages": "3-21",
+          "fileBPages": "62-98 (Quant: 80-88)"
+        },
+        {
+          "examDate": "09/09/2024",
+          "shift": "Shift-III (4:00 PM - 5:00 PM)",
+          "fileAPages": "22-40",
+          "fileBPages": "137-174 (Quant: 156-164)"
+        },
+        {
+          "examDate": "12/09/2024",
+          "shift": "Shift-II (12:30 PM - 1:30 PM)",
+          "fileAPages": "41-59",
+          "fileBPages": "438-474 (Quant: 456-464)"
+        },
+        {
+          "examDate": "17/09/2024",
+          "shift": "Shift-I (9:00 AM - 10:00 AM)",
+          "fileAPages": "60-78",
+          "fileBPages": "628-664 (Quant: 646-654)"
+        },
+        {
+          "examDate": "17/09/2024",
+          "shift": "Shift-II (12:30 PM - 1:30 PM)",
+          "fileAPages": "79-98",
+          "fileBPages": "665-702 (Quant: 683-692)"
+        }
+      ],
+      "recommendation": "Treat PDF-062 as canonical for clean question wording/official key and PDF-058 as supplementary explanation source; deduplicate by examDate+shift during Phase 2 ingestion."
+    }
+  ],
+  "structuralAnomalyNotes": [
+    {
+      "fileId": "PDF-059",
+      "filename": "SSC_CHSL_2025_3600_TCS_MCQ_Chapter_wise_Hindi_Medium_By_@apna_rwa.pdf",
+      "issue": "Pages 131-469 (339 pages) are spliced non-CHSL General Studies/Science chapters from other Pinnacle books that contradict the 366-page INDEX; Mathematics section (p.481-609) is intact."
+    }
+  ]
+}

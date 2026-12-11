@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-020",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-393-411.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "RULE-PDF020-P003-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-393-411.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-393-411.pdf",
+      "pageNumber": 3,
+      "extractedContent": "and the rate of interest in both cases is 25% per annum, and in the case when interest is compounded, it is",
+      "ocrConfidence": 76.18,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

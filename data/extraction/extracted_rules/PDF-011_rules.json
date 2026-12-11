@@ -1,0 +1,55 @@
+{
+  "fileId": "PDF-011",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "RULE-PDF011-P001-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "pageNumber": 1,
+      "extractedContent": "value of y is:/frat अनुपात में, पहले और चौथे पद का गुणनफल 70 है तथा दूसरे और तीसरे पद का गुणनफल 3.5 है। y के मान को गणना है",
+      "ocrConfidence": 72.05,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF011-P008-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "pageNumber": 8,
+      "extractedContent": "concept used + Po 5",
+      "ocrConfidence": 75.85,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF011-P016-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "pageNumber": 16,
+      "extractedContent": "एक व्यक्ति के पास T0, ₹5 AKT के कुछ fas हैं। यदि (Z0 और ₹5), (FS और TW) BN और V0) के गुणनफलों का अनुपात 3:4:6",
+      "ocrConfidence": 73.52,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF011-P018-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-222-240.pdf",
+      "pageNumber": 18,
+      "extractedContent": "‘Aman can type 20 lines in 0 minutes but he leaves 8% margin on each line. In how much time he will type 23",
+      "ocrConfidence": 80.83,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "fileId": "PDF-033",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "EX-PDF033-P007-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+      "pageNumber": 7,
+      "extractedContent": "8. A triangle can have one obtuse angle/ta fry में एक अधिककोण हो सकता है। +",
+      "ocrConfidence": 65.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF033-P009-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-001-011.pdf",
+      "pageNumber": 9,
+      "extractedContent": "0२. eC ¢",
+      "ocrConfidence": 63.36,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

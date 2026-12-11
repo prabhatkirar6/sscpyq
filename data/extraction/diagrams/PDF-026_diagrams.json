@@ -1,0 +1,62 @@
+{
+  "fileId": "PDF-026",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+  "totalItems": 5,
+  "items": [
+    {
+      "contentId": "DIAG-PDF026-P012",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "pageNumber": 12,
+      "extractedContent": "१.. Two cars start from the same place at the same time at right angles to each other, Their speeds are 54 km/hr\nand 72 km /hr, respectively. After 20 seconds the distance between them will be:/2 कारें एक स्थान से एक हो समय में एक\nदूसरे से समकोण पर च",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF026-P016",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "pageNumber": 16,
+      "extractedContent": "if\nहु i h on Telegram @apna_pd'\n78. The distance covered by A in 0 hours is 27 km less than the distance covered by B in 'दे hours. The distance\ngl\ncovered by B in 8 hours is 7 3 km more than the distance covered by A in 9 hours. If they start moving",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF026-P017",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "pageNumber": 17,
+      "extractedContent": "। Three bikes, A, B and C, start racing at the same time and from the same point in the same direction in a circular\n7 ath. A completes a round in 56 sec, B in 48 sec and C in 70 sec. After what time will they meet again at the\nstarting point? /@4 बा",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF026-P018",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "pageNumber": 18,
+      "extractedContent": ": i legram @apna_paf\n26. Four people A, 8, ९, 0 start running around a circular track of length 6 km. their speeds are 3 km/h, 3.5 km/h, 4\nkm/h and 4.5 km/h, respectively. If all start running from the same point at the same time in the same directio",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF026-P019",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-507-525.pdf",
+      "pageNumber": 19,
+      "extractedContent": ": ina race of !200 mon a circular track, A and B start from the same place at t he same time, running in the same\n27 girection with speeds of 8 km/h and 27 km/h respectively. How long after the start of the race will they meet\nfor the first time on t",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

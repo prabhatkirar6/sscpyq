@@ -1,0 +1,19 @@
+{
+  "sourcePdf": "pyq part 1.pdf",
+  "fileId": "PDF-060",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "TBL-PDF060-P10-Q54",
+      "contentType": "table_or_chart_reference",
+      "sourcePdf": "pyq part 1.pdf",
+      "repoPath": "pdfs/pyq part 1.pdf",
+      "pageNumber": 221,
+      "relatedQuestionId": "PYQ-PDF060-P10-Q54",
+      "extractedContent": "तालिका: त्रैमालसक रािस्ि। मि Q1 Q2 Q3 Q4 उत्पाि A 45 55 50 60 उत्पाि B 70 72 68 75 उत्पाि B का औसत त्रैमालसक रािस्ि क्या है?",
+      "extractionMethod": "pdftotext_raw",
+      "extractionStatus": "CONTENT_STORED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "fileId": "PDF-056",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+  "totalItems": 7,
+  "items": [
+    {
+      "contentId": "RULE-PDF056-P001-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 1,
+      "extractedContent": "% 4 random experiment is called event or case. | Ex. Each toss of a coin is a trial, each throw of a dice is a",
+      "ocrConfidence": 73.91,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF056-P002-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 2,
+      "extractedContent": "Concept of Coin (सिक्के की अवधारणा) vr",
+      "ocrConfidence": 65.6,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF056-P004-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 4,
+      "extractedContent": "wk हे Kin, i oe Se Concept",
+      "ocrConfidence": 67.18,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF056-P005-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 5,
+      "extractedContent": "दोनों wat पर समान संख्या ( द्विगुण) ७.2 | दो पासे एक साथ उछाले जते है, नीचे दिये गई घटनाओं की प्रायिकता *",
+      "ocrConfidence": 69.41,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF056-P006-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 6,
+      "extractedContent": "। < : दो पासे एक साथ फेंके जाते हैं। दो ऐसी संख्याएँ प्राप्त होने की प्रायिकता क्‍या है जिनका गुणनफल सम हो?",
+      "ocrConfidence": 62.52,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF056-P006-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 6,
+      "extractedContent": "Concept of Cards 8)",
+      "ocrConfidence": 62.52,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF056-P012-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 12,
+      "extractedContent": "ith in 60% and B speaks truth in 70% cases. Find the probability that thay will say the same thing ei",
+      "ocrConfidence": 65.49,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

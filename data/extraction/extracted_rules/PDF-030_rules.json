@@ -1,0 +1,43 @@
+{
+  "fileId": "PDF-030",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "RULE-PDF030-P007-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "pageNumber": 7,
+      "extractedContent": "Concept: —_——",
+      "ocrConfidence": 77.3,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF030-P012-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "pageNumber": 12,
+      "extractedContent": "cases is equal. How many children are there in the camp, initially?",
+      "ocrConfidence": 78.79,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF030-P013-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "pageNumber": 13,
+      "extractedContent": "4 है। यदि उनकी आयु का गुणनफल (वर्षो में) 008 है, तो 0 ad ae fen की आयु का पुत्र की आयु से अनुपात क्या है?",
+      "ocrConfidence": 76.72,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

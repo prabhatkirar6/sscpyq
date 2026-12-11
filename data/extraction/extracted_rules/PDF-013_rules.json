@@ -1,0 +1,43 @@
+{
+  "fileId": "PDF-013",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "RULE-PDF013-P001-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "pageNumber": 1,
+      "extractedContent": "we महिला तीन अलग-अलग गुणवत्ता वाली चाय क्रमशः ₹800, ₹500 और ₹300 प्रति किलोग्राम की दर से खरीदता है और खरीदती गई ay +",
+      "ocrConfidence": 76.49,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF013-P003-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "pageNumber": 3,
+      "extractedContent": "spent a sum of 750 on transportation. He mixed all the three types of rice and sold all the stock at %62 56 ee",
+      "ocrConfidence": 72.11,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF013-P003-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-260-278.pdf",
+      "pageNumber": 3,
+      "extractedContent": "Concept VOCAB a3 oii",
+      "ocrConfidence": 72.11,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "fileId": "PDF-051",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+  "totalItems": 3,
+  "items": [
+    {
+      "contentId": "EX-PDF051-P001-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "pageNumber": 1,
+      "extractedContent": "456. 6",
+      "ocrConfidence": 55.67,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF051-P003-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "pageNumber": 3,
+      "extractedContent": "4७. The aad oe in the equation x! + Pk + q= 0 was wrongly written as 37 in place of उ and the roots thus के",
+      "ocrConfidence": 60.75,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF051-P010-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-233-245.pdf",
+      "pageNumber": 10,
+      "extractedContent": "9. _ ttt eB जी हैं ८०5 +2 ae",
+      "ocrConfidence": 50.14,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

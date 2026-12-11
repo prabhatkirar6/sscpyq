@@ -1,0 +1,31 @@
+{
+  "fileId": "PDF-029",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "TRICK-PDF029-P010-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 10,
+      "extractedContent": "| [Deviation method. | wa 7 |",
+      "ocrConfidence": 62.19,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF029-P010-002",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-564-583.pdf",
+      "pageNumber": 10,
+      "extractedContent": "| Deviation Method. lat Average = 60 |",
+      "ocrConfidence": 62.19,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

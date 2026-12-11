@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-010",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF010-P001",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-202-221.pdf",
+      "pageNumber": 1,
+      "extractedContent": "i legram @apna_paf\n60. Population ofa city increases by 4 5 %, 92000 in first and second year respectively but, in third year it decrea,.\nby 0% and now population becomes thrice of initial population. Find the total increment in the population durin,",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

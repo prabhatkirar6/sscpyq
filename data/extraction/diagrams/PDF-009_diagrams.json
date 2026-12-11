@@ -1,0 +1,29 @@
+{
+  "fileId": "PDF-009",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+  "totalItems": 2,
+  "items": [
+    {
+      "contentId": "DIAG-PDF009-P001",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageNumber": 1,
+      "extractedContent": ": ez Se a\nUW a Ker Ses (४७५९ -> 00 ; ॥+ / increase in Sales (7\n35/-= = ce - न —\nCe Se PIES लक 208 Ak +4 x0/, = [8० |\nSales -» jo , NF = 55१3 5 ==\na es)\n65. The population of a village is 2960. 7/2th of them are males and the rest females. 45% of the ",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "DIAG-PDF009-P011",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-183-201.pdf",
+      "pageNumber": 11,
+      "extractedContent": "ereentage sheet-2\n: नमः —_______ $$ TTT\n[Example 2 0-44\n—_— Rice pal Lf overall exp = १57: find “~~\n| Exp > + ‘ 5 exp en Dal |\n| _\n| mi Fo P= aay nay = [ervey] |\n| C37) |\n|\nia CE)\nExample SRK Salman LE thuy overdLL increase In ॥\ninome> 6: क्र intome ",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

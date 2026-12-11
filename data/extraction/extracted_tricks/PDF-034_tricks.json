@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-034",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-012-022.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "TRICK-PDF034-P006-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-012-022.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-012-022.pdf",
+      "pageNumber": 6,
+      "extractedContent": "विधिक कतार =F 8605 = 3Xlo+ 5x2 :",
+      "ocrConfidence": 67.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

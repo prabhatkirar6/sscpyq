@@ -1,0 +1,18 @@
+{
+  "fileId": "PDF-030",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "DIAG-PDF030-P019",
+      "contentType": "scanned_page_with_geometry_or_diagram",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-584-602.pdf",
+      "pageNumber": 19,
+      "extractedContent": "ट im @apna_paf\n: arch on Telegra'\nSearch On TG: @apna-_library—, BEG\nage\n25 The present age of two persons are 36 and 50 years respectively. If after n years the ratio of their age will be 3-4, then\nthe value of n is:/% व्यक्तियों की वर्तमान आयु क्रम",
+      "extractionMethod": "tesseract_page_scan_flag",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

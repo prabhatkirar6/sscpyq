@@ -1,0 +1,151 @@
+{
+  "fileId": "PDF-044",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+  "totalItems": 12,
+  "items": [
+    {
+      "contentId": "RULE-PDF044-P002-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 2,
+      "extractedContent": "xa Concept: : id",
+      "ocrConfidence": 57.08,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P003-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 3,
+      "extractedContent": "f ५. एक नियमित बहुभुज के आंतरिक कोणों का योग 2260* है। बाहरी कोण और बहुभुज के आंतरिक कोण के बीच अंतर क्‍या है?",
+      "ocrConfidence": 68.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P003-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 3,
+      "extractedContent": "/ then find the number of diagonal of the polygon? » ate एक नियमित बहुभुज का एक आंतरिक कोण एक नियमित दस*",
+      "ocrConfidence": 68.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P003-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 3,
+      "extractedContent": "हू यदि एक नियमित बहुभुज का प्रत्येक आंतरिक कोण (s28 2) है, तो उसके बिकर्णों की संख्या और उसके भुजाओ St संख्या का योग क्‍या होगा?",
+      "ocrConfidence": 68.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P003-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 3,
+      "extractedContent": "Pat 5/2 गुना है, तो 4 + ४ भुजाओं वाले एक नियमित बहुभुज का प्रत्येक आंतरिक कोण, डिग्री में, है: as",
+      "ocrConfidence": 68.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P004-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 4,
+      "extractedContent": "z © of the measure of its interior angle to that of its exterior angle? > एक नियमित बहुभुज की भुजाओं की संख्या 4/7 + 2 है, at",
+      "ocrConfidence": 64.95,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P005-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 5,
+      "extractedContent": "4 Mm, Concept:",
+      "ocrConfidence": 60.54,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P005-008",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 5,
+      "extractedContent": "then find the total cost os to completely fence the field? » एक tara जिसका क्षेत्रफल 2400/3 minh है, एक नियमित Lor",
+      "ocrConfidence": 60.54,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P006-009",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 6,
+      "extractedContent": "is een oe A, दिए गए नियमित wean का केंद्र है। छायांकित क्षेत्र का क्षेत्रफल ज्ञात कीजिए? ७ (्‌/",
+      "ocrConfidence": 52.98,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P006-010",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 6,
+      "extractedContent": "| Py, Concept: aa |",
+      "ocrConfidence": 52.98,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P010-011",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 10,
+      "extractedContent": "2. aa Concept: >",
+      "ocrConfidence": 64.36,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF044-P011-012",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-140-152.pdf",
+      "pageNumber": 11,
+      "extractedContent": "Concept: Peo",
+      "ocrConfidence": 66.87,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

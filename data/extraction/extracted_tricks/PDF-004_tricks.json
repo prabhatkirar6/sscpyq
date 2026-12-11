@@ -1,0 +1,103 @@
+{
+  "fileId": "PDF-004",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+  "totalItems": 8,
+  "items": [
+    {
+      "contentId": "TRICK-PDF004-P008-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 8,
+      "extractedContent": "it | (A) Division Method :- Lem 20,24, 3०) = ?",
+      "ocrConfidence": 59.48,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P017-002",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 17,
+      "extractedContent": "CA) Difference method i> If HcF of two mos =H |",
+      "ocrConfidence": 61.21,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P019-003",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 19,
+      "extractedContent": "* Findi nM HOF oy psime factosization method 7 >",
+      "ocrConfidence": 61.62,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P019-004",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 19,
+      "extractedContent": "Aa finding Her yy) Gane division method ‘s+ ८6१३, १५5",
+      "ocrConfidence": 61.62,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P020-005",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 20,
+      "extractedContent": "9. In finding the HCF of two numbers by division method four successive quotient are 4, 3, 6 and 5 respectiy,.",
+      "ocrConfidence": 71.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P020-006",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 20,
+      "extractedContent": "विभाजन विधि द्वारा दो संख्याओं के म.स. ज्ञात करने में चार क्रमिक भागफल क्रमश: 4, 3, 6 और 5 हैं। और अंतिम भाजक 2 #, दो संख्याएँ क्या १;",
+      "ocrConfidence": 71.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P020-007",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 20,
+      "extractedContent": "0. In finding the HCF of two numbers by division method, the last divisor is 7 and the quotients are I, I ang 2",
+      "ocrConfidence": 71.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF004-P020-008",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-069-089.pdf",
+      "pageNumber": 20,
+      "extractedContent": "respectively. What is sum of the two numbers? /af faaem विधि द्वारा दो संख्याओं का महत्तम समापवर्तक ज्ञात करने पर, अंतिम —",
+      "ocrConfidence": 71.22,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

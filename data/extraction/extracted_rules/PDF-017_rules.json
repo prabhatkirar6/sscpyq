@@ -1,0 +1,103 @@
+{
+  "fileId": "PDF-017",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+  "totalItems": 8,
+  "items": [
+    {
+      "contentId": "RULE-PDF017-P005-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 5,
+      "extractedContent": "38. A person buys two types of rice costing 7325 /kg and %95/kg respectively. The quantity he bought are 720 kg",
+      "ocrConfidence": 78.4,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P007-002",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 7,
+      "extractedContent": "5. Aman has 960 pens of three types of same CP such that he earns a profit of 0%, % and 4% respectiy,),",
+      "ocrConfidence": 71.79,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P007-003",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 7,
+      "extractedContent": "On each type he earns profit of 0 : % in first two types and 2 ; % overall profit on all types. Find the no, of».",
+      "ocrConfidence": 71.79,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P007-004",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 7,
+      "extractedContent": "in all three type? /we आदमी के पास एक ही क्रय मूल्य के तीन प्रकार के 960 पेन हैं, जिससे उसे क्रमशः 0%, I% और 4% का लाप है,",
+      "ocrConfidence": 71.79,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P008-005",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 8,
+      "extractedContent": "9. There are 2 types of coins in a box 25p and 509 the total money in box is %36 and the total number of coins is",
+      "ocrConfidence": 77.88,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P015-006",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 15,
+      "extractedContent": "ee © ~~ Concept King i",
+      "ocrConfidence": 64.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P015-007",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 15,
+      "extractedContent": "= oc . AB 7 =e a> Concept प्",
+      "ocrConfidence": 64.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "RULE-PDF017-P015-008",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-336-354.pdf",
+      "pageNumber": 15,
+      "extractedContent": "Re a : है ie | ef ©) 2 ) Concept",
+      "ocrConfidence": 64.44,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

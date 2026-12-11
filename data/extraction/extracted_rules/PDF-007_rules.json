@@ -1,0 +1,19 @@
+{
+  "fileId": "PDF-007",
+  "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-136-160.pdf",
+  "totalItems": 1,
+  "items": [
+    {
+      "contentId": "RULE-PDF007-P020-001",
+      "contentType": "rule_or_theorem",
+      "sourcePdf": "Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-136-160.pdf",
+      "repoPath": "pdfs/Complete Class Notes Arithmetic Maths Special Batch for SSC & Competitive Exams-136-160.pdf",
+      "pageNumber": 20,
+      "extractedContent": "i Concept:",
+      "ocrConfidence": 51.3,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

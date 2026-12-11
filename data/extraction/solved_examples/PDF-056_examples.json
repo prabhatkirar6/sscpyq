@@ -1,0 +1,91 @@
+{
+  "fileId": "PDF-056",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+  "totalItems": 7,
+  "items": [
+    {
+      "contentId": "EX-PDF056-P002-001",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 2,
+      "extractedContent": "EX 942",
+      "ocrConfidence": 65.6,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF056-P002-002",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 2,
+      "extractedContent": "0४. ih tilt TATED Se",
+      "ocrConfidence": 65.6,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF056-P007-003",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 7,
+      "extractedContent": "3. There are four honours of sach suit, these are ACES, KINGS, QUEENS and JACKS.",
+      "ocrConfidence": 68.49,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF056-P007-004",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 7,
+      "extractedContent": "2००. vd er",
+      "ocrConfidence": 68.49,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF056-P008-005",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 8,
+      "extractedContent": "0. २७४ king/ere बादशाह = Red १५०००/लाल बेगम = Red Jack/@Tet गुलाम = Red /८४८/लाल FRR = 2 ४०८/./प्रत्येक",
+      "ocrConfidence": 69.5,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF056-P008-006",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 8,
+      "extractedContent": "32. Face card of spade = 3(५०८) + 36079) + 3(Queen) = 3/हुकुम का अंकित पत्ता -> 2( गुलाम ) + 2( बादशाह ) + 2( बेगम) = 5",
+      "ocrConfidence": 69.5,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "EX-PDF056-P013-007",
+      "contentType": "solved_example_or_practice_q",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-300-312.pdf",
+      "pageNumber": 13,
+      "extractedContent": "530. The mid values of a class interval are 42. if the class size is 30, then the upper limit and lower limats of the class are? ee",
+      "ocrConfidence": 74.15,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

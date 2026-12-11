@@ -1,0 +1,55 @@
+{
+  "fileId": "PDF-055",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "TRICK-PDF055-P005-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 5,
+      "extractedContent": "j Same prccess is ambletad by anothtr methods then we‘ add abl the",
+      "ocrConfidence": 53.8,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF055-P005-002",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 5,
+      "extractedContent": "é method to find the २2६५६ -",
+      "ocrConfidence": 53.8,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF055-P008-003",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 8,
+      "extractedContent": "nl (ES न Ganp Method (When some objects /things one fo vépt spevaind) t",
+      "ocrConfidence": 58.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF055-P008-004",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-287-299.pdf",
+      "pageNumber": 8,
+      "extractedContent": "PTIE METHOD (When objects Kept always together) ५० i",
+      "ocrConfidence": 58.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "fileId": "PDF-057",
+  "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+  "totalItems": 4,
+  "items": [
+    {
+      "contentId": "TRICK-PDF057-P001-001",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 1,
+      "extractedContent": "$e Find the median of the following different values. » निम्तलिखित विधित्त writ की घाध्यिका art कीजिये!",
+      "ocrConfidence": 69.69,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF057-P002-002",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 2,
+      "extractedContent": "4 2x + 5, 22, 23, 30, 2 'का डाटा आगोह़ी क्रम पें हैं। x के विधिन मान के लिए आँकड़ों की पाध्यिका के लिए कितने संघावित me aee3, \\ %",
+      "ocrConfidence": 64.37,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF057-P004-003",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 4,
+      "extractedContent": "| “ee direct method is the simplest method to find the mean of the grouped data. If the values of the observations",
+      "ocrConfidence": 68.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    },
+    {
+      "contentId": "TRICK-PDF057-P004-004",
+      "contentType": "short_trick_or_method",
+      "sourcePdf": "Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "repoPath": "pdfs/Gagan_Sir_Advance_Maths_2026_Complete_Classnotes_By_@yct_publication-313-320.pdf",
+      "pageNumber": 4,
+      "extractedContent": "~ समूहीकृत डेटा का area ara करने के लिए प्रत्यक्ष विधि सबसे सरल विधि है। यदि प्रेक्षणों के मान x,, x,, x,K, हैं तथा उनकी संगत आवृत्तियाँ",
+      "ocrConfidence": 68.86,
+      "extractionMethod": "tesseract_hin_eng",
+      "extractionStatus": "OCR_COMPLETED",
+      "verificationStatus": "VERIFICATION_REQUIRED"
+    }
+  ]
+}
